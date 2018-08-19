@@ -45,4 +45,4 @@ Video: [A comprehensive YouTube tutorial of an alignment process.](https://www.y
 
 All the laser cutters at the space will import **DXF** vector file format into the toolchain software. For universal compatibility it is the file format of choice at the space.
 
-For etching functions, all laser cutting toolchain software at the space supports the importing of BMP, PNG, and JPG raster image formats. While more formats are supported is recommended to choose one of these file formats.
+For etching functions, all laser cutting toolchain software at the space supports the importing of **BMP, PNG,** and **JPG** raster image formats. While more formats are supported is recommended to choose one of these file formats.
