@@ -49,3 +49,8 @@ Video: [A comprehensive YouTube tutorial of the alignment process.](https://www.
 * Clean using an outward wipe from the center using a cotton rag or soft paper.
 * Avoid leaving any oils from your fingers on any surface.
 
+# File Formats
+
+All the laser cutters at the space will import DXF file format into the toolchain software. For universal compatibility it is the file format of choice at the space.
+
+For etching functions, all laser cutting toolchain software at the space supports the importing of BMP, PNG, and JPG image formats. While more formats are supported is easiest if you just stick to these file formats.
