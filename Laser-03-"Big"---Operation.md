@@ -21,8 +21,8 @@ Check to see that the air compressor is functioning
 * Clear the cut bed of any materials and debris.
 * Close the door.
 * Shut down the computer.
-* Remove all materials from the top of the laser cutter.
 * Do NOT turn off the chiller power switch. It will turn off automatically and resume next time the cutter is turned on.
+* Remove all materials from the top of the laser cutter.
 
 # Importing
 
