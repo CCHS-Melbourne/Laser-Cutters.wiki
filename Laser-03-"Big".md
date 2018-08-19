@@ -7,5 +7,3 @@
 * Max Speed: 300mm/s
 * Bed size: 950 x 600mm
 * Software: RD Works 8
-
-# Second Heading
