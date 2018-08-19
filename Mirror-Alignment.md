@@ -19,7 +19,7 @@ If the stirkes hit in the same position in near and far locations but they are n
 
 ### Second Mirror
 
-Once the strike is centred on the second mirror in near and far positions, follow the same process to align the second mirror to the third mirror opening in both near and far positions on the X axis. If you have correctly aligned the second mirror, it shouldn't matter where on the Y axis you do this test, however you will need to check where the laser strikes at all 4 corners of the bed to complete this step.
+Once the strike is centred on the second mirror in near and far positions, follow the same process to align the second mirror to the third mirror opening in both near and far positions on the X axis. If you have correctly aligned the second mirror, it shouldn't matter where on the Y axis you do this test, however you will need to check that the laser strikes the same position at all 4 corners of the bed to complete this step.
 
 If once aligned the strike is not in the center of the opening, you may need to either adjust the second mirror position and then realign the second mirror again, or adjust the laser head vertical position.
 
