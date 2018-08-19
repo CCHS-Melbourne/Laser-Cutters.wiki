@@ -28,7 +28,9 @@ Due to the configuration of the exhaust system, Lasers 1 and 2 cannot be used wh
 
 Lasers 1 and 2 are connected in a loop to the same coolant system. Laser 3 has it's own dedicated coolant system.
 
-# Aligning Mirrors
+# Mirror Alignment
+
+Precise mirror alignment is essential to the proper function of the laser cutters. Even slight deviation from perfect alignment can have significant effects on the cutting ability of the machines. Realigning the mirrors is a highly time consuming process. **DO NOT TOUCH THE MIRRORS** unless you are committed realigning them completely.
 
 [Mirror alignment guide.](https://github.com/CCHS-Melbourne/LaserCutter/wiki/Mirror-Alignment)
 Video: [A comprehensive YouTube tutorial of an alignment process.](https://www.youtube.com/watch?v=e1c3keOKL6Y)
