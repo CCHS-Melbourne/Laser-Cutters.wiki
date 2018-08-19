@@ -6,6 +6,15 @@
 * Turn on the computer and monitor.
 * Only turn on the exhaust fan just prior to cutting (and off 1 minute after cutting).
 
+# Off procedure
+
+* Turn off the fan.
+* Turn off the laser cutter using the emergency stop button.
+* Clear the cut bed of any materials and debris.
+* Close the door.
+* Shut down the computer.
+* Remove all materials from the top of the laser cutter.
+
 # Importing
 
 RD works supports a number of vector and image formats. Primarily you will be working with DXF as with all scanners at the space, but RD works also supports Adobe Illustrator format. Make sure that your files are formatted in Metric (millimeters) to prevent issues.
