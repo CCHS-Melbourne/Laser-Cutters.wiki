@@ -1,4 +1,4 @@
-# Aligning Mirrors
+# Mirror Alignment
 
 This process takes a considerable amount of time and focus to complete. Each change has knock-on effects. If you are going to realign the mirrors don't expect that you can just tweak one mirror and get on with your day. You will need to commit to the full process.
 
