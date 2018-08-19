@@ -1,5 +1,3 @@
-# Mirror Alignment
-
 This process takes a considerable amount of time and focus to complete. Each change has knock-on effects. If you are going to realign the mirrors don't expect that you can just tweak one mirror and get on with your day. You will need to commit to the full process.
 
 When aligning mirrors, always place a material which the laser cannot burn through on top of the mirror being tested such as a piece of aluminium. Use masking tape or a mirror target on top of the aluminium to determine where the laser strikes when pulsed.
