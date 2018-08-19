@@ -1,7 +1,7 @@
 # CCHS: Laser Wiki
 ### An overview of the laser cutters at CCHS
 
-# Safety Rules:
+# Safety Rules
 
 ### If anything is going wrong, hit the big red emergency stop button.
 
