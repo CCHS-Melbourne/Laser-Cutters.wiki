@@ -14,6 +14,7 @@
 * Close the door.
 * Shut down the computer.
 * Remove all materials from the top of the laser cutter.
+* Do NOT turn off the chiller power switch. It will turn off automatically and resume next time the cutter is turned on.
 
 # Importing
 
