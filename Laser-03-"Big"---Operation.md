@@ -41,9 +41,9 @@ RD Works is limited to 20 layers - one for each of the colours in the lower left
 
 # Material Library
 
-**Note: Cutting and etching materials with settings not in the library can result in exessive and unnecessary smoke, flaming, fuming and resudue, potentially damaging to the optics of the laser cutter. We've done the hard work determining the best settings and saved them into the library to minimise risk and so that you don't have to.**
+**Note: Cutting and etching materials with settings not in the library can result in excessive and unnecessary smoke, flaming, fuming and resudue, potentially damaging to the optics of the laser cutter. We've done the hard work determining the best settings and saved them into the library to so that you don't have to. Please use them.**
 
-Settings for all materials authorized to be cut on the laser cutter are available in the material library. If your material is not there, you should not be cutting it. If the settings do not cut the materials as expected, please consult someone familiar with the machine as something may be wrong. 
+Settings for all materials authorized to be cut on the laser cutter are available in the material library. If your material is not there, you should not be cutting it. If the settings do not cut materials as expected, please consult someone familiar with the machine as something may be wrong. 
 
 # Etching
 
