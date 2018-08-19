@@ -10,6 +10,8 @@ Align the laser tube to strike the center of the rear mirror by adjusting the la
 
 ### First Mirror:
 
+Place a target on the second mirror.
+
 Align the first mirror to strike the second mirror in the same position when in both near and far positions on the Y axis. To align the mirror, turn the sprung screws of the first mirror just a fraction of a turn each time. Just a quarter turn can move the alignment from one side of the target mirror to the other.
 
 After each adjustment, fire the laser on a target over the second mirror in near and far positions. It is good practice to only change one screw at a time by a known amount.
