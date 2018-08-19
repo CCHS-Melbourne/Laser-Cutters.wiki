@@ -28,6 +28,6 @@ Each layer can then have unique settings, preferably selected from the material 
 
 Etch functions in RD Works are known as a 'Scan'
 
-Place the objects that you wish to etch in a layer, then change the setting from Cut to Scan to perform an etch. Use the appropriate power and speed settings from the material library. Eg. 'Acrylic - Etch'
+Place the objects that you wish to etch in a layer, then change the setting from Cut to Scan in order to perform an etch. Use the appropriate power and speed settings from the material library. Eg. 'Acrylic - Etch'
 
 To etch a vector outline, just select Cut and choose the appropriate Etch setting from the library.
