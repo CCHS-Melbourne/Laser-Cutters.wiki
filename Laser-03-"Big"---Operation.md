@@ -9,7 +9,7 @@
 
 Each object or set of object that require a particular cut or etch setting can be placed into their own layer.
 
-To place objects into a layer, select the objects, then click one of the 20 colour squares on the lower left of the interface.
+To place objects into a layer select the objects, then click one of the 20 colour squares on the lower left of the interface.
 
 Each layer can then have unique settings, preferably selected from the material library.
 
