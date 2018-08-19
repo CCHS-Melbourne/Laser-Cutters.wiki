@@ -1,6 +1,6 @@
 # On procedure
 
-* Open the door and check that the cutting bed is clear of obstructions as the laser head will return to machine origin when the machine is turned on.
+* Open the door and check that the cutting bed is clear of obstructions. The laser head will automatically return to machine origin when the machine is turned on - obstructions could potentially damage the machine.
 * Turn on the laser cutter by twisting to disengage the emergency stop button.
 * Check that the chiller has automatically turned on, if not power it on.
 * Turn on the computer and monitor.
