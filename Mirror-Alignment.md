@@ -31,4 +31,4 @@ With the barrel off, adjust the mirror so that the strike is in the same positio
 
 ### Congratulations
 
-After completing this process, you will now become obsessive about preventing all users of the machine from touching the mirrors. This is why you were told not to touch the mirrors.
+After completing this process you will now become obsessive about preventing all users of the machine from touching the mirrors. This is why you were told not to touch the mirrors.
