@@ -1,6 +1,6 @@
 # Aligning Mirrors
 
-This process takes a considerable amount of time and focus to complete. Each change has knock-on effects. If you are going to realign the mirrors, don't expect that you can just tweak one mirror and get on with your day. You will need to commit to the full process.
+This process takes a considerable amount of time and focus to complete. Each change has knock-on effects. If you are going to realign the mirrors don't expect that you can just tweak one mirror and get on with your day. You will need to commit to the full process.
 
 When aligning mirrors, always place a material which the laser cannot burn through on top of the mirror being tested such as a piece of aluminium. Affix masking tape or mirror target on top of the aluminium to determine where the laser strikes when pulsed.
 
@@ -8,14 +8,14 @@ If the target is placed over the mirror on a 45° angle, you will need to take p
 
 ### Align The Tube:
 
-Align the laser tube to strike the centre of the rear mirror by adjusting the laser mounts.
+Align the laser tube to strike the center of the rear mirror by adjusting the laser mounts.
 
 ### First Mirror:
 
 Align the first mirror to strike the second mirror in the same position when in both near and far positions on the Y axis. To align the mirror, turn the sprung screws of the first mirror just a fraction of a turn each time.
-After each adjustment, fire the laser on a target in near and far positions. It is good practice to only change one screw at a time by a known amount.
+After each adjustment, fire the laser on a target over the second mirror in near and far positions. It is good practice to only change one screw at a time by a known amount.
 
-If once aligned the strikes are not in the centre, you will need to adjust either the tube position up/down if the strike is low/high, or the first mirror lateral position if the strike is left/right of centre. You may need to realign the first mirror several times in a back and forth process to complete this step.
+If the stirkes hit in the same position in near and far locations but they are not in the center, you will need to adjust either the tube position up/down if the strike is low/high, or the first mirror lateral position if the strike is left/right of center. You may need to realign the first mirror several times in a back and forth process to complete this step.
 
 ### Second Mirror
 
@@ -24,3 +24,11 @@ Once the strike is centred on the second mirror in near and far positions, follo
 If once aligned the strike is not in the center of the opening, you may need to either adjust the second mirror position and then realign the second mirror again, or adjust the laser head vertical position.
 
 ### Third Mirror
+
+The aim of this step is to make the laser strike the center of the lens. Move the bed to the upmost position and pulse the laser to see where it strikes. The lens directs the beam toward the center, but not completely. Before removing the lens barrel from the head, make sure that you have a gauge of the distance that the tip is from the bed so that you can return it afterward to the same height.
+
+With the barrel off, adjust the mirror so that the strike is in the same position where it was with the barrel and lens in place. Replace the barrel to the correct height and repeat the process. The second time the difference should be very small if there is any at all.
+
+### Congratulations
+
+After completing this process, you will become obsessive about preventing all users of the machine from touching the mirrors. This is why you were told not to touch the mirrors.
