@@ -49,6 +49,8 @@ Settings for all materials authorized to be cut on the laser cutter are availabl
 
 Etch functions in RD Works are known as a 'Scan'
 
-Place the objects that you wish to etch in a layer, then change the setting from Cut to Scan in order to perform an etch. Use the appropriate power and speed settings from the material library. Eg. 'Acrylic - Etch'
-
 To etch a vector outline, just select Cut and choose the appropriate Etch setting from the library.
+
+To etch a raster image (BMP, PNG, JPG) import your image, scale it, then click the 'BMP' button in the top bar. This will take you to the BMP setting. From here, follow [this basic tutorial](https://www.youtube.com/watch?v=6rYtFaRngAk) to set up your image.
+
+Place the objects that you wish to etch in a layer, then change the setting from Cut to Scan in order to perform an etch. Use the appropriate power and speed settings from the material library. Eg. 'Acrylic - Etch'
