@@ -45,7 +45,7 @@ RD Works is limited to 20 layers - one for each of the colours in the lower left
 
 Settings for all materials authorized to be cut on the laser cutter are available in the material library. If your material is not there, you should not be cutting it. If the settings do not cut materials as expected, please consult someone familiar with the machine as something may be wrong. 
 
-# Etching
+# Etching / Engraving
 
 Engraving or etching functions in RD Works are known as a 'Scan'
 
