@@ -35,6 +35,10 @@ To place objects into a layer select the objects, then click one of the 20 colou
 
 Each layer can then have unique settings, preferably selected from the material library.
 
+### Layer Limitations
+
+RD Works is limited to 20 layers - one for each of the colours in the lower left of the interface.
+
 # Etching
 
 Etch functions in RD Works are known as a 'Scan'
