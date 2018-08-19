@@ -30,18 +30,8 @@ Lasers 1 and 2 are connected in a loop to the same coolant system. Laser 3 has i
 
 # Aligning Mirrors
 
-1. First align the laser tube to the centre of the rear mirror.
-2. Next, align the laser to the centre of the Y (front-left) mirror with the Y axis fully-forward.
-3. Now, move the Y axis all the way to the rear and see where the laser lands on the Y mirror.
-Move the rear mirror to bring it back to centre by loosening the bolts mounting the mirror
-holder to the chassis.
-4. Repeat steps 2 + 3 until the laser hits the Y mirror at centre when the Y axis is in any position.
-5. Now align the laser to the X mirror (front right). Ensure it hits centre with the X axis in any
-position.
-6. You may need to adjust the Y mirror mounting if the X axis is off-centre at different positions.
-7. Align the X mirror to deflect the laser through the centre of the end-effector / lense.
-
-Video: [A comprehensive YouTube tutorial of the alignment process.](https://www.youtube.com/watch?v=e1c3keOKL6Y)
+[Mirror alignment guide.](https://github.com/CCHS-Melbourne/LaserCutter/wiki/Mirror-Alignment)
+Video: [A comprehensive YouTube tutorial of an alignment process.](https://www.youtube.com/watch?v=e1c3keOKL6Y)
 
 # Cleaning Lenses and Mirrors
 
