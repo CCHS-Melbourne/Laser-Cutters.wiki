@@ -1,3 +1,11 @@
+# Operational Status
+
+Operational
+
+### Notes:
+
+Check to see that the air compressor is functioning
+
 # On procedure
 
 * Open the door and check that the cutting bed is clear of obstructions. The laser head will automatically return to machine origin when the machine is turned on - obstructions could potentially damage the machine.
