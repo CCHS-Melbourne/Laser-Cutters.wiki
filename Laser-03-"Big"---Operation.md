@@ -57,7 +57,7 @@ Settings for all materials authorized to be cut on the laser cutter are availabl
 
 Engraving or etching functions in RD Works are known as a 'Scan'
 
-To engrave a vector outline, just select Cut and choose the appropriate Etch setting from the library.
+To engrave only a vector outline, just select Cut and choose the appropriate etch setting from the library.
 
 To engrave a raster image (BMP, PNG, JPG) import your image, scale it, then click the 'BMP' button in the top bar. This will take you to the BMP setting. From here, follow [this basic tutorial](https://www.youtube.com/watch?v=6rYtFaRngAk) to set up your image.
 
