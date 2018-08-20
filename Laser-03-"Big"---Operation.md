@@ -62,3 +62,7 @@ To engrave a vector outline, just select Cut and choose the appropriate Etch set
 To engrave a raster image (BMP, PNG, JPG) import your image, scale it, then click the 'BMP' button in the top bar. This will take you to the BMP setting. From here, follow [this basic tutorial](https://www.youtube.com/watch?v=6rYtFaRngAk) to set up your image.
 
 Place the objects that you wish to etch in a layer, then change the setting from Cut to Scan in order to perform an engrave. Use the appropriate power and speed settings from the material library. Eg. 'Acrylic - Etch'
+
+### Etching notes
+
+Etching acrylic tends to look best when etched from the back, this requires that you flip your text and images horizontally. 
