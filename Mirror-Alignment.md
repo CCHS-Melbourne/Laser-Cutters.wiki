@@ -26,10 +26,10 @@ If once aligned the strike is not in the center of the opening, you may need to 
 
 ### Third Mirror
 
-The aim of this step is to make the laser strike the center of the lens. Move the bed to the upmost position and pulse the laser to see where it strikes. The lens directs the beam toward the center, but not completely. Before removing the lens barrel from the head, make sure that you have a gauge of the distance that the tip is from the bed so that you can return it afterward to the same height.
+The aim of this step is to make the laser passes through the center of the lens. Move the bed to the upmost position and pulse the laser to see where it strikes. The lens directs the beam toward the center, but not completely. Before removing the lens barrel from the head, make sure that you have a gauge of the distance that the tip is from the bed so that you can return it afterward to the same height.
 
 With the barrel off, adjust the mirror so that the strike is in the same position where it was with the barrel and lens in place. Replace the barrel to the correct height and repeat the process. The second time the difference should be very small if there is any at all.
 
 ### Congratulations
 
-After completing this process you will now become obsessive about preventing all users of the machine from touching the mirrors. This is why you were told not to touch the mirrors.
+After completing this process you will now become obsessive about preventing all users of the laser cutters from touching the mirrors. This is why you were told not to touch the mirrors.
