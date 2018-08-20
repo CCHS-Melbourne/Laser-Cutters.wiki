@@ -59,7 +59,7 @@ Engraving or etching functions in RD Works are known as a 'Scan'
 
 To engrave only a vector outline, just select Cut and choose the appropriate etch setting from the library.
 
-To engrave a raster image (BMP, PNG, JPG) import your image, scale it, then click the 'BMP' button in the top bar. This will take you to the BMP setting. From here, follow [this basic tutorial](https://www.youtube.com/watch?v=6rYtFaRngAk) to set up your image.
+To engrave a raster image (BMP, PNG, JPG) import your image, scale it, then click the 'BMP' button in the top bar. This will take you to the BMP setting. From here, follow [this basic tutorial](https://www.youtube.com/watch?v=6rYtFaRngAk) to set up your image. Using settings: Dither > Net Graphic > Frequency=70 has produced the best results to date. Correctly adjusting brightness and contrast takes some practice and changes on an image by image basis.
 
 Place the objects that you wish to etch in a layer, then change the setting from Cut to Scan in order to perform an engrave. Use the appropriate power and speed settings from the material library. Eg. 'Acrylic - Etch'
 
