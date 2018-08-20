@@ -11,6 +11,8 @@ Paper / cardboard
 
 PVC
 
+Vinyl
+
 Plywood not supplied by the space.*
 
 MDF not supplied by the space.*
