@@ -26,7 +26,7 @@ Check to see that the air compressor is functioning
 
 # Importing
 
-RD works supports a number of vector and image formats. Primarily you will be working with DXF as with all scanners at the space, but RD works also supports Adobe Illustrator format. Make sure that your files are formatted in Metric (millimeters) to prevent issues.
+RD works supports a number of vector and image formats. Primarily you will be working with DXF as with all scanners at the space, but RD works also supports Adobe Illustrator format. Make sure that your files are formatted in Metric (millimeters) to prevent scaling issues.
 
 ### Importing limitations
 
