@@ -60,12 +60,12 @@ Settings for all materials authorized to be cut on the laser cutter are availabl
 
 Engraving or etching functions in RD Works are known as a 'Scan'
 
-To engrave only a vector outline, just select Cut and choose the appropriate etch setting from the library.
+To engrave only a vector outline, just select Cut and choose the appropriate etch setting from the library. This is appropriate for etching the outline of text or surface designs.
 
-To engrave a raster image (BMP, PNG, JPG) import your image, scale it, then click the 'BMP' button in the top bar. This will take you to the BMP setting. From here, follow [this basic tutorial](https://www.youtube.com/watch?v=6rYtFaRngAk) to set up your image. Using settings: Dither > Net Graphic > Frequency=70 has produced the best results to date. Correctly adjusting brightness and contrast takes some practice and changes on an image by image basis.
+To engrave a raster image (BMP, PNG, JPG) import your image, scale it, then click the 'BMP' button in the top bar. This will take you to the BMP settings interface. From here, follow [this basic tutorial](https://www.youtube.com/watch?v=6rYtFaRngAk) to set up your image. Using settings: Dither > Net Graphic > Frequency=70 has produced the best results to date. Correctly adjusting brightness and contrast takes some practice and changes on an image by image basis.
 
-Place the objects that you wish to etch in a layer, then change the setting from Cut to Scan in order to perform an engrave. Use the appropriate power and speed settings from the material library. Eg. 'Acrylic - Etch'
+Your image will have been placed in a layer of its own.  Go into the layer settings and choose the appropriate etching setting from the material library. Eg. 'Acrylic - Etch'
 
 ### Etching notes
 
-Etching acrylic tends to look best when etched from the back, this requires that you flip your text and images horizontally. 
+Etching acrylic often looks best when etched from the back, this requires that you flip your text and images horizontally. 
