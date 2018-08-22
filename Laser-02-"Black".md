@@ -88,17 +88,13 @@ reliably connected.
 
 # PSU Wiring:
 
-K+/KLaser
-Test button (not functional on this power supply, does nothing)
+K+/KLaser - Test button (not functional on this power supply, does nothing)
 
-G/IN/5V
-Power control potentiometer
+G/IN/5V - Power control potentiometer
 
-D+/DSafety
-interlock (close circuit to enable laser)
+D+/D - Safety interlock (close circuit to enable laser)
 
-5V/L
-+5VDC from controller board to fire the laser, accepts PWM @ ~490hz (arduino default)
+5V/L - +5VDC from controller board to fire the laser, accepts PWM @ ~490hz (arduino default)
 
 # Original Specifications
 
