@@ -4,7 +4,7 @@ Operational
 
 ### Notes:
 
-Check to see that the air compressor is functioning
+We're still working out the kinks. 
 
 # On procedure
 
