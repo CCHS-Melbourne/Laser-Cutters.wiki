@@ -98,7 +98,7 @@ Original Manufacturer: Redsail
 Model: M400 / 3040
 Laser Tube: Sealed CO2 40 watts max
 OEM Manual (do not use, use this document instead):
-http://www.manualslib.com/manual/804295/Redsail-Rs3040a.html?page=14#manual
+https://www.manualslib.com/manual/804295/Redsail-Rs3040a.html#manual
 
 ### Other Components:
 * Genuine Arduino Mega 2560 + Partial RAMPS + 2x Pololu Stepstick Drivers
