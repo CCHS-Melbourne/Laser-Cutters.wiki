@@ -92,7 +92,7 @@ The grounding has been tested between the pin at the mains inlet plug and variou
 surrounding mains wiring connections and the power supplies and found to be low-resistance and
 reliably connected.
 
-Original Specifications
+# Original Specifications
 
 Original Manufacturer: Redsail
 Model: M400 / 3040
