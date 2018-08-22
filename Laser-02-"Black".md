@@ -12,12 +12,18 @@
 # LCD Error Messages
 
 “READY TO CUT” – machine is ready to cut and laser is armed
+
 “CLOSE COVER(S)” – ensure all 5 covers are properly closed and locked shut*
+
 “E-STOP PRESSED” – twist the E-Stop clockwise to disengage*
+
 “KEY OFF” – turn the Key to the ON position*
+
 “CHECK FLOW RATE” – ensure the chiller is powered on and that liquid is flowing through the laser tube
+
 “CHECK TEMPERATURE 1” – the temperature of the coolant is outside acceptable limits, check the
 chiller is powered on and that liquid is flowing through the laser tube
+
 “CHECK TEMPERATURE 2” – as above
 
 # If a Fault Occurs
@@ -35,3 +41,13 @@ tiny bubbles moving through). If the tube is cool to the touch (not a temperatur
 can clearly see the coolant flowing, there may be a fault with one or more sensors.
 Do not attempt to repair the machine yourself without the approval of the committee and/or the
 project champions. See the “Reporting a Problem / Contacting the Project Champions” section.
+
+# Flashing Firmware
+
+Flash the firmware using the standard procedure for uploading a sketch to an arduino. The Laser Cutter
+USB cable is used to do this.
+
+# Maintenance
+
+Check the water in the chiller is clean / replace with fresh distilled water /check water level
+Clean the bed area and underneath the bed area
