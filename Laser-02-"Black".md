@@ -52,7 +52,8 @@ USB cable is used to do this.
 Check the water in the chiller is clean / replace with fresh distilled water /check water level
 Clean the bed area and underneath the bed area
 
-General Machine Information
+# General Machine Information
+
 There are three controller boards on the cutter; a high-voltage power supply, an Arduino Mega and an
 Arduino Uno. The high-voltage supply is positioned behind a plastic casing and is labelled with warnings
 – under no circumstances must this be tampered with, modified or altered. The high-voltage supply
