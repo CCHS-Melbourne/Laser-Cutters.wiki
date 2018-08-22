@@ -51,3 +51,43 @@ USB cable is used to do this.
 
 Check the water in the chiller is clean / replace with fresh distilled water /check water level
 Clean the bed area and underneath the bed area
+
+General Machine Information
+There are three controller boards on the cutter; a high-voltage power supply, an Arduino Mega and an
+Arduino Uno. The high-voltage supply is positioned behind a plastic casing and is labelled with warnings
+– under no circumstances must this be tampered with, modified or altered. The high-voltage supply
+casing also houses the ammeter and potentiometer for adjusting the current to the laser tube. This
+must not ever be touched – it is already set to an absolute maximum safe current limit. Altering this will
+not make the machine cut better or cut thicker materials, it will just burn out the laser tube. Laser
+power is set in the software. The tube may deteriorate with age and lose power. Do not adjust the
+potentiometer to compensate as again, this will burn out the tube.
+
+To protect the laser tube and the hackers using the machine, a separate controller has been installed to
+monitor the state of the machine and intervene when certain conditions fall outside acceptable ranges.
+It will in future perform other functions such as interfacing with access control systems and data logging
+to monitor the condition and performance of the laser tube during its lifespan.
+
+There is a flow sensor (http://tronixlabs.com.au/sensors/water-flow/adafruit-liquid-flow-meter-plastic1-2-nps-threaded/)
+and two temperature sensors fitted to the machine for monitoring the flow of
+coolant. In the event these fall outside normal values, the controller will open a relay and interrupt the
+interlock circuit which is part of the HV supply.
+
+At the time of writing, the interlock switches interrupt the HV interlock circuit directly. As a result, the
+LCD does not display the “CLOSE COVER(S)”, “KEY OFF” and “E-STOP PRESSED” messages as double-pole
+interlock switches are required to achieve this without relying solely on the safety microcontroller to
+interrupt the laser, which we’re not prepared to do.
+
+The machine is fitted with two end stop switches for homing. In Marlin these are recognised as the
+X_MIN and Y_MIN. This means that the REAR LEFT corner of the cutting bed is the HOME, or 0,0
+coordinate.
+
+The main controller is an Arduino mega with a partial RAMPS shield. It is fitted only with the
+components required to run two stepper drivers, the Laser control outputs and the end stops.
+Little is known about the stepper motors currently installed as no data sheets could be found for the
+parts. The old stepper drivers were rated at 1.5A. The X stepper motor is particularly small so current
+has been adjusted to provide enough power to prevent skipping.
+Mains wiring has been replaced throughout the unit to improve safety and comply with best practices.
+The grounding has been tested between the pin at the mains inlet plug and various points on the chassis
+surrounding mains wiring connections and the power supplies and found to be low-resistance and
+reliably connected.
+
