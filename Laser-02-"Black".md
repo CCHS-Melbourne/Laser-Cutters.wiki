@@ -11,20 +11,14 @@
 
 # LCD Error Messages
 
-“READY TO CUT” – machine is ready to cut and laser is armed
-
-“CLOSE COVER(S)” – ensure all 5 covers are properly closed and locked shut*
-
-“E-STOP PRESSED” – twist the E-Stop clockwise to disengage*
-
-“KEY OFF” – turn the Key to the ON position*
-
-“CHECK FLOW RATE” – ensure the chiller is powered on and that liquid is flowing through the laser tube
-
-“CHECK TEMPERATURE 1” – the temperature of the coolant is outside acceptable limits, check the
+* “READY TO CUT” – machine is ready to cut and laser is armed
+* “CLOSE COVER(S)” – ensure all 5 covers are properly closed and locked shut
+* “E-STOP PRESSED” – twist the E-Stop clockwise to disengage
+* “KEY OFF” – turn the Key to the ON position
+* “CHECK FLOW RATE” – ensure the chiller is powered on and that liquid is flowing through the laser tube
+* “CHECK TEMPERATURE 1” – the temperature of the coolant is outside acceptable limits, check the
 chiller is powered on and that liquid is flowing through the laser tube
-
-“CHECK TEMPERATURE 2” – as above
+* “CHECK TEMPERATURE 2” – as above
 
 # If a Fault Occurs
 
