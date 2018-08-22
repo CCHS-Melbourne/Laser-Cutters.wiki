@@ -86,6 +86,17 @@ The grounding has been tested between the pin at the mains inlet plug and variou
 surrounding mains wiring connections and the power supplies and found to be low-resistance and
 reliably connected.
 
+# PSU Wiring:
+
+K+/KLaser
+Test button (not functional on this power supply, does nothing)
+G/IN/5V
+Power control potentiometer
+D+/DSafety
+interlock (close circuit to enable laser)
+5V/L
++5VDC from controller board to fire the laser, accepts PWM @ ~490hz (arduino default)
+
 # Original Specifications
 
 Original Manufacturer: Redsail
