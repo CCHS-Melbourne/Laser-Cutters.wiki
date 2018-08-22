@@ -5,5 +5,5 @@
 * Laser power: 80w
 * Power Range: 6% - 80%
 * Max Speed: 300mm/s
-* Bed size: 950 x 600mm
+* Bed size: 900 x 600mm
 * Software: RD Works 8
