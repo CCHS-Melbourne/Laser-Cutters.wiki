@@ -5,6 +5,8 @@ Many materials not on the approved list produce carcinogenic gasses when cut. Ma
 
 Acrylic
 
+Plywood
+
 Paper / cardboard
 
 ## Forbidden materials:
