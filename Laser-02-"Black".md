@@ -7,8 +7,6 @@
 * Firmware: GRBL
 * Software: CamBam > Pronterface
 
-# Known issues
-
 # LCD Error Messages
 
 * “READY TO CUT” – machine is ready to cut and laser is armed
