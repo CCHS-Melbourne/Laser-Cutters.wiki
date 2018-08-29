@@ -16,7 +16,7 @@ This orders the cuts so that they occur ordered from internal to external. This 
 
 Double click on the layer in the control panel on the right of the screen.
 
-Select **Material Library** and load a setting from the list of materials. All materials cleared to be cut on the machine have settings saved already. Please consult an expert before proceeding if your material is not there. Check the [Materials List](https://github.com/CCHS-Melbourne/LaserCutter/wiki/Materials-List) to see the full list of approved materials.
+Select **Material Library** and load a setting from the list of materials. All materials cleared to be cut on the machine have settings saved already. Check the [Materials List](https://github.com/CCHS-Melbourne/LaserCutter/wiki/Materials-List) to see the full list of approved materials. Please consult an expert before proceeding if your material is not there.
 
 ### Download
 
