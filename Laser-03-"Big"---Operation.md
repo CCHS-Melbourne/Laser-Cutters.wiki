@@ -52,7 +52,7 @@ Each object or set of object that require a particular cut or etch setting can b
 
 To place objects into a layer select the objects, then click one of the 20 colour squares on the lower left of the interface. Your selected objects will now be outlined in the colour of the layer.
 
-Each layer can then have unique settings, preferably selected from the material library.
+Each layer can then have unique settings, preferably selected from the Parameter Library.
 
 ### Layer Limitations
 
