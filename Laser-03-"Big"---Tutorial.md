@@ -6,9 +6,9 @@
 
 Import your **DXF** or **AI** file using the import button from either the file menu or using the Import icon near the left of the top bar.
 
-### Cut order
+### Cut Optimize
 
-Click the button then select **OK**. All the defaults are correct.
+Click the **Cut Optimize** button on the tool bar then select **OK**. All the defaults are correct.
 
 This orders the cuts so that they occur ordered from internal to external. This makes sure that the beam is always cutting on the waste side of the line for dimensional accuracy, and reduces the risk that parts will move as they are cut from the material. 
 
