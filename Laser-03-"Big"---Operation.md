@@ -42,9 +42,15 @@ Does not recognize the contents of DXFs exported from the following programs:
 
 # Layers
 
+![Layers](https://i.imgur.com/N5GXUt3.png)
+
 Each object or set of object that require a particular cut or etch setting can be placed into their own layer.
 
+![Layer Bar](https://i.imgur.com/SQUMy6o.png)
+
 To place objects into a layer select the objects, then click one of the 20 colour squares on the lower left of the interface. Your selected objects will now be outlined in the colour of the layer.
+
+![Parameter Library button](https://i.imgur.com/5IByWI1.png)
 
 Each layer can then have unique settings, preferably selected from the material library.
 
