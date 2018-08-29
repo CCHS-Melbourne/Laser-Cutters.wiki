@@ -4,7 +4,8 @@
 
 ### Import
 
-Import your **DXF** or **AI** file using the import button from either the file menu or using the Import icon near the left of the top bar.
+![Import icon](https://i.imgur.com/SuKPXKS.png)
+Import your **DXF** or **AI** file using either the **Import** button toward the left of the top toolbar or from the file menu.
 
 ### Cut Optimize
 
