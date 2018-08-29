@@ -40,6 +40,8 @@ Does not recognize the contents of DXFs exported from the following programs:
 * Adobe Illustrator
 * Inkscape
 
+**Note:** If you are having problems with your DXF, load it in CamBam and re-export it to DXF. This solves most DXF compatibility issues.
+
 # Layers
 
 ![Layers](https://i.imgur.com/N5GXUt3.png)
