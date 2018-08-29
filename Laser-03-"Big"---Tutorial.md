@@ -18,7 +18,7 @@ This orders the cuts so that they occur ordered from internal to external. This 
 
 ### Select Power and Speed settings from the Parameter Library
 
-![Layers](https://i.imgur.com/N5GXUt3.png)
+![Layers](https://i.imgur.com/ThYvMk6.png)
 
 Double click on the layer in the control panel on the right of the screen.
 
