@@ -44,7 +44,7 @@ Use the arrow buttons to guide the head around the bed. In RD Works, the origin 
 
 ### 7. Check the frame
 
-When the **Frame** button is pressed, the head will trace a rectangle of the outer bounds of where the cut will take place. Use this to make sure that your material is correctly located and the cut will occur where you intend it to.
+When the **Frame** button is pressed, the head will trace a rectangle of the outer bounds of where the cut will take place. Use this to make sure that your material is correctly located and the cut will occur where you intend it to. This is especially useful for maximizing use of materials and scraps.
 
 ### 8. Set the focal depth
 
