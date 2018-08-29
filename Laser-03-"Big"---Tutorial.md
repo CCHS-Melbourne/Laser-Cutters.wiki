@@ -16,11 +16,11 @@ Click the **Cut Optimize** button on the tool bar then select **OK**. All the de
 
 This orders the cuts so that they occur ordered from internal to external. This makes sure that the beam is always cutting on the waste side of the line for dimensional accuracy, and reduces the risk that parts will move as they are cut from the material. 
 
-### Select Power and Speed settings from the Material library
+### Select Power and Speed settings from the Parameter Library
 
 Double click on the layer in the control panel on the right of the screen.
 
-Select **Material Library** and load a setting from the list of materials. All materials cleared to be cut on the machine have settings saved already. Check the [Materials List](https://github.com/CCHS-Melbourne/LaserCutter/wiki/Materials-List) to see the full list of approved materials. Please consult an expert before proceeding if your material is not there.
+Select **Parameter Library** and load a setting from the list of materials. All materials cleared to be cut on the machine have settings saved already. Check the [Materials List](https://github.com/CCHS-Melbourne/LaserCutter/wiki/Materials-List) to see the full list of approved materials. Please consult an expert before proceeding if your material is not there.
 
 ### Download
 
