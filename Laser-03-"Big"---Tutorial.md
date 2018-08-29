@@ -14,7 +14,7 @@ Import your **DXF** or **AI** file using either the **Import** button toward the
 
 Click the **Cut Optimize** button on the tool bar then select **OK**. All the defaults are correct.
 
-This orders the cuts so that they occur ordered from internal to external. This makes sure that the beam is always cutting on the waste side of the line for dimensional accuracy and reduces the risk that parts will move as they are cut from the material. 
+A toolpath will be created with the cuts ordered from internal to external. This makes sure that the beam is always cutting on the waste side of the line for dimensional accuracy and reduces the risk that parts will move as they are cut from the material.
 
 ### 3. Select Power and Speed settings from the Parameter Library
 
