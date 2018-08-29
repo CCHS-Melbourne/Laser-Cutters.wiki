@@ -26,6 +26,8 @@ We're still working out the kinks.
 
 # Importing
 
+![Import icon](https://i.imgur.com/SuKPXKS.png)
+
 RD works supports a number of vector and image formats. Primarily you will be working with DXF as with all scanners at the space, but RD works also supports Adobe Illustrator format. Make sure that your files are formatted in Metric (millimeters) to prevent scaling issues.
 
 ### Importing issues and limitations of RD Works
@@ -50,7 +52,7 @@ Each layer can then have unique settings, preferably selected from the material 
 
 RD Works is limited to 20 layers - one for each of the colours in the lower left of the interface.
 
-# Material Library
+# Parameter Library
 
 **Note: Cutting and etching materials with settings not in the library can result in excessive and unnecessary smoke, flaming, fuming and resudue. This can potentially cause damage to the optics of the laser cutter. We've done the hard work determining the best settings for each material and saved them into the library to so that you don't have to. Please use them.**
 
@@ -61,6 +63,8 @@ Settings for all materials authorized to be cut on the laser cutter are availabl
 Engraving or etching functions in RD Works are known as a 'Scan'
 
 To engrave only a vector outline, just select Cut and choose the appropriate etch setting from the library. This is appropriate for etching the outline of text or surface designs.
+
+![BMP icon](https://i.imgur.com/9yoPhEC.png)
 
 To engrave a raster image (BMP, PNG, JPG) import your image, scale it, then click the 'BMP' button in the top bar. This will take you to the BMP settings interface. From here, follow [this basic tutorial](https://www.youtube.com/watch?v=6rYtFaRngAk) to set up your image. Using settings: Dither > Net Graphic > Frequency=70 has produced the best results to date. Correctly adjusting brightness and contrast takes some practice and changes on an image by image basis.
 
