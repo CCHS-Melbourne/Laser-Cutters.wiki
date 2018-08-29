@@ -5,9 +5,12 @@
 ### Import
 
 ![Import icon](https://i.imgur.com/SuKPXKS.png)
+
 Import your **DXF** or **AI** file using either the **Import** button toward the left of the top toolbar or from the file menu.
 
 ### Cut Optimize
+
+![Cut Optimize icon](https://i.imgur.com/LqSrg27.png)
 
 Click the **Cut Optimize** button on the tool bar then select **OK**. All the defaults are correct.
 
