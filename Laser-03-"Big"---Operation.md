@@ -74,7 +74,7 @@ To engrave only a vector outline, just select Cut and choose the appropriate etc
 
 ![BMP icon](https://i.imgur.com/9yoPhEC.png)
 
-To engrave a raster image (BMP, PNG, JPG) import your image, scale it, then click the 'BMP' button in the top bar. This will take you to the BMP settings interface. From here, follow [this basic tutorial](https://www.youtube.com/watch?v=6rYtFaRngAk) to set up your image. Using settings: Dither > Net Graphic > Frequency=70 has produced the best results to date. Correctly adjusting brightness and contrast takes some practice and changes on an image by image basis.
+To engrave a raster image (BMP, PNG, JPG) import your image, scale it, then click the 'BMP' button in the top bar. This will take you to the BMP settings interface. From here, follow [this basic tutorial](https://www.youtube.com/watch?v=6rYtFaRngAk) to set up your image. Using settings: Dither > Net Graphic > Frequency=50 has produced the best results to date. Correctly adjusting brightness and contrast takes some practice and results vary on an image by image basis.
 
 Your image will have been placed in a layer of its own.  Go into the layer settings and choose the appropriate etching setting from the material library. Eg. 'Acrylic - Etch'
 
