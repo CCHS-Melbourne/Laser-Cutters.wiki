@@ -1,0 +1,57 @@
+# In RD Works:
+
+### Import
+
+Import your **DXF** or **AI** file using the import button from either the file menu or using the Import icon near the left of the top bar.
+
+### Cut order
+
+Click the button then select **OK**. All the defaults are correct.
+
+This orders the cuts so that they occur ordered from internal to external. This makes sure that the beam is always cutting on the waste side of the line for dimensional accuracy, and reduces the risk that parts will move as they are cut from the material. 
+
+### Select Power and Speed settings from the Material library
+
+Double click on the layer in the control panel on the right of the screen.
+
+Select **Material Library** and load a setting from the list of materials. All materials cleared to be cut on the machine have settings saved already. Please consult an expert before proceeding if your material is not there. Check the [Materials List](https://github.com/CCHS-Melbourne/LaserCutter/wiki/Materials-List) to see the full list of approved materials.
+
+### Download
+
+Send your job to the laser cutter by clicking the **Download** button toward the lower right of the interface. Make sure the laser cutter has first been turned on following the [On procedure](https://github.com/CCHS-Melbourne/LaserCutter/wiki/Laser-03-%22Big%22---Operation). When prompted just save your file as DEFAULT and overwrite the existing job.
+
+# On the Laser Cutter:
+
+### Place the material on the bed
+
+### Move the laser head to the origin (where you want the cut to start).
+
+If the material is thicker than the last job, you may need to lower the bed to prevent the head from hitting the side of the material. To do this, press the **Z/U** button, select the Z adjustment option and then press the **Left arrow** to lower the bed and the **Right arrow** to raise it. Press **Esc** when done to exit the menu.
+
+Use the arrow buttons to guide the head around the bed. In RD Works, the origin is wherever the Green square is, typically this is in the top right corner of your part. Align the head appropriately over your material then press **Origin** to set the origin where the head is.
+
+### Check the frame
+
+When the **Frame** button is pressed, the head will trace a rectangle of the outer bounds of where the cut will take place. Use this to make sure that your material is correctly located and the cut will occur where you intend it to.
+
+### Set the focal depth
+
+Press the **Z/U** button, then navigate to the **Auto Z Adjustment** option. Make sure that the Z-height sensor is over your material, then press **Enter**. The machine will automatically raise the bed to the sensor, then lower it to the correct focal depth. Once the bed height is set, press **Esc** to exit the menu.
+
+**!!!** if the procedure is started and the Z-height sensor is not over solid material **Hit the Emergency Stop**. If the Z-height sensor is not triggered by the material and passes through the grid, it will continue to push the bed against the laser head potentially damaging the machine. If then the machine is turned back on before removing the Z-height sensor, the head will return to machine home potentially ripping off the sensor. Please approach an expert and explain what has happened and they will return it to a safe state.
+
+### Turn on the fan
+
+**!!!** Not turning on the fan is the fastest way to destroy the optics in the laser cutter. Not only does the exhaust keep smoke and gasses away from the mirrors, but a compressor that keeps positive pressure and thus all gasses and smoke out of the laser head and away from the lens is also triggered by the fan switch. Never run a cutting operation without the fan running.
+
+### Press Start
+
+Press the **Start/Pause** button to begin your cut. If everything has been done correctly, your part will be cut cleanly and correctly.
+
+### Wait 60 seconds
+
+Leave the fan on and the lid closed for 60 seconds after cutting to allow for smoke and gasses to fully clear the chamber and prevent it for entering the space.
+
+### Clean up after yourself
+
+Remove your parts and all debris and material from the cut bed. Do not leave anything on top of the laser cutter.  
