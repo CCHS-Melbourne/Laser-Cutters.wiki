@@ -50,8 +50,6 @@ Each object or set of object that require a particular cut or etch setting can b
 
 To place objects into a layer select the objects, then click one of the 20 colour squares on the lower left of the interface. Your selected objects will now be outlined in the colour of the layer.
 
-![Parameter Library button](https://i.imgur.com/5IByWI1.png)
-
 Each layer can then have unique settings, preferably selected from the material library.
 
 ### Layer Limitations
@@ -59,6 +57,8 @@ Each layer can then have unique settings, preferably selected from the material 
 RD Works is limited to 20 layers - one for each of the colours in the lower left of the interface.
 
 # Parameter Library
+
+![Parameter Library button](https://i.imgur.com/5IByWI1.png)
 
 **Note: Cutting and etching materials with settings not in the library can result in excessive and unnecessary smoke, flaming, fuming and resudue. This can potentially cause damage to the optics of the laser cutter. We've done the hard work determining the best settings for each material and saved them into the library to so that you don't have to. Please use them.**
 
