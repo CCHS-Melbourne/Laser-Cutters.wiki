@@ -42,7 +42,7 @@ Send your job to the laser cutter by clicking the **Download** button toward the
 
 Use the arrow buttons to guide the head around the bed. In RD Works, the origin is wherever the Green square is, typically this is in the top right corner of your part. Align the laser head appropriately over your material then press **Origin** to set the origin where the head is.
 
-If your material is too thick to fit under the laser head in it current position, you may need to [lower the bed](https://github.com/CCHS-Melbourne/LaserCutter/wiki/Laser-03-%22Big%22---Operation#raising-and-lowering-the-bed) to provide space.
+If your material is too thick to fit under the laser head in at it's current height, you may need to [lower the bed](https://github.com/CCHS-Melbourne/LaserCutter/wiki/Laser-03-%22Big%22---Operation#raising-and-lowering-the-bed).
 
 ### 7. Set the focal depth
 
