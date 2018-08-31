@@ -38,7 +38,7 @@ Send your job to the laser cutter by clicking the **Download** button toward the
 
 ### 5. Place the material on the bed
 
-### 6. Set the Origin
+### 6. Set the origin
 
 Use the arrow buttons to guide the head around the bed. In RD Works, the origin is wherever the Green square is, typically this is in the top right corner of your part. Align the laser head appropriately over your material then press **Origin** to set the origin where the head is.
 
