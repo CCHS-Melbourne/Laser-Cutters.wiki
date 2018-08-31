@@ -38,7 +38,7 @@ Send your job to the laser cutter by clicking the **Download** button toward the
 
 ### 6. Move the laser head to the origin (where you want the cut to start).
 
-If the material is thicker than the last job, you may need to lower the bed to prevent the head from hitting the side of the material. To do this, press the **Z/U** button, select the Z adjustment option and then press the **Left arrow** to lower the bed and the **Right arrow** to raise it. Press **Esc** when done to exit the menu.
+If the material is thicker than the last job, you may need to lower the bed to prevent the head from hitting the side of the material. To do this, press the **Z/U** button, select the **Z Move** option and then press the **Left arrow** to lower the bed and the **Right arrow** to raise it. Press **Esc** when done to exit the menu.
 
 Use the arrow buttons to guide the head around the bed. In RD Works, the origin is wherever the Green square is, typically this is in the top right corner of your part. Align the head appropriately over your material then press **Origin** to set the origin where the head is.
 
@@ -48,7 +48,7 @@ When the **Frame** button is pressed, the head will trace a rectangle of the out
 
 ### 8. Set the focal depth
 
-Press the **Z/U** button, then navigate to the **Auto Z Adjustment** option. Make sure that the Z-height sensor is over your material, then press **Enter**. The machine will automatically raise the bed to the sensor, then lower it to the correct focal depth. Once the bed height is set, press **Esc** to exit the menu.
+Press the **Z/U** button, then navigate to the **Auto Focus** option. Make sure that the Z-height sensor is over your material, then press **Enter**. The machine will automatically raise the bed to the sensor, then lower it to the correct focal depth. Once the bed height is set, press **Esc** to exit the menu.
 
 **!!!** if the procedure is started and the Z-height sensor is not over solid material **Hit the Emergency Stop**. If the Z-height sensor is not triggered by the material and passes through the grid, it will continue to push the bed against the laser head potentially damaging the machine. If then the machine is turned back on before removing the Z-height sensor, the head will return to machine home potentially ripping off the sensor. Please approach an expert and explain what has happened and they will return it to a safe state.
 
