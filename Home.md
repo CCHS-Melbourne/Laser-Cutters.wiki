@@ -28,6 +28,8 @@ Due to the configuration of the exhaust system, Lasers 1 and 2 cannot be used wh
   
 # Coolant System
 
+**!!!** Firing a laser without a coolant system running can significantly reduce the life span of the laser.
+ 
 Lasers 1 and 2 are connected in a loop to the same coolant system. Laser 3 has it's own dedicated coolant system.
 
 # Mirror Alignment
