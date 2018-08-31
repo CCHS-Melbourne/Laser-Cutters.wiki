@@ -7,7 +7,7 @@ Acrylic
 
 Plywood supplied by the space*
 
-Paper / cardboard (not corrugated)
+Paper / cardboard
 
 ## Forbidden materials:
 
