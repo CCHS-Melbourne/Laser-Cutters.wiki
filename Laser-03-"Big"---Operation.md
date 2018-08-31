@@ -80,4 +80,10 @@ Your image will have been placed in a layer of its own.  Go into the layer setti
 
 ### Etching notes
 
-Etching acrylic often looks best when etched from the back, this requires that you flip your text and images horizontally. 
+Etching acrylic often looks best when etched from the back, this requires that you flip your text and images horizontally.
+
+# Manually raising and lowering the bed
+
+Press the **Z/U** button, select the **Z Move** option and then press the **Left arrow** to lower the bed and the **Right arrow** to raise it. Press **Esc** when done to exit the menu.
+
+![Z Move](https://i.imgur.com/asS9xx6.jpg)
