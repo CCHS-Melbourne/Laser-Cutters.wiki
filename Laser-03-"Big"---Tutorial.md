@@ -66,7 +66,7 @@ Press the **Start/Pause** button to begin your cut. If everything has been done 
 
 ### 11. Wait 60 seconds
 
-Leave the fan on and the lid closed for 60 seconds after the cut has completed to allow for smoke and gasses to fully clear the chamber and prevent them from entering the space.
+Leave the fan on and the lid closed for 60 seconds after the cut has completed to allow for smoke and gasses to fully clear the chamber and prevent them from entering the space or your lungs.
 
 ### 12. Clean up after yourself
 
