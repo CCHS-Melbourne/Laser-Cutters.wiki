@@ -38,11 +38,9 @@ Send your job to the laser cutter by clicking the **Download** button toward the
 
 ### 6. Move the laser head to the origin (where you want the cut to start).
 
-If the material is thicker than the last job, you may need to lower the bed to prevent the head from hitting the side of the material. To do this, press the **Z/U** button, select the **Z Move** option and then press the **Left arrow** to lower the bed and the **Right arrow** to raise it. Press **Esc** when done to exit the menu.
-
-![Z Move](https://i.imgur.com/asS9xx6.jpg)
-
 Use the arrow buttons to guide the head around the bed. In RD Works, the origin is wherever the Green square is, typically this is in the top right corner of your part. Align the head appropriately over your material then press **Origin** to set the origin where the head is.
+
+If your material is too thick to fit under the laser head in it current position, you may need to [manually lower the bed](https://github.com/CCHS-Melbourne/LaserCutter/wiki/Laser-03-%22Big%22---Operation#manually-raising-and-lowering-the-bed) to provide space.
 
 ### 7. Check the frame
 
