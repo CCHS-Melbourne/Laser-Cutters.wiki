@@ -8,7 +8,7 @@
 
 Import your **DXF** or **AI** file using either the **Import** button toward the left of the top toolbar or from the file menu.
 
-[Check here](https://github.com/CCHS-Melbourne/LaserCutter/wiki/Laser-03-%22Big%22---Operation#importing-issues-and-limitations-of-rd-works) if RD works is having problems with your file.
+[Check here](https://github.com/CCHS-Melbourne/LaserCutter/wiki/Laser-03-%22Big%22---Operation#importing-issues-and-limitations-of-rd-works) if RD Works is having problems with your file.
 
 ### 2. Cut Optimize
 
