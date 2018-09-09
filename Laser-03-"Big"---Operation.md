@@ -32,7 +32,7 @@ RD works supports a number of vector and image formats. Primarily you will be wo
 
 ### How do I create a DXF?
 
-Most CAD tools will save or export ot DXF. If you're not already familiar with drafting/drawing software that can, we can recommend either OnShape or Fusion 360. Both will allow the exporting of sketches to DXF that RD Works will read. Both are free for hobbyists. 
+Most CAD tools will save or export to DXF. If you're not already familiar with drafting/drawing software that can, we recommend either OnShape or Fusion 360. Both will allow the exporting of sketches to DXF that RD Works will read. Both are free for hobbyists.
 
 ### Importing issues and limitations of RD Works
 
