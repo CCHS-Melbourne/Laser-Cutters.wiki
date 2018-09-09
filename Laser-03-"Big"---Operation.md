@@ -76,7 +76,7 @@ Settings for all materials authorized to be cut on the laser cutter are availabl
 
 Engraving or etching functions in RD Works are known as a 'Scan'
 
-To engrave only a vector outline, just select Cut and choose the appropriate etch setting from the library. This is appropriate for etching the outline of text or surface designs.
+To engrave only a vector outline, just select Cut and choose the appropriate etch setting from the library. This is appropriate for etching the outline of text or surface patterns.
 
 ![BMP icon](https://i.imgur.com/9yoPhEC.png)
 
