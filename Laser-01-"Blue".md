@@ -1,5 +1,3 @@
-# Operational status: Offline
-
 # Specs
 
 * Acquired: 
