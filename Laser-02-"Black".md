@@ -1,5 +1,3 @@
-# Operational status: Offline
-
 # Specs
 
 * Acquired: August 2015 (kindly donated to the CCHS by James Muraca)
