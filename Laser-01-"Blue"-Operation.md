@@ -1,6 +1,4 @@
-# Operational Status
-
-Operational
+# Operational Status: Offline
 
 ### Notes:
 
