@@ -10,14 +10,14 @@ Import your **DXF** or **AI** file using either the **Import** button toward the
 
 [Check here](https://github.com/CCHS-Melbourne/LaserCutter/wiki/Laser-03-%22Big%22---Operation#importing-issues-and-limitations-of-rd-works) if RD Works is having problems with your file.
 
-*** 2. Delete Overlapping Lines
+### 2. Delete Overlapping Lines
 
 ![Import icon](https://i.imgur.com/CdJa9Ij.png)
 
 Highlight your design by dragging a box around it then click the **Delete Overlap** icon then press **OK**.
 Often designs can contain overlapping lines which if not removed will result in the laser cutter taking multiple passes over the same path.
 
-### 2. Cut Optimize
+### 3. Cut Optimize
 
 ![Cut Optimize icon](https://i.imgur.com/LqSrg27.png)
 
@@ -25,7 +25,7 @@ Click the **Cut Optimize** button on the tool bar then select **OK**. All the de
 
 A toolpath will be created with the cuts ordered from internal to external. This makes sure that the beam is always cutting on the waste side of the line for dimensional accuracy and reduces the risk that parts will move as they are cut from the material.
 
-### 3. Select Power and Speed settings from the Parameter Library
+### 4. Select Power and Speed settings from the Parameter Library
 
 ![Layers](https://i.imgur.com/ThYvMk6.png)
 
@@ -35,7 +35,7 @@ Double click on the layer in the control panel on the right of the screen.
 
 Select **Parameter Library** and load a setting from the list of materials. All materials cleared to be cut on the machine have settings saved already. Check the [Materials List](https://github.com/CCHS-Melbourne/LaserCutter/wiki/Materials-List) to see the full list of approved materials. Please consult an expert before proceeding if your material is not there.
 
-### 4. Download
+### 5. Download
 
 ![Download](https://i.imgur.com/yr6ifaf.png)
 
@@ -43,15 +43,15 @@ Send your job to the laser cutter by clicking the **Download** button toward the
 
 ## On the Laser Cutter:
 
-### 5. Place the material on the bed
+### 6. Place the material on the bed
 
-### 6. Set the origin
+### 7. Set the origin
 
 Use the arrow buttons to guide the head around the bed. In RD Works, the origin is wherever the center of the Green square is, typically this is in the top right corner of your part. Align the laser head appropriately over your material then press **Origin** to set the origin where the head is.
 
 If your material is too thick to fit under the laser head in at it's current height, you may need to [lower the bed](https://github.com/CCHS-Melbourne/LaserCutter/wiki/Laser-03-%22Big%22---Operation#raising-and-lowering-the-bed).
 
-### 7. Set the focal depth
+### 8. Set the focal depth
 
 Press the **Z/U** button, then navigate to the **Auto Focus** option. Make sure that the Z-height sensor is over your material, then press **Enter**. The machine will automatically raise the bed to the sensor, then lower it to the correct focal depth. Once the bed height is set, press **Esc** to exit the menu.
 
@@ -59,22 +59,22 @@ Press the **Z/U** button, then navigate to the **Auto Focus** option. Make sure 
 
 **!!!** if the procedure is started and the Z-height sensor is not over solid material **Hit the Emergency Stop**. If the Z-height sensor is not triggered by the material and passes through the grid, it will continue to push the bed against the laser head potentially damaging the machine. If then the machine is turned back on before removing the Z-height sensor, the head will return to machine home potentially ripping off the sensor. Please approach an expert and explain what has happened and they will return it to a safe state.
 
-### 8. Check the frame
+### 9. Check the frame
 
 When the **Frame** button is pressed, the head will trace a rectangle of the outer bounds of where the cut will take place. Use this to help determine that your material is correctly located and the cut will occur where you intend it to. This is especially useful for maximizing use of materials and scraps, or for determining that you pressed **Origin** correctly in step 6.
 
-### 9. Turn on the fan
+### 10. Turn on the fan
 
 **!!!** Not turning on the fan is the fastest way to destroy the optics in the laser cutter. Not only does the exhaust keep smoke and gasses away from the mirrors, but a compressor that keeps positive pressure and thus all gasses and smoke out of the laser head and away from the lens is also triggered by the fan switch. Never start an operation without the fan running.
 
-### 10. Press Start
+### 11. Press Start
 
 Press the **Start/Pause** button to begin your cut. If everything has been done correctly, your part will be cut cleanly and correctly.
 
-### 11. Wait 60 seconds
+### 12. Wait 60 seconds
 
 Leave the fan on and the lid closed for 60 seconds after the cut has completed to allow for smoke and gasses to fully clear the chamber and prevent them from entering the space or your lungs.
 
-### 12. Clean up after yourself
+### 13. Clean up after yourself
 
 Remove your parts and all debris and material from the cut bed. Keep the surface on top of the laser cutter clear.  
