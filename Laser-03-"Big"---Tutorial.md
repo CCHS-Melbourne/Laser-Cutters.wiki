@@ -10,6 +10,13 @@ Import your **DXF** or **AI** file using either the **Import** button toward the
 
 [Check here](https://github.com/CCHS-Melbourne/LaserCutter/wiki/Laser-03-%22Big%22---Operation#importing-issues-and-limitations-of-rd-works) if RD Works is having problems with your file.
 
+*** 2. Delete Overlapping Lines
+
+![Import icon](https://i.imgur.com/CdJa9Ij.png)
+
+Highlight your design by dragging a box around it then click the **Delete Overlap** icon then press **OK**.
+Often designs can contain overlapping lines which if not removed will result in the laser cutter taking multiple passes over the same path.
+
 ### 2. Cut Optimize
 
 ![Cut Optimize icon](https://i.imgur.com/LqSrg27.png)
