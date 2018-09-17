@@ -58,7 +58,7 @@ When the **Frame** button is pressed, the head will trace a rectangle of the out
 
 ### 9. Turn on the fan
 
-**!!!** Not turning on the fan is the fastest way to destroy the optics in the laser cutter. Not only does the exhaust keep smoke and gasses away from the mirrors, but a compressor that keeps positive pressure and thus all gasses and smoke out of the laser head and away from the lens is also triggered by the fan switch. Never run an operation without the fan running.
+**!!!** Not turning on the fan is the fastest way to destroy the optics in the laser cutter. Not only does the exhaust keep smoke and gasses away from the mirrors, but a compressor that keeps positive pressure and thus all gasses and smoke out of the laser head and away from the lens is also triggered by the fan switch. Never start an operation without the fan running.
 
 ### 10. Press Start
 
