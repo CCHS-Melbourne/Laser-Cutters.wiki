@@ -35,6 +35,10 @@ Double click on the layer in the control panel on the right of the screen.
 
 Select **Parameter Library** and load a setting from the list of materials. All materials cleared to be cut on the machine have settings saved already. Check the [Materials List](https://github.com/CCHS-Melbourne/LaserCutter/wiki/Materials-List) to see the full list of approved materials. Please consult an expert before proceeding if your material is not there.
 
+# Also have something you'd like to engrave?
+
+If your design also includes an Etch/Engrave component, please read the [Etching /Engraving](https://github.com/CCHS-Melbourne/LaserCutter/wiki/Laser-03-%22Big%22---Operation#etching--engraving) portion of the Laser Operation guide.
+
 ### 5. Download
 
 ![Download](https://i.imgur.com/yr6ifaf.png)
