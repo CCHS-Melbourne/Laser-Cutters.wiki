@@ -78,7 +78,7 @@ Settings for all materials authorized to be cut on the laser cutter are availabl
 
 # Etching / Engraving
 
-To engrave only a vector outline, set up your design as you would for a normal cut in it's own layer, then choose the appropriate **Etch - Vector** setting from the parameter library. This is appropriate for etching the outline of text or surface patterns. It may be helpful to **Group** the shapes of complex designs together to make them easier to work with.
+To engrave vector linework, set up your design as you would for a normal cut in it's own layer, then double click the layer and choose the appropriate **Etch - Vector** setting from the parameter library. This is appropriate for etching the outline of text or surface patterns. It may be helpful to **Group** the shapes of complex designs together to make them easier to work with.
 
 ![BMP icon](https://i.imgur.com/9yoPhEC.png)
 
