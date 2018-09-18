@@ -74,11 +74,13 @@ RD Works is limited to 20 layers - one for each of the colours in the lower left
 
 **Note: Cutting and etching materials with settings not in the library can result in excessive and unnecessary smoke, flaming, fuming and residue. This can potentially cause damage to the optics of the laser cutter. We've done the hard work determining the best settings for each material and saved them into the library to so that you don't have to. Please use them.**
 
+Access the Parameter Library by double clicking on a layer in the layer interface, then selecting Parameter Library. Select the appropriate setting, then click **Load**.
+
 Settings for all materials authorized to be cut on the laser cutter are available in the Parameter Library. If your material is not there, you should not be cutting it. If the settings do not cut materials as expected, please consult someone familiar with the machine as something may be wrong. 
 
 # Etching / Engraving
 
-To engrave vector linework, set up your design as you would for a normal cut in it's own layer, then double click the layer and choose the appropriate **Etch - Vector** setting from the parameter library. This is appropriate for etching the outline of text or surface patterns. It may be helpful to **Group** the shapes of complex designs together to make them easier to work with.
+To engrave vector linework, set up your design as you would for a normal cut in it's own layer, then double click the layer and load the appropriate **Etch - Vector** setting from the parameter library. This is appropriate for etching the outline of text or surface patterns. It may be helpful to **Group** the shapes of complex designs together to make them easier to work with.
 
 ![BMP icon](https://i.imgur.com/9yoPhEC.png)
 
