@@ -84,11 +84,11 @@ To engrave vector linework, set up your design as you would for a normal cut in 
 
 ![BMP icon](https://i.imgur.com/9yoPhEC.png)
 
-Etching a rastor image in RD Works are known as a 'Scan'
+Etching a raster image in RD Works is known as a 'Scan'
 
 To engrave a raster image (BMP, PNG, JPG) import your image, scale it, then click the 'BMP' button in the top bar. This will take you to the BMP settings interface. For grayscale images, using settings: Dither > Net Graphic > Frequency=50 has produced the best results to date. Click **Apply To View** to see how the your image will be rendered. Correctly adjusting brightness and contrast takes some practice and results vary on an image by image basis, after each refresh the image by clicking Apply To View.
 
-For an image with clear black and white design, use setting: Dither > Black And White. Then slide the contrast bar till your image looks best. Click **Apply To View** after each change.
+For an image with clear black and white design, use setting: Dither > Black And White. Then slide the contrast bar until your image looks best. Click **Apply To View** after each change.
 
 Your image will have been placed in a layer of its own.  Go into the layer settings and choose the appropriate etching setting from the material library. Eg. 'Acrylic - Etch Scan'
 
