@@ -48,6 +48,10 @@ We've had scaling issues with DXF files created by Inkscape. Use at your own ris
 
 **Note:** If you are having problems with your DXF, load it into CamBam and re-export it to DXF. This solves most DXF compatibility issues to date.
 
+# Shift-Clicking
+
+Select multiple objects at once by dragging a box around them. Add and remove objects from a current selection by Shift-Clicking as with many other programmes. 
+
 # Layers
 
 ![Layers](https://i.imgur.com/N5GXUt3.png)
@@ -80,9 +84,11 @@ To engrave only a vector outline, set up your design as you would for a normal c
 
 Etching a rastor image in RD Works are known as a 'Scan'
 
-To engrave a raster image (BMP, PNG, JPG) import your image, scale it, then click the 'BMP' button in the top bar. This will take you to the BMP settings interface. From here, follow [this basic tutorial](https://www.youtube.com/watch?v=6rYtFaRngAk) to set up your image. Using settings: Dither > Net Graphic > Frequency=50 has produced the best results to date. Correctly adjusting brightness and contrast takes some practice and results vary on an image by image basis.
+To engrave a raster image (BMP, PNG, JPG) import your image, scale it, then click the 'BMP' button in the top bar. This will take you to the BMP settings interface. For grayscale images, using settings: Dither > Net Graphic > Frequency=50 has produced the best results to date. Click **Apply To View** to see how the your image will be rendered. Correctly adjusting brightness and contrast takes some practice and results vary on an image by image basis, after each refresh the image by clicking Apply To View.
 
-Your image will have been placed in a layer of its own.  Go into the layer settings and choose the appropriate etching setting from the material library. Eg. 'Acrylic - Etch'
+For an image with clear black and white design, use setting: Dither > Black And White. Then slide the contrast bar till your image looks best. Click **Apply To View** after each change.
+
+Your image will have been placed in a layer of its own.  Go into the layer settings and choose the appropriate etching setting from the material library. Eg. 'Acrylic - Etch Scan'
 
 ### Etching notes
 
