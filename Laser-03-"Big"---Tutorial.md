@@ -81,4 +81,4 @@ Leave the fan on and the lid closed for 60 seconds after the cut has completed t
 
 ### 13. Clean up after yourself
 
-Remove your parts and all debris and material from the cut bed. Keep the surface on top of the laser cutter clear.  
+Remove your parts and all debris and material from the cut bed. Keep the surface on top of the laser cutter clear. Delete all files left on the desktop of the computer. Anything left on the computer may be deleted without warning.
