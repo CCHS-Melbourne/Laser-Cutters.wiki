@@ -4,6 +4,6 @@
 * Laser type: CO2 Glass sealed laser tube
 * Laser power: 80w
 * Power Range: 6% - 80%
-* Max Speed: 300mm/s
+* Max Speed: 400mm/s
 * Max cut area: 990 x 580mm
 * Software: RD Works 8
