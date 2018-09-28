@@ -65,7 +65,7 @@ Press the **Z/U** button, then navigate to the **Auto Focus** option. Make sure 
 
 ### 9. Check the frame
 
-When the **Frame** button is pressed, the head will trace a rectangle of the outer bounds of where the cut will take place. Use this to help determine that your material is correctly located and the cut will occur where you intend it to. This is especially useful for maximizing use of materials and scraps, or for determining that you pressed **Origin** correctly in step 6.
+When the **Frame** button is pressed, the head will trace a rectangle of the outer bounds of where the cut will take place. Use this to help determine that your material is correctly located and the cut will occur where you intend it to. This is especially useful for maximizing use of materials and scraps, or for determining that you pressed **Origin** correctly in step 7.
 
 ### 10. Turn on the fan
 
