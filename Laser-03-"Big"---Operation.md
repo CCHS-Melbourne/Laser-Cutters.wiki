@@ -100,7 +100,7 @@ Your image will have been placed in a layer of its own.  Go into the layer setti
 
 ### Etching notes
 
-Etching acrylic often looks best when etched from the back, this requires that you flip your text and images horizontally.
+Etching acrylic often looks best when etched from the back, this requires that you flip your text and images horizontally using the **Horz Mirror** option from the Draw menu.
 
 # Raising and lowering the bed
 
