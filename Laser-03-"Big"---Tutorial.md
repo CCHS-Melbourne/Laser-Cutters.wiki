@@ -49,6 +49,8 @@ Send your job to the laser cutter by clicking the **Download** button toward the
 
 ### 6. Place the material on the bed
 
+Often materials can be marked on the underside when the laser hits the cut bed. To minimize this issue, make use of scrap pieces of the same thickness or use ball bearings to space your material from the bed. Make sure to consider where the cut will occur and place your spacers accordingly. If your design contains fast detailed movements of the laser head, there is potential for your material to move on top of your spacers. Take this into consideration when choosing to use spacers and how you use them.
+
 ### 7. Set the origin
 
 Use the arrow buttons to guide the head around the bed. In RD Works, the origin is wherever the center of the Green square is, typically this is in the top right corner of your part. Align the laser head appropriately over your material then press **Origin** to set the origin where the head is.
@@ -60,6 +62,8 @@ If your material is too thick to fit under the laser head in at it's current hei
 Press the **Z/U** button, then navigate to the **Auto Focus** option. Make sure that the Z-height sensor is over your material, then press **Enter**. The machine will automatically raise the bed to the sensor, then lower it to the correct focal depth. Once the bed height is set, press **Esc** to exit the menu.
 
 ![Auto Focus](https://i.imgur.com/nNz31at.jpg)
+
+If you've used spacers to keep your material off the bed, it's best to place the sensor above a spacer to prevent flexing of the material during the process and thus setting an incorrect focal depth.
 
 **!!!** if the procedure is started and the Z-height sensor is not over solid material **Hit the Emergency Stop**. If the Z-height sensor is not triggered by the material and passes through the grid, it will continue to push the bed against the laser head potentially damaging the machine. If then the machine is turned back on before removing the Z-height sensor, the head will return to machine home potentially ripping off the sensor. Please approach an expert and explain what has happened and they will return it to a safe state.
 
