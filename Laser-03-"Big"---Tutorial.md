@@ -14,7 +14,7 @@ Import your **DXF** or **AI** file using either the **Import** button toward the
 
 ![Import icon](https://i.imgur.com/CdJa9Ij.png)
 
-Highlight your design by dragging a box around it then click the **Delete Overlap** icon then press **OK**.
+Highlight your design by dragging a box around it, click the **Delete Overlap** icon then press **OK**.
 Often designs can contain overlapping lines which if not removed will result in the laser cutter taking multiple passes over the same path.
 
 ### 3. Cut Optimize
