@@ -24,6 +24,10 @@ We're still working out the kinks.
 * **Do NOT** turn off the chiller power switch. It will turn off automatically and resume next time the cutter is turned on.
 * Remove all materials from the top of the laser cutter.
 
+# RD Works Software Issues
+
+RD Works is prone to software glitching. There are a number of config files which get overwritten with each use, this leads to file corruption and has happened on multiple occasions. If this occurs, overwrite the config files in C:\RDWorks with backup version. 
+
 # Importing
 
 ![Import icon](https://i.imgur.com/SuKPXKS.png)
@@ -51,10 +55,6 @@ May have problems recognizing the contents of DXFs exported from the following p
 We've had scaling issues with DXF files created by Inkscape. Use at your own risk if accuracy is important. If you are already familiar with Inkscape try creating a bounding box of known size that you can then check and resize after importing if necessary.
 
 **Note:** If you are having problems with your DXF, load it into CamBam and re-export it to DXF. This solves most DXF compatibility issues to date.
-
-# RD Works Software Issues
-
-RD Works is prone to software glitching. There are a number of config files which get overwritten with each use, this leads to file corruption and has happened on multiple occasions. If this occurs, overwrite the config files in C:\RDWorks with backup version. 
 
 # Shift-Clicking
 
