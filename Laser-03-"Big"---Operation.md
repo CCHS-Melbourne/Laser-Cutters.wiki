@@ -94,11 +94,11 @@ Etching a raster image in RD Works is known as a 'Scan'
 
 To engrave a raster image (BMP, PNG, JPG) import your image, scale it, then click the **'BMP'** button in the top bar. This will take you to the BMP settings interface.
 
- For grayscale images,  use either Net Graphic or Dot Graphic for best results.
+For grayscale images,  use either Net Graphic or Dot Graphic for best results.
 
 **Net Graphic** renders the image with a newspaper print effect. At higher frequency it is prone to moiré effect distortion, so we recommend frequency setting below 50. Click **Apply To View** to see how the your image will be rendered. Correctly adjusting brightness and contrast takes some practice and results vary on an image by image basis, after each change refresh the image by clicking Apply To View.
 
-**Dot Grahpic** mode works very well if there is clear spacing between each line like TV scanlines. After selecting Net Graphic mode, go to the parameter setting by clicking on the layer and after selecting the appropriate etch setting from the parameter library, and [change the line interval to 0.4](https://i.imgur.com/stjKl56.png). This setting produces excellent results. The increased space between lines also significantly reduces etch times. We highly recommend this mode. If the settings are left with tight line intervals, Dot Graphic etching produces less clear results.
+**Dot Grahpic** mode works very well on acrylic if there is clear spacing between each line like TV scanlines. After selecting Dot Graphic mode, go to the parameter setting by clicking on the layer and after selecting the appropriate etch setting from the parameter library, and [change the line interval to 0.4](https://i.imgur.com/stjKl56.png). This setting produces excellent results. The increased space between lines also significantly reduces etch times. We highly recommend this mode. Dot Graphic etching produces less clear results if the settings are left with tight line intervals.
 
 For an image with clear black and white design, use setting: Dither > Black And White. Then slide the contrast bar until your image looks best. Click **Apply To View** after each change.
 
