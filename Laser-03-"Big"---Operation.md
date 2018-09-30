@@ -52,6 +52,10 @@ We've had scaling issues with DXF files created by Inkscape. Use at your own ris
 
 **Note:** If you are having problems with your DXF, load it into CamBam and re-export it to DXF. This solves most DXF compatibility issues to date.
 
+# RD Works Software Issues
+
+RD Works is prone to software glitching. There are a number of config files which get overwritten with each use, this leads to file corruption and has happened on multiple occasions. If this occurs, overwrite the config files in C:\RDWorks with backup version. 
+
 # Shift-Clicking
 
 Select multiple objects at once by dragging a box around them. Add and remove objects from a current selection by Shift-Clicking as with many other programmes. 
