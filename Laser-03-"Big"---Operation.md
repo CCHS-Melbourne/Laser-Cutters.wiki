@@ -26,7 +26,7 @@ We're still working out the kinks.
 
 # RD Works Software Issues
 
-RD Works is prone to software glitching. There are a number of config files which get overwritten with each use, this leads to file corruption and has happened on multiple occasions. If this occurs, overwrite the config files in C:\RDWorks with backup version. 
+RD Works is prone to software glitching. There are a number of config files which get overwritten with each use, this leads to file corruption and has happened on multiple occasions. If this occurs, consult an expert to determine if overwriting the config files from the backup is appropriate.
 
 # Importing
 
