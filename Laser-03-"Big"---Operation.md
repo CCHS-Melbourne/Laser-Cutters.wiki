@@ -34,8 +34,9 @@ RD works supports a number of vector and image formats. Primarily you will be wo
 
 Most CAD tools will save or export to DXF. If you're not already familiar with drafting/drawing software that can, we recommend either OnShape or Fusion 360. Both will allow the exporting of sketches to DXF that RD Works will read. Both are free for hobbyists.
 
-To export from OnShape right-click on any face to get the option to export to DXF. 
-To export from Fusion 360 right-click the sketch in the browser to get the option to Save as DXF.
+To export from **OnShape**, right-click on any face to get the option to **Export to DXF**/DWG.
+ 
+To export from **Fusion 360**, right-click the sketch in the browser to get the option to **Save as DXF**.
 
 ### Importing issues and limitations of RD Works
 
