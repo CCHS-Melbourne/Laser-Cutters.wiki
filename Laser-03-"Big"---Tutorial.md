@@ -33,7 +33,7 @@ Double click on the layer in the control panel on the right of the screen.
 
 ![Parameter Library button](https://i.imgur.com/5IByWI1.png)
 
-Select **Parameter Library** and load a setting from the list of materials. All materials cleared to be cut on the machine have settings saved already. Check the [Materials List](https://github.com/CCHS-Melbourne/LaserCutter/wiki/Materials-List) to see the full list of approved materials. Please consult an expert before proceeding if your material is not there.
+Select **Parameter Library** and **Load** a setting from the list of materials. All materials cleared to be cut on the machine have settings saved already. Check the [Materials List](https://github.com/CCHS-Melbourne/LaserCutter/wiki/Materials-List) to see the full list of approved materials. Please consult an expert before proceeding if your material is not there.
 
 ### Also have something you'd like to engrave?
 
