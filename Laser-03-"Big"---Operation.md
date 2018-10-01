@@ -110,6 +110,15 @@ Your image will have been placed in a layer of its own.  Go into the layer setti
 
 Etching acrylic often looks best when etched from the back, this requires that you flip your text and images horizontally using the **Horz Mirror** option from the Draw menu.
 
+### Beam Offset
+
+Usually laser cutter software has an option to cut on the inside or outside of a line by a defined amount so that the kerf of the laser remains on the waste side of your piece. This option in RDWorks v8 is called **Sew**. In other versions of the software it contains inward and outward options. Unfortunately, in this version of the software the option does not exist and will always cut on the inward side if Sew Compensation is enabled.
+
+![Polygon Offset Icon](https://i.imgur.com/5jSmgPF.png)
+
+If sub-millimeter accuracy is important to your job, offset your lines using the **Offset Polygon** tool, define an offset of 0.12mm and select **Delete Artwork** to remove the existing line in the same step.
+
+
 # Raising and lowering the bed
 
 Press the **Z/U** button, select the **Z Move** option and then press the **Left arrow** to lower the bed and the **Right arrow** to raise it. Press **Esc** when done to exit the menu.
