@@ -48,7 +48,8 @@ This image shows the buildup of particulate matter on the lens and [in the barre
 
 * Use only 100% isopropyl alcohol.
 * Clean using an outward wipe from the center using a cotton bud, take care not to leave cotton fibers behind.
-* Be careful to avoid touching the lens directly with your fingers.
+* Avoid touching the lens directly with your fingers.
+* Take extreme care to avoid moving the mirrors.
 
 # File Formats
 
