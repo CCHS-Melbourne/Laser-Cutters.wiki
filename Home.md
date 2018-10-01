@@ -47,8 +47,8 @@ Lenses and mirrors require semi-regular cleaning to keep the optics performing a
 This image shows the buildup of particulate matter on the lens and [in the barrel](https://i.imgur.com/UYC8XHU.jpg) after only 8 weeks of use. This period included some, but not a significant amount of plywood cutting. Clean the lens at regular intervals, especially if a lot of fibrous material are being cut.
 
 * Use only 100% isopropyl alcohol.
-* Clean using an outward wipe from the center using a cotton bud, cotton rag or soft paper.
-* Avoid leaving any oils from your fingers on any surface.
+* Clean using an outward wipe from the center using a cotton bud, take care not to leave cotton fibers behind.
+* Be careful to avoid touching the lens directly with your fingers.
 
 # File Formats
 
