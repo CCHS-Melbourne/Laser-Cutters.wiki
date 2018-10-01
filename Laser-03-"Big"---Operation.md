@@ -124,3 +124,7 @@ If sub-millimeter accuracy is important to your job, offset your lines using the
 Press the **Z/U** button, select the **Z Move** option and then press the **Left arrow** to lower the bed and the **Right arrow** to raise it. Press **Esc** when done to exit the menu.
 
 ![Z Move](https://i.imgur.com/asS9xx6.jpg)
+
+Lens and Mirror Maintenance 
+
+Lenses and mirrors should be [cleaned periodically](https://github.com/CCHS-Melbourne/LaserCutter/wiki#lens-and-mirror-maintenance) depending on how much the laser is being used and what is being cut. Acrylic seems to be somewhat neutral, however plywood and fibrous materials leave particulate matter and oils on the lens that can damage it over time. Once every 4-6 weeks would be appropriate would be an appropriate interval to clean the lens, less often for mirrors.
