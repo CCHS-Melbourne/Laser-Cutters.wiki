@@ -116,7 +116,7 @@ Usually laser cutter software has an option to cut on the inside or outside of a
 
 ![Polygon Offset Icon](https://i.imgur.com/5jSmgPF.png)
 
-If sub-millimeter accuracy is important to your job, offset your lines using the **Offset Polygon** tool, define an offset of 0.12mm and select **Delete Artwork** to remove the existing line in the same step.
+If sub-millimeter accuracy is important to your job, offset your lines using the **Offset Polygon** tool (icon shown above), define an offset of 0.12mm and select **Delete Artwork** to remove the existing line in the same step.
 
 
 # Raising and lowering the bed
