@@ -23,7 +23,7 @@ Often designs can contain overlapping lines which if not removed will result in 
 
 Click the **Cut Optimize** button on the tool bar then select **OK**. All the defaults are correct.
 
-A toolpath will be created with the cuts ordered from internal to external. This makes sure that the beam is always cutting on the waste side of the line for dimensional accuracy and reduces the risk that parts will move as they are cut from the material.
+A toolpath will be created with the cuts ordered from internal to external. This reduces the risk that parts will move as they are cut from the material.
 
 ### 4. Select Power and Speed settings from the Parameter Library
 
