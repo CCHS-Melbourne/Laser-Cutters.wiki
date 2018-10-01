@@ -74,7 +74,7 @@ Each layer can then have unique settings, preferably selected from the Parameter
 
 ### Suppressing Layers
 
-Your job may be complicated or you may be trying a new creative techniques where a job is best split into multiple parts. Suppress and enable individual layers by double clicking the **'Yes'** in the layer control to [toggle the Output to 'No'](https://i.imgur.com/RdKEqQK.png).
+Your job may be complicated or you may be trying a new creative techniques where a job is best split into multiple parts. Suppress and enable individual layers by [double clicking the **'Yes'** in the layer control](https://i.imgur.com/RdKEqQK.png) to toggle the Output to **'No'**.
 
 ### Layer Limitations
 
