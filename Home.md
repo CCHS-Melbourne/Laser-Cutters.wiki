@@ -39,7 +39,7 @@ Precise mirror alignment is essential to the proper function of the laser cutter
 [Mirror alignment guide.](https://github.com/CCHS-Melbourne/LaserCutter/wiki/Mirror-Alignment)
 Video: [A comprehensive YouTube tutorial of an alignment process.](https://www.youtube.com/watch?v=e1c3keOKL6Y)
 
-# Cleaning Lenses and Mirrors
+# Lens and Mirror Maintenance
 
 Lenses and mirrors require semi-regular cleaning to keep the optics performing at optimal levels. 
 
