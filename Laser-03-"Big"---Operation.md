@@ -64,7 +64,7 @@ Select multiple objects at once by dragging a box around them. Add and remove ob
 
 ![Layers](https://i.imgur.com/N5GXUt3.png)
 
-Each object or set of object that require a particular cut or etch setting can be placed into their own layer.
+Each object or set of objects that require a particular cut or etch setting can be placed into their own layer.
 
 ![Layer Bar](https://i.imgur.com/SQUMy6o.png)
 
