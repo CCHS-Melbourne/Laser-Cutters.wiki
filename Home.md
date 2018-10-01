@@ -44,7 +44,7 @@ Video: [A comprehensive YouTube tutorial of an alignment process.](https://www.y
 Lenses and mirrors require semi-regular cleaning to keep the optics performing at optimal levels. 
 
 ![Particulate matter on focusing lens](https://i.imgur.com/VmrkddI.jpg)
-This image shows the buildup of particulate matter on the lens and [in the barrel](https://i.imgur.com/UYC8XHU.jpg) after only 8 weeks of use. This period included some, but not a significant amount of plywood cutting. Clean the lens at regular intervals, especially if a lot of fibrous material are being cut.
+This image shows the buildup of particulate matter on the lens and [in the barrel](https://i.imgur.com/UYC8XHU.jpg) after only 8 weeks of use. This period included some, but not a significant amount of plywood cutting. Clean the lens at regular intervals, especially if a lot of fibrous materials are being cut.
 
 * Use only 100% isopropyl alcohol.
 * Clean using an outward wipe from the center using a cotton bud, take care not to leave cotton fibers behind.
