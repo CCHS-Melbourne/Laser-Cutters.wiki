@@ -72,6 +72,10 @@ To place objects into a layer select the objects, then click one of the 20 colou
 
 Each layer can then have unique settings, preferably selected from the Parameter Library.
 
+### Suppressing Layers
+
+Your job may be complicated or you may be trying a new creative techniques where a job is best split into multiple parts. Suppress and enable individual layers by double clicking the **'Yes'** in the layer control to [toggle the Output to 'No'](https://i.imgur.com/RdKEqQK.png).
+
 ### Layer Limitations
 
 RD Works is limited to 20 layers - one for each of the colours in the lower left of the interface.
