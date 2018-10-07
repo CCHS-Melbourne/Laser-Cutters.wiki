@@ -77,7 +77,7 @@ When the **Frame** button is pressed, the head will trace a rectangle of the out
 
 ### 11. Press Start
 
-Press the **Start/Pause** button to begin your cut. If everything has been done correctly, your part will be cut cleanly and correctly.
+Press the **Start/Pause** button to begin your cut. Keep an eye on your job to make sure that everything happens as expected. In case of fire, hit the emergency stop button immediately. There is a fire extinguisher attached to the pigeon holes nearby the machine if necessary.
 
 ### 12. Wait 60 seconds
 
