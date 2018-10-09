@@ -19,7 +19,7 @@ Any material containing chlorine
 
 Plywood not supplied by the space.*
 
-MDF not supplied by the space.*
+MDF
 
 Polypropylene (melts badly, leaves dense residue)
 
