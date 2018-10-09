@@ -15,6 +15,8 @@ PVC
 
 Vinyl
 
+Polypropylene
+
 Any material containing chlorine
 
 Plywood not supplied by the space.*
