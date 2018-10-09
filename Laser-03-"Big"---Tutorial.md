@@ -61,9 +61,9 @@ If your material is too thick to fit under the laser head in at it's current hei
 
 Press the **Z/U** button, then navigate to the **Auto Focus** option. Make sure that the Z-height sensor is over your material, then press **Enter**. The machine will automatically raise the bed to the sensor, then lower it to the correct focal depth. Once the bed height is set, press **Esc** to exit the menu.
 
-![Auto Focus](https://i.imgur.com/nNz31at.jpg)
-
 If you've used spacers to keep your material off the bed, it's best to place the sensor above a spacer to prevent flexing of the material during the process and thus setting an incorrect focal depth.
+
+![Auto Focus](https://i.imgur.com/nNz31at.jpg)
 
 **!!!** if the procedure is started and the Z-height sensor is not over solid material **Hit the Emergency Stop**. If the Z-height sensor is not triggered by the material and passes through the grid, it will continue to push the bed against the laser head potentially damaging the machine. If then the machine is turned back on before removing the Z-height sensor, the head will return to machine home potentially ripping off the sensor. Please approach an expert and explain what has happened and they will return it to a safe state.
 
