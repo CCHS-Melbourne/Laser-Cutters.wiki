@@ -15,14 +15,12 @@ PVC
 
 Vinyl
 
-Polypropylene
-
 Any material containing chlorine
 
 Plywood not supplied by the space.*
 
 MDF not supplied by the space.*
 
-
+Polypropylene (leaves dense residue)
 
 *Depending on the manufacturer, plywood and MDF may contain glues which produce gasses which can damage the optics of the lasers (a lesson learned the expensive way). For this reason we only allow the cutting of plywood and MDF which has been sourced by the space and made available for cutting.
