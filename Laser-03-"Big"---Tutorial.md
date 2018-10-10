@@ -59,8 +59,6 @@ If you've used spacers to keep your material off the bed, it's best to place the
 
 ![Auto Focus](https://i.imgur.com/nNz31at.jpg)
 
-**!!!** if the procedure is started and the Z-height sensor is not over solid material **Hit the Emergency Stop**. If the Z-height sensor is not triggered by the material and passes through the grid, it will continue to push the bed against the laser head potentially damaging the machine. If then the machine is turned back on before removing the Z-height sensor, the head will return to machine home potentially ripping off the sensor. Please approach an expert and explain what has happened and they will return it to a safe state.
-
 ### 8. Set the origin
 
 Use the arrow buttons to guide the head around the bed. In RD Works, the origin is wherever the center of the Green square is, typically this is in the top right corner of your part. Align the laser head appropriately over your material then press **Origin** to set the origin where the head is.
