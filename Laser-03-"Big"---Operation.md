@@ -82,9 +82,9 @@ RD Works is limited to 20 layers - one for each of the colours in the lower left
 
 # Parameter Library
 
-![Parameter Library button](https://i.imgur.com/5IByWI1.png)
-
 **Note: Cutting and etching materials with settings not in the library can result in excessive and unnecessary smoke, flaming, fuming and residue. This can potentially cause damage to the optics of the laser cutter. We've done the hard work determining the best settings for each material and saved them into the library to so that you don't have to. Please use them.**
+
+![Parameter Library button](https://i.imgur.com/5IByWI1.png)
 
 Access the Parameter Library by double clicking on a layer in the layer interface, then selecting Parameter Library. Select the appropriate setting, then click **Load**.
 
