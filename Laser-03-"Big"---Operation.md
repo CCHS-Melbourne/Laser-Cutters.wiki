@@ -112,7 +112,7 @@ Your image will have been placed in a layer of its own.  Go into the layer setti
 
 ### Etching notes
 
-Etching acrylic often looks best when etched from the back, this requires that you flip your text and images horizontally using the **Horz Mirror** option from the Draw menu. Acrlyic also etches white, so you will need to invert your image to get a positive result.
+Etching acrylic often looks best when etched from the back, this requires that you flip your text and images horizontally using the **Horz Mirror** option from the Draw menu. Acrlyic etches with a white appearance, so you will need to invert your image to get a positive result.
 
 When etching plywood, the laser will ablate rather than char the surface if correctly focused. Try dropping the bed height by ~5mm to take the beam just slightly out of the focal point. If your job includes both cuts and etching, you will need to split the job into parts by [suppressing layers](https://github.com/CCHS-Melbourne/LaserCutter/wiki/Laser-03-%22Big%22---Operation#suppressing-layers) appropriately.
 
