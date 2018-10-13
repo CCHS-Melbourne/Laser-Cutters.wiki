@@ -137,4 +137,12 @@ Lenses and mirrors should be [cleaned periodically](https://github.com/CCHS-Melb
 
 # Setting the Focus Depth
 
-https://www.bosslaser.com/Download_pdf/focus_depth.pdf
+In RDWorks, with the laser cutter turned on, goto the **User** tab in the control panel.
+
+At the bottom of the control panel, select **Read**. RDWorks will retrieve the current setting from the laser cutter.
+
+Scroll down to the **Other** section where you will find the **Focus Depth(mm)** setting. Change this setting then **Write** the new values to the laser cutter.
+
+Note that changing the values will not change the final position after an auto-focus operation by a 1:1 ratio, it is in practice much smaller adjustment. Consider the value an arbitrary measure to be increased and decreased until the desires depth is achieved.
+
+The process can be found in this document: https://www.bosslaser.com/Download_pdf/focus_depth.pdf
