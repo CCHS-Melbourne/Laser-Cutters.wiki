@@ -2,10 +2,6 @@
 
 Operational
 
-### Notes:
-
-We're still working out the kinks. 
-
 # On procedure
 
 * Open the door and check that the cutting bed is clear of obstructions. The laser head will automatically return to machine origin when the machine is turned on - obstructions could potentially damage the machine.
