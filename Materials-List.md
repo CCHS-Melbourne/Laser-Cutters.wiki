@@ -5,7 +5,7 @@ Many materials not on the approved list produce carcinogenic gasses when cut. Ma
 
 Acrylic
 
-Plywood supplied by the space*
+Plyco* Plywood up to 6mm
 
 Paper / cardboard
 
@@ -17,7 +17,7 @@ Vinyl (contains chlorine)
 
 Any material containing chlorine
 
-Plywood not supplied by the space.*
+Plywood of unknown source*
 
 MDF
 
