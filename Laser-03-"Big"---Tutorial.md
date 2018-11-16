@@ -37,7 +37,7 @@ Select **Parameter Library** and **Load** a setting from the list of materials. 
 
 ### Also have something you'd like to engrave?
 
-If your design also includes an Etch/Engrave component, please read the [Etching /Engraving](https://github.com/CCHS-Melbourne/LaserCutter/wiki/Laser-03-%22Big%22---Operation#etching--engraving) portion of the Laser Operation guide.
+If your design also includes an Etch/Engrave component, please read the [Etching/Engraving](https://github.com/CCHS-Melbourne/LaserCutter/wiki/Laser-03-%22Big%22---Operation#etching--engraving) portion of the Laser Operation guide.
 
 ### 5. Download
 
