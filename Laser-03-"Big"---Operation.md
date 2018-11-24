@@ -90,6 +90,8 @@ Settings for all materials authorized to be cut on the laser cutter are availabl
 
 To engrave vector linework, set up your design as you would for a normal cut [in it's own layer](https://github.com/CCHS-Melbourne/LaserCutter/wiki/Laser-03-%22Big%22---Operation#layers), then double click the layer and load the appropriate **Etch - Vector** setting from the parameter library. This is appropriate for etching the outline of text or surface patterns. It may be helpful to **Group** the shapes of complex designs together to make them easier to work with.
 
+To solid fill a closed shape with a **Scan** etch type you cannot use the parameter library, the reason for this is unclear. With the closed shape(s) selected, place it in it's own layer. Double click the layer from the control panel and change the **Processing mode** from Cut to Scan. You will then need to manually enter the laser power level and speed as set in the parameter library.
+
 ![BMP icon](https://i.imgur.com/9yoPhEC.png)
 
 Etching a raster image in RD Works is known as a 'Scan'
