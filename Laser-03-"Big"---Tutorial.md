@@ -51,6 +51,8 @@ Send your job to the laser cutter by clicking the **Download** button toward the
 
 Often materials can be marked on the underside when the laser hits the cut bed, this is mostly apparent on very slow cuts. To minimize this issue, make use of scrap pieces of the same thickness to space your material from the bed. Make sure to consider where the cut will occur and place your spacers accordingly. If your design contains fast detailed movements of the laser head, there is potential for your material to move on top of your spacers. Take this into consideration when choosing to use spacers and how you use them.
 
+If you are cutting acrylic, remove the protective paper film from both sides of the material to prevent potential fires.
+
 ### 7. Set the focal depth
 
 Press the **Z/U** button, then navigate to the **Auto Focus** option. Make sure that the Z-height sensor is over your material, then press **Enter**. The machine will automatically raise the bed to the sensor, then lower it to the correct focal depth. Once the bed height is set, press **Esc** to exit the menu.
