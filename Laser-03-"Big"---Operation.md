@@ -58,7 +58,7 @@ Select multiple objects at once by dragging a box around them. Add and remove ob
 
 # Layers
 
-![Layers](https://i.imgur.com/N5GXUt3.png)
+![Layers](https://i.imgur.com/ThYvMk6.png)
 
 Each object or set of objects that require a particular cut or etch setting can be placed into their own layer.
 
