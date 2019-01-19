@@ -5,9 +5,13 @@ Many materials not on the approved list produce carcinogenic gasses when cut. Ma
 
 Acrylic
 
-Plyco* Plywood up to 6mm
+Plyco* Plywood up to 12mm
+
+Plyco Bamboo
 
 Paper / cardboard
+
+Corflute - Must be watched carefully as it is prone to catching fire. Use material library settings.
 
 ## Forbidden materials:
 
