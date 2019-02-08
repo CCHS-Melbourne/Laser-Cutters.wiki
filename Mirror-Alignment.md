@@ -1,6 +1,6 @@
 This process takes a considerable amount of time and focus to complete. Each change has knock-on effects. If you are going to realign the mirrors don't expect that you can just tweak one mirror and get on with your day. You will likely need to commit to the full process.
 
-When aligning mirrors, always place a material which the laser cannot burn through on top of the mirror being tested such as a piece of aluminium. Use masking tape or a mirror target on top of the aluminium to determine where the laser strikes when pulsed.
+When aligning mirrors, always place a material which the laser cannot burn through in front of the mirror being tested such as a piece of aluminium. Use masking tape or a mirror target on top of the aluminium to determine where the laser strikes when pulsed.
 
 If the target is placed over the mirror on a 45° angle, you will need to take paralax error into account as the beam reflects off the back side of the mirror. In the case of the mirrors at the space, you should see the beam striking a few millimeters to the right of center  
 
