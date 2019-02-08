@@ -11,7 +11,7 @@ Plyco Bamboo
 
 Paper / cardboard
 
-Corflute - Must be watched carefully as it is prone to catching fire. Use material library settings.
+Corflute - Must be watched carefully as it is prone to catching fire. Use material library settings. Do not elevate corflute from the cut bed.
 
 ## Forbidden materials:
 
