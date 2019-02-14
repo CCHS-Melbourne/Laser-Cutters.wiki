@@ -151,4 +151,4 @@ Cutting plywood results in the buildup of soot on the cut bed. When the laser pa
 
 ![Charred cut bed in need of cleaning](https://i.imgur.com/JMu7ZED.jpg)
 
-The cut bed mesh is made from 303 stainless and can be cleaned with oven cleaner. Take the cut bed outside, spray it with oven cleaner and leave for 30 minutes before washing it off with water. Repeat if necessary. Allow to dry fully before putting it back in place. 
+The cut bed mesh is made from 303 stainless and can be cleaned with oven cleaner. Take the cut bed outside, spray it with oven cleaner and leave for 30 minutes (or as directed) before washing it off with water. Repeat if necessary. Allow to dry fully before putting it back in place. 
