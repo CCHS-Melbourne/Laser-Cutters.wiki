@@ -144,3 +144,9 @@ Scroll down to the **Other** section where you will find the **Focus Depth(mm)**
 Note that changing the values will not change the final position after an auto-focus operation by a 1:1 ratio, it is in practice much smaller adjustment. Consider the value an arbitrary measure to be increased and decreased until the desires depth is achieved.
 
 The process can be found in this document: https://www.bosslaser.com/Download_pdf/focus_depth.pdf
+
+# Cleaning the Cut Bed
+
+Cutting plywood results in the buildup of soot on the cut bed. When the laser passes over the soot it can result in flareups which can ignite the material being cut.
+
+The cut bed mesh is made from 303 stainless and can be cleaned with oven cleaner. Take it outside, spray it with oven cleaner and leave for 30 minutes before washing it off with water. Repeat if necessary.
