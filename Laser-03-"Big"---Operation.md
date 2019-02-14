@@ -149,4 +149,6 @@ Lenses and mirrors should be [cleaned periodically](https://github.com/CCHS-Melb
 
 Cutting plywood results in the buildup of soot on the cut bed. When the laser passes over the soot it results in flareups which can ignite the material being cut. The bed must be regularly cleaned to minimize fire risk.
 
+![Charred cut bed in need of cleaning](https://i.imgur.com/uLdYMCE.jpg)
+
 The cut bed mesh is made from 303 stainless and can be cleaned with oven cleaner. Take the cut bed outside, spray it with oven cleaner and leave for 30 minutes before washing it off with water. Repeat if necessary. Allow to dry fully before putting it back in place. 
