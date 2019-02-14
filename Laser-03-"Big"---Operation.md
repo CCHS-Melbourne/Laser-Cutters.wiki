@@ -129,10 +129,6 @@ Press the **Z/U** button, select the **Z Move** option and then press the **Left
 
 ![Z Move](https://i.imgur.com/asS9xx6.jpg)
 
-# Lens and Mirror Maintenance 
-
-Lenses and mirrors should be [cleaned periodically](https://github.com/CCHS-Melbourne/LaserCutter/wiki#lens-and-mirror-maintenance) depending on how much the laser is being used and what is being cut. Plywood and fibrous materials leave particulate matter and oils on the lens that can damage it over time. Clean the lens once every 4-6 weeks if being regularly used, less often for mirrors.
-
 # Setting the Focal Depth
 
 In RDWorks, with the laser cutter turned on, goto the **User** tab in the control panel.
@@ -145,8 +141,12 @@ Note that changing the values will not change the final position after an auto-f
 
 The process can be found in this document: https://www.bosslaser.com/Download_pdf/focus_depth.pdf
 
+# Lens and Mirror Maintenance 
+
+Lenses and mirrors should be [cleaned periodically](https://github.com/CCHS-Melbourne/LaserCutter/wiki#lens-and-mirror-maintenance) depending on how much the laser is being used and what is being cut. Plywood and fibrous materials leave particulate matter and oils on the lens that can damage it over time. Clean the lens once every 4-6 weeks if being regularly used, less often for mirrors.
+
 # Cleaning the Cut Bed
 
 Cutting plywood results in the buildup of soot on the cut bed. When the laser passes over the soot it can result in flareups which can ignite the material being cut.
 
-The cut bed mesh is made from 303 stainless and can be cleaned with oven cleaner. Take it outside, spray it with oven cleaner and leave for 30 minutes before washing it off with water. Repeat if necessary.
+The cut bed mesh is made from 303 stainless and can be cleaned with oven cleaner. Take it the cut bed outside, spray it with oven cleaner and leave for 30 minutes before washing it off with water. Repeat if necessary. Allow to fully dry before putting it back in place. 
