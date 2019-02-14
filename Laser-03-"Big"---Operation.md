@@ -16,7 +16,7 @@ Operational
 * Turn off the laser cutter using the emergency stop button.
 * Clear the cut bed of any materials and debris.
 * Close the door.
-* Exit RD Works and shut down the computer (The off switch on the case will shut down the computer down normally.)
+* Exit RD Works and shut down the computer.
 * **Do NOT** turn off the chiller power switch. It will turn off automatically and resume next time the cutter is turned on.
 * Remove all materials from the top of the laser cutter.
 
