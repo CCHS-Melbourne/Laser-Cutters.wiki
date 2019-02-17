@@ -147,7 +147,7 @@ Lenses and mirrors should be [cleaned periodically](https://github.com/CCHS-Melb
 
 # Cleaning the Cut Bed
 
-Cutting plywood results in the buildup of soot on the cut bed. When the laser passes over the soot it results in flareups which can ignite the material being cut. The bed must be regularly cleaned to minimize fire risk.
+Cutting plywood results in the buildup of soot and residue on the cut bed. When the laser passes over affected areas it results in flareups which can ignite the material being cut. The bed must be regularly cleaned to minimize fire risk.
 
 ![Charred cut bed in need of cleaning](https://i.imgur.com/JMu7ZED.jpg)
 
