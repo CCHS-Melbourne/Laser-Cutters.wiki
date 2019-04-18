@@ -2,19 +2,19 @@ Many materials not on the approved list produce carcinogenic gasses when cut. Ma
 
 ## Materials we stock:
 
-**Ply**
+**Ply:**
 
 3mm Plyco Birch LaserPly - 500 x 750mm - $20
 
 3mm Plyco Poplar LaserPly - 600 x 900mm - $20
 
-**Acrylic Large Sheets**
+**Acrylic Large Sheets:**
 
 2mm Clear Acrylic - 400 x 600mm - $15
 
 3mm Clear Acrylic - 400 x 600mm - $20
 
-**Acrylic Small Sheets**
+**Acrylic Small Sheets:**
 
 1.5mm Clear Acrylic - 240 x 360mm - $5
 
