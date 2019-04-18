@@ -10,9 +10,18 @@ Many materials not on the approved list produce carcinogenic gasses when cut. Ma
 
 **Acrylic**
 
+1.5mm Clear Acrylic - 240 x 360mm - $5
+
+2mm Black Acrylic - 240 x 360mm - $7.50
+
 2mm Clear Acrylic - 400 x 600mm - $15
 
 3mm Clear Acrylic - 400 x 600mm - $20
+
+3mm Transparent Blue - 240 x 360mm - $10
+
+3mm Mirror Backed - 240 x 360mm - $10
+
 
 
 
