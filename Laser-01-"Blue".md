@@ -9,8 +9,4 @@
 
 Note: This machine has been heavily modified. [The original specifications can be found here.](http://hflaser.com/pdf/pdf-2/Redsail_Mini_Laser_Engraver_M500.pdf)
 
-# Known issues
-
-# On / Off procedure
-
-# Machine info
+In April of 2019, the blue laser was taken into the care of Rob B.
