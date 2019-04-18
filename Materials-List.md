@@ -21,7 +21,7 @@ Many materials not on the approved list produce carcinogenic gasses when cut. Ma
 
 Acrylic
 
-Plyco* Plywood up to 12mm
+Plyco* LaserPly varieties up to 12mm
 
 Plyco Bamboo
 
