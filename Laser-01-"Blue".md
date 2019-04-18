@@ -1,6 +1,5 @@
 # Specs
 
-* Acquired: 
 * Laser type: CO2 Glass sealed laser tube
 * Laser power: 50w
 * Bed size: 300mm x 500mm
