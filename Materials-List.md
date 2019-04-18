@@ -8,15 +8,17 @@ Many materials not on the approved list produce carcinogenic gasses when cut. Ma
 
 3mm Plyco Poplar LaserPly - 600 x 900mm - $20
 
-**Acrylic**
-
-1.5mm Clear Acrylic - 240 x 360mm - $5
-
-2mm Black Acrylic - 240 x 360mm - $7.50
+**Acrylic Large Sheets**
 
 2mm Clear Acrylic - 400 x 600mm - $15
 
 3mm Clear Acrylic - 400 x 600mm - $20
+
+**Acrylic Small Sheets**
+
+1.5mm Clear Acrylic - 240 x 360mm - $5
+
+2mm Black Acrylic - 240 x 360mm - $7.50
 
 3mm Transparent Blue - 240 x 360mm - $10
 
