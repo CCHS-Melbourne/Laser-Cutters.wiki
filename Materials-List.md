@@ -1,5 +1,19 @@
 Many materials not on the approved list produce carcinogenic gasses when cut. Materials cut with incorrect setting can cause fires. Some materials can produce excessive smoke and residues that coat the mirrors and lenses. For these reasons we require that you strictly adhere to the approved materials list and use recommended settings.
 
+## Materials we stock:
+
+**Ply**
+
+3mm Plyco Birch LaserPly - 500 x 750mm - $20
+3mm Plyco Poplar LaserPly - 600 x 900mm - $20
+
+**Acrylic**
+
+2mm Clear Acrylic - 400 x 600mm - $15
+3mm Clear Acrylic - 400 x 600mm - $20
+
+
+
 
 ## Approved Materials:
 
