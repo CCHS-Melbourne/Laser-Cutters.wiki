@@ -129,7 +129,7 @@ Press the **Z/U** button, select the **Z Move** option and then press the **Left
 
 ![Z Move](https://i.imgur.com/asS9xx6.jpg)
 
-# Setting the Focal Depth
+# Setting the Focal Depth Preset Height
 
 In RDWorks, with the laser cutter turned on, goto the **User** tab in the control panel.
 
