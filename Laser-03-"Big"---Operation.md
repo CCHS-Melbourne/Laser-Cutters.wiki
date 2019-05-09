@@ -131,7 +131,9 @@ Press the **Z/U** button, select the **Z Move** option and then press the **Left
 
 ![Z Move](https://i.imgur.com/asS9xx6.jpg)
 
-# Setting the Focal Depth Preset Height
+# Setting the Focal Depth Height
+
+Note: This section discusses changing the distance that the bed recedes from the Z-height trigger during the auto-focus process, and not the changing of the focal depth which is constant for the lens used.
 
 In RDWorks, with the laser cutter turned on, goto the **User** tab in the control panel.
 
