@@ -61,6 +61,8 @@ If you've used spacers to keep your material off the bed, it's best to place the
 
 ![Auto Focus](https://i.imgur.com/nNz31at.jpg)
 
+If you are not able to guide the head over the material because it's thickness combined with the spacers are to high, you may need to [lower the bed](https://github.com/CCHS-Melbourne/LaserCutter/wiki/Laser-03-%22Big%22---Operation#raising-and-lowering-the-bed) first. 
+
 ### 8. Set the origin
 
 Use the arrow buttons to guide the head around the bed. In RD Works, the origin is wherever the center of the Green square is, typically this is in the top right corner of your part. Align the laser head appropriately over your material then press **Origin** to set the origin where the head is.
