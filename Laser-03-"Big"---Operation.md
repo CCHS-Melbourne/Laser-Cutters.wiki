@@ -26,7 +26,7 @@ RD Works is prone to software glitching. There are a number of config files whic
 
 # Importing
 
-![Import icon](https://i.imgur.com/SuKPXKS.png)
+![Import icon](https://github.com/CCHS-Melbourne/LaserCutter/blob/master/WikiImages/Icon%20-%20Import.png?raw=true)
 
 RD works supports a number of vector and image formats. Primarily you will be working with **DXF** as with all laser cutters at the space, but RD works also supports Adobe Illustrator format. Make sure that your files are formatted in Metric (millimeters) to prevent scaling issues.
 
@@ -58,11 +58,11 @@ Select multiple objects at once by dragging a box around them. Add and remove ob
 
 # Layers
 
-![Layers](https://i.imgur.com/ThYvMk6.png)
+![Layers](https://github.com/CCHS-Melbourne/LaserCutter/blob/master/WikiImages/Layers.png?raw=true)
 
 Each object or set of objects that require a particular cut or etch setting can be placed into their own layer.
 
-![Layer Bar](https://i.imgur.com/SQUMy6o.png)
+![Layer Bar](https://github.com/CCHS-Melbourne/LaserCutter/blob/master/WikiImages/Layer%20Bar.png?raw=true)
 
 To place objects into a layer select the objects, then click one of the 20 colour squares on the lower left of the interface. Your selected objects will now be outlined in the colour of the layer.
 
@@ -80,7 +80,7 @@ RD Works is limited to 20 layers - one for each of the colours in the lower left
 
 **Note: Cutting and etching materials with settings not in the library can result in excessive and unnecessary smoke, flaming, fuming and residue. This can potentially cause damage to the optics of the laser cutter. We've done the hard work determining the best settings for each material and saved them into the library to so that you don't have to. Please use them.**
 
-![Parameter Library button](https://i.imgur.com/5IByWI1.png)
+![Parameter Library button](https://github.com/CCHS-Melbourne/LaserCutter/blob/master/WikiImages/Parameter%20Library.png?raw=true)
 
 Access the Parameter Library by double clicking on a layer in the layer interface, then selecting Parameter Library. Select the appropriate setting, then click **Load**.
 
@@ -92,7 +92,7 @@ To engrave vector linework, set up your design as you would for a normal cut [in
 
 To solid fill a closed shape with a **Scan** etch type you cannot use the parameter library, the reason for this is unclear. With the closed shape(s) selected, place it in it's own layer. Double click the layer from the control panel and change the **Processing mode** from Cut to Scan. You will then need to manually enter the laser power level and speed as set in the parameter library.
 
-![BMP icon](https://i.imgur.com/9yoPhEC.png)
+![BMP icon](https://github.com/CCHS-Melbourne/LaserCutter/blob/master/WikiImages/Icon%20-%20BMP%20Image.png?raw=true)
 
 Etching a raster image in RD Works is known as a 'Scan'
 
@@ -118,7 +118,7 @@ When etching plywood, the laser will ablate rather than char the surface if corr
 
 Usually laser cutter software has an option to cut on the inside or outside of a line by a defined amount so that the kerf of the laser remains on the waste side of your piece. This option in RDWorks v8 is called **Sew**. In other versions of the software it contains inward and outward options. Unfortunately, in this version of the software the option does not exist and will always cut on the inward side if Sew Compensation is enabled.
 
-![Polygon Offset Icon](https://i.imgur.com/5jSmgPF.png)
+![Polygon Offset Icon](https://github.com/CCHS-Melbourne/LaserCutter/blob/master/WikiImages/Icon%20-%20Polygon%20Offset.png?raw=true)
 
 If sub-millimeter accuracy is important to your job, offset your lines using the **Offset Polygon** tool (icon shown above), define an offset of 0.12mm* and select **Delete Artwork** to remove the existing line in the same step.
 
@@ -129,7 +129,7 @@ If sub-millimeter accuracy is important to your job, offset your lines using the
 
 Press the **Z/U** button, select the **Z Move** option and then press the **Left arrow** to lower the bed and the **Right arrow** to raise it. Press **Esc** when done to exit the menu.
 
-![Z Move](https://i.imgur.com/asS9xx6.jpg)
+![Z Move](https://github.com/CCHS-Melbourne/LaserCutter/blob/master/WikiImages/Z-Move.jpg?raw=true)
 
 # Setting the Focal Depth Height
 
