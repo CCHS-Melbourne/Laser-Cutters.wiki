@@ -31,7 +31,7 @@ A toolpath will be created with the cuts ordered from internal to external. This
 
 Double click on the layer in the control panel on the right of the screen.
 
-![Parameter Library button](https://i.imgur.com/5IByWI1.png)
+![Parameter Library button](https://github.com/CCHS-Melbourne/LaserCutter/blob/master/WikiImages/Parameter%20Library.png?raw=true)
 
 Select **Parameter Library** and **Load** a setting from the list of materials. All materials cleared to be cut on the machine have settings saved already. Check the [Materials List](https://github.com/CCHS-Melbourne/LaserCutter/wiki/Materials-List) to see the full list of approved materials. Please consult an expert before proceeding if your material is not there.
 
@@ -59,7 +59,7 @@ Press the **Z/U** button, then navigate to the **Auto Focus** option. Make sure 
 
 If you've used spacers to keep your material off the bed, it's best to place the sensor above a spacer to prevent flexing of the material during the process and thus setting an incorrect focal depth.
 
-![Auto Focus](https://i.imgur.com/nNz31at.jpg)
+![Auto Focus](https://github.com/CCHS-Melbourne/LaserCutter/blob/master/WikiImages/Auto%20Focus.jpg?raw=true)
 
 If you are not able to guide the head over the material because it's thickness combined with the spacers are to high, you may need to [lower the bed](https://github.com/CCHS-Melbourne/LaserCutter/wiki/Laser-03-%22Big%22---Operation#raising-and-lowering-the-bed) first. 
 
