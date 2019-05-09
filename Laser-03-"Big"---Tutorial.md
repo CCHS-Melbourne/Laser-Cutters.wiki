@@ -4,7 +4,7 @@
 
 ### 1. Import
 
-![Import icon](https://i.imgur.com/SuKPXKS.png)
+![Import icon](https://github.com/CCHS-Melbourne/LaserCutter/blob/master/WikiImages/Icon%20-%20Import.png?raw=true)
 
 Import your **DXF** or **AI** file using either the **Import** button toward the left of the top toolbar or from the file menu.
 
@@ -12,14 +12,14 @@ Import your **DXF** or **AI** file using either the **Import** button toward the
 
 ### 2. Delete Overlapping Lines
 
-![Import icon](https://i.imgur.com/CdJa9Ij.png)
+![Overlapping lines icon](https://github.com/CCHS-Melbourne/LaserCutter/blob/master/WikiImages/Icon%20-%20Delete%20Overlap.png?raw=true)
 
 Highlight your design by dragging a box around it, click the **Delete Overlap** icon then press **OK**.
 Often designs can contain overlapping lines which if not removed will result in the laser cutter taking multiple passes over the same path.
 
 ### 3. Cut Optimize
 
-![Cut Optimize icon](https://i.imgur.com/LqSrg27.png)
+![Cut Optimize icon](https://github.com/CCHS-Melbourne/LaserCutter/blob/master/WikiImages/Icon%20-%20Cut%20Order.png?raw=true)
 
 Click the **Cut Optimize** button on the tool bar then select **OK**. All the defaults are correct.
 
@@ -27,7 +27,7 @@ A toolpath will be created with the cuts ordered from internal to external. This
 
 ### 4. Select Power and Speed settings from the Parameter Library
 
-![Layers](https://i.imgur.com/ThYvMk6.png)
+![Layers](https://github.com/CCHS-Melbourne/LaserCutter/blob/master/WikiImages/Layers.png?raw=true)
 
 Double click on the layer in the control panel on the right of the screen.
 
