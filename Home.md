@@ -51,6 +51,8 @@ This image shows the buildup of particulate matter on the lens and [in the barre
 * Avoid touching the lens directly with your fingers.
 * Take extreme care to avoid moving the mirrors.
 
+Log work in the [Maintenance Log](https://github.com/CCHS-Melbourne/LaserCutter/wiki/Laser-03-%22Big%22-Maintenance-Log).
+
 # File Formats
 
 All the laser cutters at the space will import **DXF** vector file format into the toolchain software. For universal compatibility it is the file format of choice at the space.
