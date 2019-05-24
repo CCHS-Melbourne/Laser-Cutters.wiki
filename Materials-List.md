@@ -49,7 +49,7 @@ Vinyl (contains chlorine)
 
 Any material containing chlorine
 
-**Plywood which is not laser-ply from Plyco***
+**Plywood which is not LaserPly from Plyco***
 
 MDF
 
