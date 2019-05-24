@@ -53,6 +53,6 @@ Any material containing chlorine
 
 MDF
 
-Polypropylene (melts badly, leaves dense residue)
+Opaque polypropylene sheets (melts badly, leaves dense residue). Thinner clear PP may be ok. Check beforehand.
 
 *Depending on the manufacturer, plywood and MDF may contain glues which produce gasses which can damage the optics of the lasers (a lesson learned the expensive way). For this reason we only allow the cutting of plywood which has been sourced by the space and made available for cutting.
