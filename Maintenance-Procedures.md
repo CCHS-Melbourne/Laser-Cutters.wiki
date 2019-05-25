@@ -32,6 +32,8 @@ Screw the lens back onto the nozzle.
 
 Reinsert the barrel all the way and lightly screw the locking screws.
 
+Set the focal depth.
+
 
 # Setting the focal depth:
 
