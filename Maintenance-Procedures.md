@@ -48,6 +48,13 @@ Re-tighten the barrel holding screws while the compressed air tube is at a 45° 
 
 Remove the calibration block.
 
+# Cleaning the mirrors:
+
+Spray 100% isopropyl alcohol onto the tip of a cotton bud.
+
+*Very gently* wipe the surface of the mirrors with the cotton bud.
+
+
 # Cleaning the rails:
 
 With a cotton bud, remove the grime that collects in front of the linear bearings for boths sides on all 3 bearings.
