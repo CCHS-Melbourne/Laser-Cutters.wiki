@@ -38,6 +38,7 @@ Set the focal depth.
 # Setting the focal depth:
 
 Place a flat hard surface between the bed and the Z-height sensor switch.
+
 [Run the Auto Focus procedure.](https://github.com/CCHS-Melbourne/LaserCutter/wiki/Laser-03-%22Big%22---Tutorial#7-set-the-focal-depth)
 
 Place the focal depth calibration block beneath the laser nozzle.
