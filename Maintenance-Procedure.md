@@ -1,0 +1,61 @@
+# Lens Cleaning Procedure:
+
+Turn on the laser cutter and lower the bed 50mm.
+
+While holding the barrel, unscrew the screws holding the barrel in place.
+
+Remove the barrel by sliding it down.
+
+Unscrew the nozzle from the barrel.
+
+Place the barrel on a clean cotton cloth.
+
+With a pointy tool unscrew the locking ring.
+
+With the cotton cloth over your finger, insert you finger into the barrel. Turn the barrel over to allow the lens to fall onto you finger.
+
+Spray 100% isopropyl alcohol onto the tip of a cotton bud. 
+
+Wipe outward from the center of the lens wit the cotton bud. Flip the lens and repeat.
+
+With a cotton cloth over your finger, place the lens onto your finger. 
+
+Make sure that the lens is oriented with the rounded side of the lens facing upward. 
+
+Insert the lens into the barrel and then carefully invert. 
+
+Tap the barrel to make the lens seat centrally.
+
+Replace the locking ring and tighten with the pointy tool.
+
+Screw the lens back onto the nozzle.
+
+Reinsert the barrel all the way and lightly screw the locking screws.
+
+
+# Setting the focal depth:
+
+Place a flat hard surface between the bed and the Z-height sensor switch.
+[Run the Auto Focus procedure.](https://github.com/CCHS-Melbourne/LaserCutter/wiki/Laser-03-%22Big%22---Tutorial#7-set-the-focal-depth)
+
+Place the focal depth calibration block beneath the laser nozzle.
+
+While holding the barrel, unscrew the barrel holding screws and lower the barrel till the nozzle is resting on the calibration block. 
+
+Re-tighten the barrel holding screws while the compressed air tube is at a 45° angle on the x/y plane.
+
+Remove the calibration block.
+
+# Cleaning the rails:
+
+With a cotton bud, remove the grime that collects in front of the linear bearings for boths sides on all 3 bearings.
+
+Move the laser head to the machine home position.
+
+Run a thin bead of 3 in 1 Oil along all 3 rails.
+
+Move the laser head to the opposite corner.
+
+Clean of any residue with a cloth rag.
+
+Return the laser head to the machine home position.
