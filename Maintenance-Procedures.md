@@ -52,7 +52,7 @@ Remove the calibration block.
 
 Spray 100% isopropyl alcohol onto the tip of a cotton bud.
 
-*Very gently* wipe the surface of the mirrors with the cotton bud.
+Wipe the surface of the mirrors **very gently** with the cotton bud.
 
 
 # Cleaning the rails:
