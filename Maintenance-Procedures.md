@@ -62,7 +62,7 @@ With a cotton bud, remove the grime that collects in front of the linear bearing
 
 Move the laser head to the machine home position.
 
-Run a thin bead of 3in1 Oil along all 3 rails.
+Run a thin bead of [3in1 Oil](https://github.com/CCHS-Melbourne/LaserCutter/blob/master/WikiImages/3in1%20Oil.jpg?raw=true) along all 3 rails.
 
 Move the laser head to the opposite corner.
 
