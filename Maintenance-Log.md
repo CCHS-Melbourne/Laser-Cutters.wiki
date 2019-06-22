@@ -1,4 +1,4 @@
-2019-06-22 - Bed and rails cleaned (Thanks Vic)
+2019-06-20 - Bed and rails cleaned (Thanks Vic)
 
 2019-05-25 - Lens, mirrors and rails cleaned. Bed cleaned.  Note: Bed was very sticky.
 
