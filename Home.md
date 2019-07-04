@@ -24,7 +24,9 @@ show the machine the required level of respect at all times!
 
 It is essential to exhaust gasses from the laser cutter enclosures in order to minimize smell and exposure to harmful gasses produced by the cutting process.
 
-Due to the configuration of the exhaust system, Lasers 1 and 2 cannot be used while Laser 3's exhaust fan is in operation. Laser 3's exhaust is considerably more powerful and joins into the system after Laser 1 and 2 with a butterfly valve in between. This makes it impossible for Laser 1 and 2 to vent while Laser 3's exhaust is running. Laser 3's exhaust should only be run while a cutting procedure is being performed and for 1 minute after finishing a cut. Laser 1 and 2's fan should be running any time that the machines are powered on. Also, laser 3's exhaust is loud, be considerate of other users by turning the fan off after giving time for gasses to clear the enclosure.
+As of Sept 2018, the Black laser has been disconnected from the exhaust system an remains non-operational. 
+
+The Big laser's exhaust should only be run while a cutting procedure is being performed and for 1 minute after finishing a cut. Also, laser 3's exhaust is loud, be considerate of other users by turning the fan off after giving time for gasses to clear the enclosure.
   
 # Coolant System
 
