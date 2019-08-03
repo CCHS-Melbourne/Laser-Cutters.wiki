@@ -1,3 +1,5 @@
+2019-08-03 - Lens and rails cleaned
+
 2019-08-01 - Bed cleaned
 
 2019-06-20 - Bed and rails cleaned (Thanks Vic)
