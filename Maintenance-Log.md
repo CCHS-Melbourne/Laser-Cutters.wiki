@@ -1,3 +1,5 @@
+2019-09-10 - Lens and rails cleaned. Bed leveled.
+
 2019-08-03 - Lens and rails cleaned
 
 2019-08-01 - Bed cleaned
