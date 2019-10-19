@@ -31,15 +31,13 @@ For fill etching, the laser head will pass back and forth over the material many
 
 ### 5. Download
 
-![Download](https://github.com/CCHS-Melbourne/LaserCutter/blob/master/WikiImages/Download.png?raw=true)
-
-Send your job to the laser cutter by clicking the **Send** button on the right of the 'Laser' tab. Make sure the laser cutter has first been turned on following the [On procedure](https://github.com/CCHS-Melbourne/LaserCutter/wiki/Laser-03-%22Big%22---Operation#on-procedure). When prompted, save your file as the default option and overwrite the existing job.
+Send your job to the laser cutter by clicking the 'Send' button on the right of the 'Laser' tab. Make sure the laser cutter has first been turned on following the [On procedure](https://github.com/CCHS-Melbourne/LaserCutter/wiki/Laser-03-%22Big%22---Operation#on-procedure). When prompted, save your file as the default option and overwrite the existing job.
 
 ## On the Laser Cutter:
 
 ### 6. Place the material on the bed
 
-Often materials can be marked on the underside when the laser hits the cut bed, this is mostly apparent on very slow cuts. To minimize this issue, make use of the blocks or spacer bolts to space your material from the bed. Make sure to consider where the cut will occur and place your spacers accordingly. If your design contains fast detailed movements of the laser head, there is potential for your material to move on top of your spacers. Take this into consideration when choosing to use spacers and how you use them.
+Often materials can be marked on the underside when the laser hits the cut bed, this is most apparent on very slow cuts. To minimize this issue, make use of the blocks or spacer bolts to space your material from the bed. Make sure to consider where the cut will occur and place your spacers accordingly. If your design contains fast detailed movements of the laser head, there is potential for your material to move on top of your spacers. Take this into consideration when choosing to use spacers and how you use them.
 
 If you are cutting acrylic, remove the protective paper film from both sides of the material to. prevent potential fires. The plastic protective film can be left on, but it is advisable to remove it if you have etch layers.
 
@@ -71,7 +69,7 @@ Press the **Start/Pause** button to begin your cut. Keep an eye on your job to m
 
 ### 12. Wait 60 seconds
 
-Leave the fan on and the lid closed for 60 seconds after the cut has completed to allow for smoke and gasses to fully clear the chamber and prevent them from entering the space or your lungs.
+If you've been cutting plastic of any kind, leave the exhaust fan on and the lid closed for 60 seconds after the cut has completed to allow for smoke and gasses to fully clear the chamber and prevent them from entering the space or your lungs. The lid may be opened after only a few seconds for materials like cardboard and ply.
 
 ### 13. Clean up after yourself
 
