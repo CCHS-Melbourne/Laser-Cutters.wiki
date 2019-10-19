@@ -47,7 +47,7 @@ You can also jog the head using the arrow buttons on the machine's console.
 
 If you are not able to guide the head over the material because it's thickness combined with the spacers are too high, you may need to [lower the bed](https://github.com/CCHS-Melbourne/LaserCutter/wiki/Laser-03-%22Big%22---Operation#raising-and-lowering-the-bed) first. 
 
-### 8. Set the Origin
+### 8. Set the origin
 
 Use the arrow buttons on the machine console or in the 'Move' tab to guide the head around the bed. The Origin is wherever the centre of the Green square is, typically this is in the top right corner of your part, though it can be changed easily by changing the Job Origin location in the 'Laser' tab. Align the laser head appropriately over your material then press **Origin** on the machine console to set the origin where the head is.
 
