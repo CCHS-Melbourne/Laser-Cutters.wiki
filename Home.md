@@ -14,7 +14,7 @@
 * Only laser cut [approved materials](https://github.com/CCHS-Melbourne/LaserCutter/wiki/Materials-List)
 * Do not operate the laser cutter without water pump, chiller, exhaust fan, and air compressor
 running
-* Never leave the laser cutter unattended while switched on
+* Never leave the laser cutter unattended while cutting
 * Always use common sense around the laser cutter
 * Remember the laser cutter contains components which are highly dangerous if improperly used –
 show the machine the required level of respect at all times!
