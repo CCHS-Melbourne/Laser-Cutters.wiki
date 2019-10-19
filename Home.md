@@ -5,8 +5,8 @@
 
 ### If anything is going wrong, hit the big red emergency stop button.
 
-* Review the entire instruction document and ensure you are familiar with it prior to cutting
-* Always follow every instruction for each procedure in this document (power on / off etc)
+* Review the entire instruction document and ensure you are familiar with it before cutting
+* Always follow every instruction for each procedure in this document (power on/off etc)
 * Do not attempt to operate the laser cutter with any of the panels open
 * Do not attempt to defeat the safety interlocks
 * Do not attempt to operate the machine if it has been tagged “DO NOT USE”
@@ -21,7 +21,7 @@ show the machine the required level of respect at all times!
 
 # Exhaust System
 
-It is essential to exhaust gasses from the laser cutter enclosures in order to minimize smell and exposure to harmful gasses produced by the cutting process.
+It is essential to exhaust gasses from the laser cutter enclosures to minimize smell and exposure to harmful gasses produced by the cutting process.
 
 As of Sept 2018, the Black laser has been disconnected from the exhaust system an remains non-operational. 
 
@@ -35,7 +35,7 @@ Lasers 1 and 2 are connected in a loop to the same coolant system. Laser 3 has i
 
 # Mirror Alignment
 
-Precise mirror alignment is essential to the proper function of the laser cutters. Even slight deviation from perfect alignment can have significant effects on the cutting ability of the machines. Realigning the mirrors is a highly time consuming process. **DO NOT TOUCH THE MIRRORS** unless you are committed realigning them completely.
+Precise mirror alignment is essential to the proper function of the laser cutters. Even a slight deviation from perfect alignment can have significant effects on the cutting ability of the machines. Realigning the mirrors is a highly time-consuming process. **DO NOT TOUCH THE MIRRORS** unless you are committed and capable of realigning them completely.
 
 [Mirror alignment guide.](https://github.com/CCHS-Melbourne/LaserCutter/wiki/Mirror-Alignment)
 Video: [A comprehensive YouTube tutorial of an alignment process.](https://www.youtube.com/watch?v=e1c3keOKL6Y)
@@ -48,7 +48,7 @@ Lenses and mirrors require semi-regular cleaning to keep the optics performing a
 This image shows the buildup of particulate matter on the lens and [in the barrel](https://i.imgur.com/UYC8XHU.jpg) after only 8 weeks of use. This period included some, but not a significant amount of plywood cutting. Clean the lens at regular intervals, especially if a lot of fibrous materials are being cut.
 
 * Use only 100% isopropyl alcohol.
-* Clean using an outward wipe from the center using a cotton bud, take care not to leave cotton fibers behind.
+* Clean using an outward wipe from the centre using a cotton bud, take care not to leave cotton fibres behind.
 * Avoid touching the lens directly with your fingers.
 * Take extreme care to avoid moving the mirrors.
 
@@ -56,6 +56,6 @@ Log work in the [Maintenance Log](https://github.com/CCHS-Melbourne/LaserCutter/
 
 # File Formats
 
-All the laser cutters at the space will import **DXF** vector file format into the toolchain software. For universal compatibility it is the file format of choice at the space.
+All the laser cutters at the space will import **DXF** vector file format into the toolchain software. For universal compatibility, it is the file format of choice at the space.
 
 For etching functions, all laser cutting toolchain software at the space supports the importing of **BMP, PNG,** and **JPG** raster image formats. While more formats are supported is recommended to choose one of these.
