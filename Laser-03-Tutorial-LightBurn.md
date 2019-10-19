@@ -29,11 +29,11 @@ For Vector etching, the function is simply a cut setting with lower power and/or
 
 For Fill etching, the laser head will pass back and forth over the material many times, line by line to create the image. This is very slow and typically we try to avoid using it.
 
-### 5. Optimise settings
+### 5. Optimize settings
 
 From the 'Laser' tab, make sure that 'Optimize cut path' is turned on.
 
-Open the 'Optimization Setting' menu and make sure that the 'delete overlapping lines' is turned on.
+Open the 'Optimization Settings' menu and make sure that the 'delete overlapping lines' is turned on.
 
 Look through the cut order and priority setting and make sure that everything makes sense. You may need to re-order your layers by clicking on the layer, then pressing the up and down arrows to the right of the layers to re-order them.
 
@@ -41,7 +41,7 @@ Look through the cut order and priority setting and make sure that everything ma
 
 Click the Preview button to open the preview window. In here you can check to see that everything cuts in a logical order.
 
-### 7. Download
+### 7. Send your job to the laser cutter
 
 Send your job to the laser cutter by clicking the 'Send' button on the right of the 'Laser' tab. Make sure the laser cutter has first been turned on following the [On procedure](https://github.com/CCHS-Melbourne/LaserCutter/wiki/Laser-03-%22Big%22---Operation#on-procedure). When prompted, save your file as the default option and overwrite the existing job.
 
