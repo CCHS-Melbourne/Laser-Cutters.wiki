@@ -132,7 +132,15 @@ Press the **Z/U** button, select the **Z Move** option and then press the **Left
 
 ![Z Move](https://github.com/CCHS-Melbourne/LaserCutter/blob/master/WikiImages/Z-Move.jpg?raw=true)
 
-# Setting the Focal Depth Height
+# Auto Focus
+
+Press the Z/U button located in the middle of the arrow buttons on [the machine console](https://github.com/CCHS-Melbourne/LaserCutter/blob/master/WikiImages/Console.jpg).
+
+Use the up/down arrows to move through the menu to the [Auto Focus option](https://github.com/CCHS-Melbourne/LaserCutter/blob/master/WikiImages/Auto%20Focus.jpg).
+        
+Press Enter on the console.
+
+# Setting the Auto Focus Focal Depth Height
 
 Note: This section discusses changing the distance that the bed recedes from the Z-height trigger during the auto-focus process, and not the changing of the focal depth which is constant for the lens used.
 
