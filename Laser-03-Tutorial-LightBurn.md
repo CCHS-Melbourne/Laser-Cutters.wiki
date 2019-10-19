@@ -16,14 +16,14 @@ LightBurn does not recognise the layers used by the software used to create the 
 
 All materials which have been cleared to be cut on the laser cutter are included in the material library. Optimal settings have already been determined, all you need to do is apply the right settings to your layers and everything will cut perfectly.
 
-The library is accessible by clicking on the 'Library' tab at the bottom of the interface on the right.
+The library is accessible by clicking on the **Library** tab at the bottom of the interface on the right.
 
-Navigate through the tree to find the material and setting you wish to use and then - with the appropriate layer selected - click the 'Apply to layer' button.
+Navigate through the tree to find the material and setting you wish to use and then - with the appropriate layer selected - click the **Apply to layer** button.
 
 
 ### 4. Also have a layer you'd like engraved?
 
-Etch settings are also included in the material library. They can be found under the 'No Thickness' section of the appropriate material.
+Etch settings are also included in the material library. They can be found under the **No Thickness** section of the appropriate material.
 
 For Vector etching, the function is simply a cut setting with lower power and/or faster speed.
 
@@ -31,9 +31,9 @@ For Fill etching, the laser head will pass back and forth over the material many
 
 ### 5. Optimize settings
 
-From the 'Laser' tab, make sure that 'Optimize cut path' is turned on.
+From the **Laser** tab, make sure that **Optimize cut path** is turned on.
 
-Open the 'Optimization Settings' menu and make sure that the 'delete overlapping lines' is turned on.
+Open the **Optimization Settings** menu and make sure that the **Delete overlapping lines** option is turned on.
 
 Look through the cut order and priority setting and make sure that everything makes sense. You may need to re-order your layers by clicking on the layer, then pressing the up and down arrows to the right of the layers to re-order them.
 
@@ -43,7 +43,7 @@ Click the Preview button to open the preview window. In here you can check to se
 
 ### 7. Send your job to the laser cutter
 
-Send your job to the laser cutter by clicking the 'Send' button on the right of the 'Laser' tab. Make sure the laser cutter has first been turned on following the [On procedure](https://github.com/CCHS-Melbourne/LaserCutter/wiki/Laser-03-%22Big%22---Operation#on-procedure). When prompted, save your file as the default option and overwrite the existing job.
+Send your job to the laser cutter by clicking the 'Send' button on the right of the **Laser** tab. Make sure the laser cutter has first been turned on following the [On procedure](https://github.com/CCHS-Melbourne/LaserCutter/wiki/Laser-03-%22Big%22---Operation#on-procedure). When prompted, save your file as the default option and overwrite the existing job.
 
 ### 8. Place the material on the bed
 
@@ -53,7 +53,7 @@ If you are cutting acrylic, remove the protective paper film from both sides of 
 
 ### 9. Set the focal depth
 
-From the 'Move' tab, jog the laser head so that the Z-height sensor is over your material (and supported underneath if spaced), then press 'Focus Z' button. The machine will automatically raise the bed to the sensor, then lower it to the correct focal depth.
+From the **Move** tab, jog the laser head so that the Z-height sensor is over your material (and supported underneath if spaced), then press **Focus Z** button. The machine will automatically raise the bed to the sensor, then lower it to the correct focal depth.
 
 You can also jog the head using the arrow buttons on the machine's console.
 
@@ -61,19 +61,19 @@ If you are not able to guide the head over the material because it's thickness c
 
 ### 10. Set the origin
 
-Use the arrow buttons on the machine console or in the 'Move' tab to guide the head around the bed. The Origin is wherever the centre of the Green square is, typically this is in the top right corner of your part, though it can be changed easily by changing the Job Origin location in the 'Laser' tab. Align the laser head appropriately over your material then press **Origin** on the machine console to set the origin where the head is.
+Use the arrow buttons on the machine console or in the **Move** tab to guide the head around the bed. The Origin is wherever the centre of the Green square is, typically this is in the top right corner of your part, though it can be changed easily by changing the Job Origin location in the **Laser** tab. Align the laser head appropriately over your material then press **Origin** on the machine console to set the origin where the head is.
 
-If your material is too thick to fit under the laser head in at it's current height, you may need to [lower the bed](https://github.com/CCHS-Melbourne/LaserCutter/wiki/Laser-03-%22Big%22---Operation#raising-and-lowering-the-bed).
+If your material is too thick to fit under the laser head in at its current height, you may need to [lower the bed](https://github.com/CCHS-Melbourne/LaserCutter/wiki/Laser-03-%22Big%22---Operation#raising-and-lowering-the-bed).
 
 ### 11. Check the frame
 
-When the 'Frame' button is pressed, the head will trace a rectangle of the outer bounds of where the cut will take place. Use this to help determine that your material is correctly located and the cut will occur where you intend it to. This is especially useful for maximizing use of materials and scraps, or for determining that you pressed 'Origin' correctly in step 10.
+When the **Frame** button is pressed, the head will trace a rectangle of the outer bounds of where the cut will take place. Use this to help determine that your material is correctly located and the cut will occur where you intend it to. This is especially useful for maximizing use of materials and scraps, or for determining that you pressed 'Origin' correctly in step 10.
 
-There are also 'Frame' options in the LightBurn 'Laser' tab. The square option is the same function as on the machine, and the circle option is a "rubber band" frame, which will more accurately show where the cut will occur.
+There are also **Frame** options in the LightBurn **Laser** tab. The square option is the same function as on the machine, and the circle option is a "rubber band" frame, which will more accurately show where the cut will occur.
 
 ### 12. Turn on the camera
 
-From the 'Camera Control' tab, select the USB camera from the drop-down menu. Having the camera on screen while cutting will allow other people in the space more familiar with the machine to identify when [things are going wrong](https://i.imgur.com/Z3PfRnOg.png).
+From the **Camera Control** tab, select the USB camera from the drop-down menu. Having the camera on screen while cutting will allow other people in the space more familiar with the machine to identify when [things are going wrong](https://i.imgur.com/Z3PfRnOg.png).
 
 
 ### 13. Turn on the fan
@@ -82,7 +82,7 @@ From the 'Camera Control' tab, select the USB camera from the drop-down menu. Ha
 
 ### 14. Press Start
 
-Press the **Start/Pause** button on the laser cutter to begin your cut. While it is also possible to start the job from the 'Laser' tab, using this method to start the cut can result in errors.
+Press the **Start/Pause** button on the laser cutter to begin your cut. While it is also possible to start the job from the **Laser** tab, using this method to start the cut can result in errors.
 
 Keep an eye on your job to make sure that everything happens as expected. In case of fire, hit the emergency stop button immediately. There is a fire extinguisher attached to the pigeon holes nearby the machine if necessary.
 
