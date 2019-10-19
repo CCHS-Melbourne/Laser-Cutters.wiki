@@ -29,23 +29,29 @@ For Vector etching, the function is basically just a cut setting with lower powe
 
 For Fill etching, the laser head will pass back and forth over the material many times, line by line to create the image. This is very slow and typically we try to avoid using it.
 
-### Optimise settings
+### 5. Optimise settings
 
-Make sure that the delete overlapping lines switch is checked.
+From the 'Laser' tab, make sure that 'Optimize cut path' is turned on.
+
+Open the 'Optimization Setting' menu and make sure that the 'delete overlapping lines' is turned on.
 
 Look through the cut order and priority setting and make sure that everything makes sense. You may need to re-order your layers by clicking on the layer, then pressing the up and down arrows to the right of the layers to re-order them.
 
-### 5. Download
+### 6. Preview
+
+Click the Preview button to open the preview window. In here you can check to see that everything cuts in a logical order.
+
+### 7. Download
 
 Send your job to the laser cutter by clicking the 'Send' button on the right of the 'Laser' tab. Make sure the laser cutter has first been turned on following the [On procedure](https://github.com/CCHS-Melbourne/LaserCutter/wiki/Laser-03-%22Big%22---Operation#on-procedure). When prompted, save your file as the default option and overwrite the existing job.
 
-### 6. Place the material on the bed
+### 8. Place the material on the bed
 
 Often materials can be marked on the underside when the laser hits the cut bed, this is most apparent on very slow cuts. To minimize this issue, make use of the blocks or spacer bolts to space your material from the bed. Make sure to consider where the cut will occur and place your spacers accordingly. If your design contains fast detailed movements of the laser head, there is potential for your material to move on top of your spacers. Take this into consideration when choosing to use spacers and how you use them.
 
 If you are cutting acrylic, remove the protective paper film from both sides of the material to prevent potential fires. The plastic protective film can be left on, but it is advisable to remove it from the top surface if you have etch layers.
 
-### 7. Set the focal depth
+### 9. Set the focal depth
 
 From the 'Move' tab, jog the laser head so that the Z-height sensor is over your material (and supported underneath if spaced), then press 'Focus Z' button. The machine will automatically raise the bed to the sensor, then lower it to the correct focal depth.
 
@@ -53,37 +59,37 @@ You can also jog the head using the arrow buttons on the machine's console.
 
 If you are not able to guide the head over the material because it's thickness combined with the spacers are too high, you may need to [lower the bed](https://github.com/CCHS-Melbourne/LaserCutter/wiki/Laser-03-%22Big%22---Operation#raising-and-lowering-the-bed) first. 
 
-### 8. Set the origin
+### 10. Set the origin
 
 Use the arrow buttons on the machine console or in the 'Move' tab to guide the head around the bed. The Origin is wherever the centre of the Green square is, typically this is in the top right corner of your part, though it can be changed easily by changing the Job Origin location in the 'Laser' tab. Align the laser head appropriately over your material then press **Origin** on the machine console to set the origin where the head is.
 
 If your material is too thick to fit under the laser head in at it's current height, you may need to [lower the bed](https://github.com/CCHS-Melbourne/LaserCutter/wiki/Laser-03-%22Big%22---Operation#raising-and-lowering-the-bed).
 
-### 9. Check the frame
+### 11. Check the frame
 
-When the 'Frame' button is pressed, the head will trace a rectangle of the outer bounds of where the cut will take place. Use this to help determine that your material is correctly located and the cut will occur where you intend it to. This is especially useful for maximizing use of materials and scraps, or for determining that you pressed 'Origin' correctly in step 8.
+When the 'Frame' button is pressed, the head will trace a rectangle of the outer bounds of where the cut will take place. Use this to help determine that your material is correctly located and the cut will occur where you intend it to. This is especially useful for maximizing use of materials and scraps, or for determining that you pressed 'Origin' correctly in step 10.
 
 There are also 'Frame' options in the LightBurn 'Laser' tab. The square option is the same function as on the machine, and the circle option is a "rubber band" frame, which will more accurately show where the cut will occur.
 
-### 10. Turn on the camera
+### 12. Turn on the camera
 
 From the 'Camera Control' tab, select the USB camera from the drop-down menu. Having the camera on screen while cutting will allow other people in the space more familiar with the machine to identify when [things are going wrong](https://i.imgur.com/Z3PfRnOg.png).
 
 
-### 11. Turn on the fan
+### 13. Turn on the fan
 
 **!!!** Not turning on the fan is the fastest way to destroy the optics in the laser cutter. Not only does the exhaust keep smoke and gasses away from the mirrors, but a compressor that keeps positive pressure and thus all gasses and smoke out of the laser head and away from the lens is also triggered by the fan switch. Never start an operation without the fan running.
 
-### 12. Press Start
+### 14. Press Start
 
 Press the **Start/Pause** button on the laser cutter to begin your cut. While it is also possible to start the job from the 'Laser' tab, using this method to start the cut can result in errors.
 
 Keep an eye on your job to make sure that everything happens as expected. In case of fire, hit the emergency stop button immediately. There is a fire extinguisher attached to the pigeon holes nearby the machine if necessary.
 
-### 13. Wait 60 seconds
+### 15. Wait 60 seconds
 
 If you've been cutting plastic of any kind, leave the exhaust fan on and the lid closed for 60 seconds after the cut has completed to allow for smoke and gasses to fully clear the chamber and prevent them from entering the space or your lungs. The lid may be opened after only a few seconds for materials like cardboard and ply.
 
-### 14. Clean up after yourself
+### 16. Clean up after yourself
 
 Remove your parts and all debris and material from the cut bed. Keep the surface on top of the laser cutter clear. Delete all files left on the desktop of the computer. Anything left on the computer may be deleted without warning.
