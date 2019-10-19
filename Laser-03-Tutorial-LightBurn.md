@@ -33,7 +33,7 @@ For fill etching, the laser head will pass back and forth over the material many
 
 ![Download](https://github.com/CCHS-Melbourne/LaserCutter/blob/master/WikiImages/Download.png?raw=true)
 
-Send your job to the laser cutter by clicking the **Download** button toward the lower right of the interface. Make sure the laser cutter has first been turned on following the [On procedure](https://github.com/CCHS-Melbourne/LaserCutter/wiki/Laser-03-%22Big%22---Operation#on-procedure). When prompted save your file as DEFAULT and overwrite the existing job.
+Send your job to the laser cutter by clicking the **Send** button on the right of the 'Laser' tab. Make sure the laser cutter has first been turned on following the [On procedure](https://github.com/CCHS-Melbourne/LaserCutter/wiki/Laser-03-%22Big%22---Operation#on-procedure). When prompted, save your file as the default option and overwrite the existing job.
 
 ## On the Laser Cutter:
 
