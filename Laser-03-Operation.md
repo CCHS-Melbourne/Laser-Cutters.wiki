@@ -16,13 +16,14 @@ Operational
 * Turn off the laser cutter using the emergency stop button.
 * Clear the cut bed of any materials and debris.
 * Close the door.
-* Exit RD Works and shut down the computer.
 * **Do NOT** turn off the chiller power switch. It will turn off automatically and resume next time the cutter is turned on.
+* Home the machine: Return the head to the far back-right of the cut bed and set the origin there.
 * Remove all materials from the top of the laser cutter.
+* Exit LightBurn/RD Works and shut down the computer.
 
 # RD Works Software Issues
 
-RD Works is prone to software glitching. There are a number of config files which get overwritten with each use, this leads to file corruption and has happened on multiple occasions. If this occurs, consult an expert to determine if overwriting the config files from the backup is appropriate.
+RD Works is prone to software glitching. There are a number of config files which get overwritten with each use, this leads to file corruption and has happened on multiple occasions. If this occurs, consult an expert to determine if overwriting the config files from the backup is appropriate. 
 
 # Importing
 
