@@ -8,29 +8,29 @@ While holding the barrel, unscrew the screws holding the barrel in place.
 
 Remove the barrel by sliding it down.
 
-Unscrew the nozzle from the barrel.
+Unscrew the barrel from the nozzle.
 
 Place the barrel on a clean cotton cloth.
 
 With a pointy tool unscrew the locking ring.
 
-With the cotton cloth over your finger, insert you finger into the barrel. Turn the barrel over to allow the lens to fall onto you finger.
+With the cotton cloth over your finger, insert your finger into the barrel. Turn the barrel over to allow the lens to fall onto your finger.
 
 Spray 100% isopropyl alcohol onto the tip of a cotton bud. 
 
-Wipe outward from the center of the lens wit the cotton bud. Flip the lens and repeat.
+Wipe outward from the centre of the lens with the cotton bud. Flip the lens and repeat.
 
 With a cotton cloth over your finger, place the lens onto your finger. 
 
-Make sure that the lens is oriented with the rounded side of the lens facing upward. 
+Make sure that the lens is oriented with the rounded side of the lens facing upwards. 
 
 Insert the lens into the barrel and then carefully invert. 
 
-Tap the barrel to make the lens seat centrally.
+Lightly tap the barrel to make the lens seat centrally.
 
 Replace the locking ring and tighten with the pointy tool.
 
-Screw the lens back onto the nozzle.
+Screw the barrel back onto the nozzle.
 
 Reinsert the barrel all the way and lightly screw the locking screws.
 
