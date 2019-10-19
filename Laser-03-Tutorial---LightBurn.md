@@ -39,19 +39,17 @@ Send your job to the laser cutter by clicking the **Download** button toward the
 
 ### 6. Place the material on the bed
 
-Often materials can be marked on the underside when the laser hits the cut bed, this is mostly apparent on very slow cuts. To minimize this issue, make use of scrap pieces of the same thickness to space your material from the bed. Make sure to consider where the cut will occur and place your spacers accordingly. If your design contains fast detailed movements of the laser head, there is potential for your material to move on top of your spacers. Take this into consideration when choosing to use spacers and how you use them.
+Often materials can be marked on the underside when the laser hits the cut bed, this is mostly apparent on very slow cuts. To minimize this issue, make use of the blocks or spacer bolts to space your material from the bed. Make sure to consider where the cut will occur and place your spacers accordingly. If your design contains fast detailed movements of the laser head, there is potential for your material to move on top of your spacers. Take this into consideration when choosing to use spacers and how you use them.
 
-If you are cutting acrylic, remove the protective paper film from both sides of the material to prevent potential fires.
+If you are cutting acrylic, remove the protective paper film from both sides of the material to. prevent potential fires. The plastic protective film can be left on, but it is advisable to remove it if you have etch layers.
 
 ### 7. Set the focal depth
 
-Press the **Z/U** button, then navigate to the **Auto Focus** option. Make sure that the Z-height sensor is over your material, then press **Enter**. The machine will automatically raise the bed to the sensor, then lower it to the correct focal depth. Once the bed height is set, press **Esc** to exit the menu.
+From the 'Move' tab, jog the laser head so that the Z-height sensor is over your material (and supported underneath if spaced), then press 'Focus Z' button. The machine will automatically raise the bed to the sensor, then lower it to the correct focal depth.
 
-If you've used spacers to keep your material off the bed, it's best to place the sensor above a spacer to prevent flexing of the material during the process and thus setting an incorrect focal depth.
+You can also jog the head using the arrow buttons on the machine's console.
 
-![Auto Focus](https://github.com/CCHS-Melbourne/LaserCutter/blob/master/WikiImages/Auto%20Focus.jpg?raw=true)
-
-If you are not able to guide the head over the material because it's thickness combined with the spacers are to high, you may need to [lower the bed](https://github.com/CCHS-Melbourne/LaserCutter/wiki/Laser-03-%22Big%22---Operation#raising-and-lowering-the-bed) first. 
+If you are not able to guide the head over the material because it's thickness combined with the spacers are too high, you may need to [lower the bed](https://github.com/CCHS-Melbourne/LaserCutter/wiki/Laser-03-%22Big%22---Operation#raising-and-lowering-the-bed) first. 
 
 ### 8. Set the origin
 
