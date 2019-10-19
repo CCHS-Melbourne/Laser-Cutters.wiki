@@ -29,7 +29,7 @@ Press the **Z/U** button, select the **Z Move** option and then press the **Left
 
 # Auto Focus
 
-Press the Z/U button located in the middle of the arrow buttons on [the machine console](https://github.com/CCHS-Melbourne/LaserCutter/blob/master/WikiImages/Console.jpg) to enter the menu.
+Press the Z/U button located in the middle of the arrow buttons on [the machine console](https://github.com/CCHS-Melbourne/LaserCutter/blob/master/WikiImages/Console.jpg?raw=true) to enter the menu.
 
 ![Auto Focus option](https://github.com/CCHS-Melbourne/LaserCutter/blob/master/WikiImages/Auto%20Focus.jpg)
 Use the up/down arrows to move through the menu to the Auto Focus option.
