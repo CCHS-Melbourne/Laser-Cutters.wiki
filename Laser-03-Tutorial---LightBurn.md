@@ -12,20 +12,22 @@ Import your **DXF, AI, SVG, or PDF** vector file using either the Import button 
 
 LightBurn does not recognise the layers used by the software used to create the file. Instead, layers are created according to the colours used in your file. If everything in your file needs to be cut with the same power level, then everything can be on the same layer. If not, select the objects which need to be on their own layer and create a new layer for them by clicking on one of the colours in the lower left of the interface.
 
+### 3. Select settings from the material library.
 
-### 4. Select Power and Speed settings from the Parameter Library
+All materials which have been cleared to be cut on the laser cutter are included in the material library. Optimal setting have already been determined, all you need to do is apply the right settings to your layers.
 
-![Layers](https://github.com/CCHS-Melbourne/LaserCutter/blob/master/WikiImages/Layers.png?raw=true)
+The library is accessible by clicking on the 'Library' tab at the bottom of the interface on the right.
 
-Double click on the layer in the control panel on the right of the screen.
+Navigate through the tree to find the material and setting you wish to use and then - with the appropriate layer selected - click the 'apply to layer' button.
 
-![Parameter Library button](https://github.com/CCHS-Melbourne/LaserCutter/blob/master/WikiImages/Parameter%20Library.png?raw=true)
-
-Select **Parameter Library** and **Load** a setting from the list of materials. All materials cleared to be cut on the machine have settings saved already. Check the [Materials List](https://github.com/CCHS-Melbourne/LaserCutter/wiki/Materials-List) to see the full list of approved materials. Please consult an expert before proceeding if your material is not there.
 
 ### Also have something you'd like to engrave?
 
-If your design also includes an Etch/Engrave component, please read the [Etching/Engraving](https://github.com/CCHS-Melbourne/LaserCutter/wiki/Laser-03-%22Big%22---Operation#etching--engraving) portion of the Laser Operation guide.
+Etch settings are also included in the material library. They can be found under the 'No Thickness' section of the appropriate material.
+
+For vector etching, the function is basically just a cut setting with lower power and faster speed settings.
+
+For fill etching, the laser head will pass back and forth over the material many times, line by line to create the image. This is very slow and typically we try to avoid using it.
 
 ### 5. Download
 
