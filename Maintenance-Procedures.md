@@ -53,6 +53,8 @@ Remove the calibration block.
 
 # Cleaning the mirrors:
 
+Note: Mirrors are finely calibrated. Be very careful when cleaning the mirrors. **DO NOT** adjust the mirrors unless you are committed to a complete re-calibration of the entire optic path.
+
 Spray 100% isopropyl alcohol onto the tip of a cotton bud.
 
 Wipe the surface of the mirrors **very gently** with the cotton bud.
