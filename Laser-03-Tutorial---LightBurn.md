@@ -8,22 +8,10 @@
 
 Import your **DXF** or **AI** file using either the **Import** button toward the left of the top toolbar or from the file menu.
 
-[Check here](https://github.com/CCHS-Melbourne/LaserCutter/wiki/Laser-03-%22Big%22---Operation#importing-issues-and-limitations-of-rd-works) if RD Works is having problems with your file.
+### 2. Layers
 
-### 2. Delete Overlapping Lines
+LightBurn does not recognise the layers used by the software used to create the file. Instead, it will separate layers by the colours used in your file. If everything in your file needs to be cut with the same power level, then everything can be on the same layer. If not, select the objects which need to be on their own layer and create a new layer for them by clicking on one of the colours in the lower left of the interface.
 
-![Overlapping lines icon](https://github.com/CCHS-Melbourne/LaserCutter/blob/master/WikiImages/Icon%20-%20Delete%20Overlap.png?raw=true)
-
-Highlight your design by dragging a box around it, click the **Delete Overlap** icon then press **OK**.
-Often designs can contain overlapping lines which if not removed will result in the laser cutter taking multiple passes over the same path.
-
-### 3. Cut Optimize
-
-![Cut Optimize icon](https://github.com/CCHS-Melbourne/LaserCutter/blob/master/WikiImages/Icon%20-%20Cut%20Order.png?raw=true)
-
-Click the **Cut Optimize** button on the tool bar then select **OK**. All the defaults are correct.
-
-A toolpath will be created with the cuts ordered from internal to external. This reduces the risk that parts will move as they are cut from the material.
 
 ### 4. Select Power and Speed settings from the Parameter Library
 
