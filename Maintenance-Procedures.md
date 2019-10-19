@@ -1,8 +1,8 @@
 # Lens Cleaning Procedure:
 
-Turn on the laser cutter and lower the bed 50mm.
-
 Move the laser head to an easy to reach position somewhere in the middle of the bed.
+
+Turn on the laser cutter and lower the bed 50mm.
 
 While holding the barrel, unscrew the screws holding the barrel in place.
 
