@@ -33,13 +33,11 @@ For fill etching, the laser head will pass back and forth over the material many
 
 Send your job to the laser cutter by clicking the 'Send' button on the right of the 'Laser' tab. Make sure the laser cutter has first been turned on following the [On procedure](https://github.com/CCHS-Melbourne/LaserCutter/wiki/Laser-03-%22Big%22---Operation#on-procedure). When prompted, save your file as the default option and overwrite the existing job.
 
-## On the Laser Cutter:
-
 ### 6. Place the material on the bed
 
 Often materials can be marked on the underside when the laser hits the cut bed, this is most apparent on very slow cuts. To minimize this issue, make use of the blocks or spacer bolts to space your material from the bed. Make sure to consider where the cut will occur and place your spacers accordingly. If your design contains fast detailed movements of the laser head, there is potential for your material to move on top of your spacers. Take this into consideration when choosing to use spacers and how you use them.
 
-If you are cutting acrylic, remove the protective paper film from both sides of the material to. prevent potential fires. The plastic protective film can be left on, but it is advisable to remove it if you have etch layers.
+If you are cutting acrylic, remove the protective paper film from both sides of the material to prevent potential fires. The plastic protective film can be left on, but it is advisable to remove it from the top surface if you have etch layers.
 
 ### 7. Set the focal depth
 
@@ -49,15 +47,22 @@ You can also jog the head using the arrow buttons on the machine's console.
 
 If you are not able to guide the head over the material because it's thickness combined with the spacers are too high, you may need to [lower the bed](https://github.com/CCHS-Melbourne/LaserCutter/wiki/Laser-03-%22Big%22---Operation#raising-and-lowering-the-bed) first. 
 
-### 8. Set the origin
+### 8. Set the Origin
 
-Use the arrow buttons to guide the head around the bed. In RD Works, the origin is wherever the center of the Green square is, typically this is in the top right corner of your part. Align the laser head appropriately over your material then press **Origin** to set the origin where the head is.
+Use the arrow buttons on the machine console or in the 'Move' tab to guide the head around the bed. The Origin is wherever the centre of the Green square is, typically this is in the top right corner of your part, though it can be changed easily by changing the Job Origin location in the 'Laser' tab. Align the laser head appropriately over your material then press **Origin** on the machine console to set the origin where the head is.
 
 If your material is too thick to fit under the laser head in at it's current height, you may need to [lower the bed](https://github.com/CCHS-Melbourne/LaserCutter/wiki/Laser-03-%22Big%22---Operation#raising-and-lowering-the-bed).
 
 ### 9. Check the frame
 
-When the **Frame** button is pressed, the head will trace a rectangle of the outer bounds of where the cut will take place. Use this to help determine that your material is correctly located and the cut will occur where you intend it to. This is especially useful for maximizing use of materials and scraps, or for determining that you pressed **Origin** correctly in step 8.
+When the 'Frame' button is pressed, the head will trace a rectangle of the outer bounds of where the cut will take place. Use this to help determine that your material is correctly located and the cut will occur where you intend it to. This is especially useful for maximizing use of materials and scraps, or for determining that you pressed 'Origin' correctly in step 8.
+
+There are also 'Frame' options in the LightBurn 'Laser' tab. The square option is the same function as on the machine, and the circle option is a "rubber band" frame, which will more accurately show where the cut will occur.
+
+## Turn on the camera
+
+From the 'Camera Control' tab, select the USB camera from the drop-down menu. Having the camera on screen while cutting will allow other people in the space more familiar with the machine to identify when [things are going wrong](https://i.imgur.com/Z3PfRnOg.png).
+
 
 ### 10. Turn on the fan
 
@@ -65,7 +70,9 @@ When the **Frame** button is pressed, the head will trace a rectangle of the out
 
 ### 11. Press Start
 
-Press the **Start/Pause** button to begin your cut. Keep an eye on your job to make sure that everything happens as expected. In case of fire, hit the emergency stop button immediately. There is a fire extinguisher attached to the pigeon holes nearby the machine if necessary.
+Press the **Start/Pause** button on the laser cutter to begin your cut. While it is also possible to start the job from the 'Laser' tab, using this method to start the cut can result in errors.
+
+Keep an eye on your job to make sure that everything happens as expected. In case of fire, hit the emergency stop button immediately. There is a fire extinguisher attached to the pigeon holes nearby the machine if necessary.
 
 ### 12. Wait 60 seconds
 
