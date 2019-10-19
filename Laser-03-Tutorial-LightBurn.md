@@ -18,7 +18,7 @@ All materials which have been cleared to be cut on the laser cutter are included
 
 The library is accessible by clicking on the 'Library' tab at the bottom of the interface on the right.
 
-Navigate through the tree to find the material and setting you wish to use and then - with the appropriate layer selected - click the 'apply to layer' button.
+Navigate through the tree to find the material and setting you wish to use and then - with the appropriate layer selected - click the 'Apply to layer' button.
 
 
 ### 4. Also have a layer you'd like engraved?
