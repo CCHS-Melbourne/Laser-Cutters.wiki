@@ -60,7 +60,7 @@ The process can be found in this document: https://www.bosslaser.com/Download_pd
 
 # Lens and Mirror Maintenance 
 
-Lenses and mirrors should be [cleaned periodically](https://github.com/CCHS-Melbourne/LaserCutter/wiki#lens-and-mirror-maintenance) depending on how much the laser is being used and what is being cut. Plywood and fibrous materials leave particulate matter and oils on the lens that can damage it over time. Clean the lens once every 4-6 weeks if being regularly used, less often for mirrors.
+Lenses and mirrors should be [cleaned periodically](https://github.com/CCHS-Melbourne/LaserCutter/wiki/Maintenance-Procedures#lens-cleaning-procedure) depending on how much the laser is being used and what is being cut. Plywood and fibrous materials leave particulate matter and oils on the lens that can damage it over time. Clean the lens once every 4-6 weeks if being regularly used, less often for mirrors.
 
 # Cleaning the Cut Bed
 
