@@ -6,7 +6,7 @@
 
 ![Import icon](https://github.com/CCHS-Melbourne/LaserCutter/blob/master/WikiImages/Icon%20-%20Import.png?raw=true)
 
-Import your **DXF** or **AI** file using either the **Import** button toward the left of the top toolbar or from the file menu.
+Import your **DXF**, AI, SVG, or PDF** vector file using either the Import button toward the left of the top toolbar or from the file menu.
 
 ### 2. Layers
 
