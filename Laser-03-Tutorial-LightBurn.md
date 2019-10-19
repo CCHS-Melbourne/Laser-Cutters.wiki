@@ -25,7 +25,7 @@ Navigate through the tree to find the material and setting you wish to use and t
 
 Etch settings are also included in the material library. They can be found under the 'No Thickness' section of the appropriate material.
 
-For Vector etching, the function is basically just a cut setting with lower power and/or faster speed settings.
+For Vector etching, the function is simply a cut setting with lower power and/or faster speed.
 
 For Fill etching, the laser head will pass back and forth over the material many times, line by line to create the image. This is very slow and typically we try to avoid using it.
 
