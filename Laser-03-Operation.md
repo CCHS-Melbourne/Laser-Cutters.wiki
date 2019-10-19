@@ -23,9 +23,15 @@ Operational
 
 # Raising and lowering the bed
 
-Press the **Z/U** button, select the **Z Move** option and then press the **Left arrow** to lower the bed and the **Right arrow** to raise it. Press **Esc** when done to exit the menu.
+Press the **Z/U** button on the console to enter the menu.
 
 ![Z Move](https://github.com/CCHS-Melbourne/LaserCutter/blob/master/WikiImages/Z-Move.jpg?raw=true)
+
+Select the **Z Move** option and then press the **Left arrow** to lower the bed and the **Right arrow** to raise it.
+
+Press **Esc** when done to exit the menu.
+
+
 
 # Auto Focus
 
