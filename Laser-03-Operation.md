@@ -29,14 +29,14 @@ Press the **Z/U** button, select the **Z Move** option and then press the **Left
 
 # Auto Focus
 
-Press the Z/U button located in the middle of the arrow buttons on [the machine console](https://github.com/CCHS-Melbourne/LaserCutter/blob/master/WikiImages/Console.jpg?raw=true) to enter the menu.
+Press the **Z/U** button located in the middle of the arrow buttons on [the machine console](https://github.com/CCHS-Melbourne/LaserCutter/blob/master/WikiImages/Console.jpg?raw=true) to enter the menu.
 
 ![Auto Focus option](https://github.com/CCHS-Melbourne/LaserCutter/blob/master/WikiImages/Auto%20Focus.jpg)
 Use the up/down arrows to move through the menu to the Auto Focus option.
         
-Press Enter on the console. The machine will raise the cut bed until it triggers the Z-Height sensor, lower, then raise again slowly to trigger the Z-Height sensor again. The cut bed will then lower to the pre-determined focal depth.
+Press **Enter** on the console. The machine will raise the cut bed until it triggers the Z-Height sensor, lower, then raise again slowly to trigger the Z-Height sensor again. The cut bed will then lower to the pre-determined focal depth.
 
-Press Esc on the console to exit the menu.
+Press **Esc** when done to exit the menu.
 
 # Setting the Auto Focus Focal Depth Height
 
