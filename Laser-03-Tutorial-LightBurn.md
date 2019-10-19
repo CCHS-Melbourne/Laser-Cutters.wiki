@@ -59,25 +59,25 @@ When the 'Frame' button is pressed, the head will trace a rectangle of the outer
 
 There are also 'Frame' options in the LightBurn 'Laser' tab. The square option is the same function as on the machine, and the circle option is a "rubber band" frame, which will more accurately show where the cut will occur.
 
-## Turn on the camera
+### 10. Turn on the camera
 
 From the 'Camera Control' tab, select the USB camera from the drop-down menu. Having the camera on screen while cutting will allow other people in the space more familiar with the machine to identify when [things are going wrong](https://i.imgur.com/Z3PfRnOg.png).
 
 
-### 10. Turn on the fan
+### 11. Turn on the fan
 
 **!!!** Not turning on the fan is the fastest way to destroy the optics in the laser cutter. Not only does the exhaust keep smoke and gasses away from the mirrors, but a compressor that keeps positive pressure and thus all gasses and smoke out of the laser head and away from the lens is also triggered by the fan switch. Never start an operation without the fan running.
 
-### 11. Press Start
+### 12. Press Start
 
 Press the **Start/Pause** button on the laser cutter to begin your cut. While it is also possible to start the job from the 'Laser' tab, using this method to start the cut can result in errors.
 
 Keep an eye on your job to make sure that everything happens as expected. In case of fire, hit the emergency stop button immediately. There is a fire extinguisher attached to the pigeon holes nearby the machine if necessary.
 
-### 12. Wait 60 seconds
+### 13. Wait 60 seconds
 
 If you've been cutting plastic of any kind, leave the exhaust fan on and the lid closed for 60 seconds after the cut has completed to allow for smoke and gasses to fully clear the chamber and prevent them from entering the space or your lungs. The lid may be opened after only a few seconds for materials like cardboard and ply.
 
-### 13. Clean up after yourself
+### 14. Clean up after yourself
 
 Remove your parts and all debris and material from the cut bed. Keep the surface on top of the laser cutter clear. Delete all files left on the desktop of the computer. Anything left on the computer may be deleted without warning.
