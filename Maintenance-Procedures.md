@@ -51,6 +51,8 @@ Re-tighten the barrel holding screws while the compressed air tube is at a 45° 
 
 Remove the calibration block.
 
+Return the laser head to the machine home position and set the origin there.
+
 # Cleaning the mirrors:
 
 **Warning:** Mirrors are finely calibrated elements. Be very careful when cleaning the mirrors. **DO NOT** adjust the mirrors unless you are committed to a complete re-calibration of the entire optic path.
@@ -74,4 +76,4 @@ Move the laser head to the opposite corner.
 
 Clean of any residue with a cloth rag.
 
-Return the laser head to the machine home position.
+Return the laser head to the machine home position and set the origin there.
