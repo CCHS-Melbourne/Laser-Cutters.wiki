@@ -1,6 +1,6 @@
 # Big Laser: Basic Cutting Tutorial
 
-## In RD Works:
+## In LightBurn:
 
 ### 1. Import
 
