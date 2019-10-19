@@ -2,6 +2,8 @@
 
 Turn on the laser cutter and lower the bed 50mm.
 
+Move the laser head to an easy to reach position somewhere in the middle of the bed.
+
 While holding the barrel, unscrew the screws holding the barrel in place.
 
 Remove the barrel by sliding it down.
