@@ -90,6 +90,12 @@ Keep an eye on your job to make sure that everything happens as expected. In cas
 
 If you've been cutting plastic of any kind, leave the exhaust fan on and the lid closed for 60 seconds after the cut has completed to allow for smoke and gasses to fully clear the chamber and prevent them from entering the space or your lungs. The lid may be opened after only a few seconds for materials like cardboard and ply.
 
-### 16. Clean up after yourself
+### 17. Clean up after yourself
 
 Remove your parts and all debris and material from the cut bed. Keep the surface on top of the laser cutter clear. Delete all files left on the desktop of the computer. Anything left on the computer may be deleted without warning.
+
+### 18. Home the machine
+
+Return the head to the back right of the cut bed and set the origin there. Background: Immediately after being turned on, the laser head will return to machine home (back right) then move very quickly to the last origin position. If the origin is not located at the back of the machine there is potential for the head to rapidly and unexpectedly move into the cut area. This could potentially harm the machine or the operator if the on-procedure is not followed correctly. 
+
+
