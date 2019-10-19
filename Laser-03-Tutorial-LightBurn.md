@@ -14,7 +14,7 @@ LightBurn does not recognise the layers used by the software used to create the 
 
 ### 3. Select settings from the material library.
 
-All materials which have been cleared to be cut on the laser cutter are included in the material library. Optimal setting have already been determined, all you need to do is apply the right settings to your layers.
+All materials which have been cleared to be cut on the laser cutter are included in the material library. Optimal settings have already been determined, all you need to do is apply the right settings to your layers and everything will cut perfectly.
 
 The library is accessible by clicking on the 'Library' tab at the bottom of the interface on the right.
 
