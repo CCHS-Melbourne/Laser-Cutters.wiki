@@ -39,7 +39,7 @@ Look through the cut order and priority setting and make sure that everything ma
 
 ### 6. Preview
 
-Click the Preview button to open the preview window. In here you can check to see that everything cuts in a logical order.
+Click the Preview button to open the preview window. In here you can check to see that everything cuts as expected and in a logical order.
 
 ### 7. Send your job to the laser cutter
 
