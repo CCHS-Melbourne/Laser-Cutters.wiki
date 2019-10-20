@@ -1,5 +1,9 @@
 # Big Laser: Basic Cutting Tutorial
 
+## Note:
+
+The RD Works laser cutting tutorial has been depreciated. If you wish to learn how to use the Laser Cutter, please follow the LightBurn tutorial.
+
 ## In RD Works:
 
 ### 1. Import
