@@ -4,7 +4,7 @@
 
 ### 1. Import
 
-![Import icon](https://github.com/CCHS-Melbourne/LaserCutter/blob/master/WikiImages/Icon%20-%20Import.png?raw=true)
+![Import](https://github.com/CCHS-Melbourne/LaserCutter/blob/master/WikiImages/LightBurn%20-%20Tool%20Bar%20-%20Import.png?raw=true)
 
 Import your **DXF, AI, SVG, or PDF** vector file using either the 'Import' button toward the left of the top toolbar or from the file menu. All the lines and shapes in your file will be grouped into a single object. To move things around or to place them on different layers you will first need to ungroup everything by right-clicking the selected object and choosing 'ungroup' or by using the menu option to do the same.
 
@@ -39,6 +39,7 @@ Look through the cut order and priority setting and make sure that everything ma
 
 ### 6. Preview
 
+![Preview](https://github.com/CCHS-Melbourne/LaserCutter/blob/master/WikiImages/LightBurn%20-%20Tool%20Bar%20-%20Preview.png?raw=true)
 Click the Preview button to open the preview window. In here you can check to see that everything cuts as expected and in a logical order.
 
 ### 7. Send your job to the laser cutter
