@@ -18,6 +18,8 @@ All materials which have been cleared to be cut on the laser cutter have setting
 
 The library is accessible by clicking on the **Library** tab at the bottom of the interface on the right.
 
+![Library](https://github.com/CCHS-Melbourne/LaserCutter/blob/master/WikiImages/LightBurn%20-%20Library.png?raw=true)
+
 Navigate through the tree to find the material and setting you wish to use and then - with the appropriate layer selected - click the **Apply to layer** button.
 
 
@@ -30,6 +32,8 @@ For Vector etching, the function is the same as a cut setting but with lower pow
 For Fill etching, the laser head will pass back and forth over the material many times, line by line to create the image. This is very slow and typically we try to avoid using it.
 
 ### 5. Optimize settings
+
+![Optimize](https://github.com/CCHS-Melbourne/LaserCutter/blob/master/WikiImages/LightBurn%20-%20Laser%20-%20Optimize.png?raw=true)
 
 From the **Laser** tab, make sure that **Optimize cut path** is turned on.
 
@@ -44,6 +48,8 @@ Look through the cut order and priority setting and make sure that everything ma
 Click the Preview button to open the preview window. In here you can check to see that everything cuts as expected and in a logical order.
 
 ### 7. Send your job to the laser cutter
+
+![Send](https://github.com/CCHS-Melbourne/LaserCutter/blob/master/WikiImages/LightBurn%20-%20Laser%20-%20Send.png?raw=true)
 
 Send your job to the laser cutter by clicking the **Send** button on the right of the **Laser** tab. Make sure the laser cutter has first been turned on following the [On procedure](https://github.com/CCHS-Melbourne/LaserCutter/wiki/Laser-03-Operation#on-procedure). When prompted, save your file as the default option and overwrite the existing job.
 
@@ -69,11 +75,15 @@ If your material is too thick to fit under the laser head in at its current heig
 
 ### 11. Check the frame
 
+![Frame](https://github.com/CCHS-Melbourne/LaserCutter/blob/master/WikiImages/LightBurn%20-%20Laser%20-%20Frame.png?raw=true)
+
 When the **Frame** button is pressed, the head will trace a rectangle of the outer bounds of where the cut will take place. Use this to help determine that your material is correctly located and the cut will occur where you intend it to. This is especially useful for maximizing use of materials and scraps, or for determining that you pressed 'Origin' correctly in step 10.
 
 There are also **Frame** options in the LightBurn **Laser** tab. The square option is the same function as on the machine, and the circle option is a "rubber band" frame, which will more accurately show where the cut will occur.
 
 ### 12. Turn on the camera
+
+![Camera](https://github.com/CCHS-Melbourne/LaserCutter/blob/master/WikiImages/LightBurn%20-%20Camera.png?raw=true)
 
 From the **Camera Control** tab, select the USB camera from the drop-down menu. Having the camera on screen while cutting will allow other people in the space more familiar with the machine to identify when [things are going wrong](https://i.imgur.com/Z3PfRnOg.png).
 
@@ -97,6 +107,8 @@ If you've been cutting plastic of any kind, leave the exhaust fan on and the lid
 Remove your parts and all debris and material from the cut bed. Keep the surface on top of the laser cutter clear. Delete all files left on the desktop of the computer. Anything left on the computer may be deleted without warning.
 
 ### 18. Home the machine
+
+![Home](https://github.com/CCHS-Melbourne/LaserCutter/blob/master/WikiImages/LightBurn%20-%20Laser%20-%20Home.png?raw=true)
 
 Return the head to the back right of the cut bed and set the origin there. Background: Immediately after being turned on, the laser head will return to machine home (back right) then move very quickly to the last origin position. If the origin is not located at the back of the machine there is potential for the head to rapidly and unexpectedly move into the cut area. This could potentially harm the machine or the operator if the on-procedure is not followed correctly. 
 
