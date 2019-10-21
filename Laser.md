@@ -1,3 +1,5 @@
+![Big Laser Cutter](https://github.com/CCHS-Melbourne/LaserCutter/blob/master/WikiImages/Laser%20Cutter.jpg?raw=true)
+
 # Specs
 
 * Aquired: July 2018
