@@ -87,7 +87,7 @@ There are also **Frame** options in the LightBurn **Laser** tab. The square opti
 
 ![Camera](https://github.com/CCHS-Melbourne/LaserCutter/blob/master/WikiImages/LightBurn%20-%20Camera.png?raw=true)
 
-From the **Camera Control** tab, select the USB camera from the drop-down menu. Having the camera on screen while cutting will allow other people in the space more familiar with the machine to identify when [things are going wrong](https://i.imgur.com/Z3PfRnOg.png).
+From the **Camera Control** tab, select the USB camera from the drop-down menu. Having the camera on screen while cutting will allow other people in the space more familiar with the machine to identify when [things are going wrong](https://github.com/CCHS-Melbourne/LaserCutter/blob/master/WikiImages/Fire.jpg?raw=true).
 
 
 ### 13. Turn on the fan
