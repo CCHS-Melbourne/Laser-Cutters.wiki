@@ -40,6 +40,7 @@ Look through the cut order and priority setting and make sure that everything ma
 ### 6. Preview
 
 ![Preview](https://github.com/CCHS-Melbourne/LaserCutter/blob/master/WikiImages/LightBurn%20-%20Tool%20Bar%20-%20Preview.png?raw=true)
+
 Click the Preview button to open the preview window. In here you can check to see that everything cuts as expected and in a logical order.
 
 ### 7. Send your job to the laser cutter
