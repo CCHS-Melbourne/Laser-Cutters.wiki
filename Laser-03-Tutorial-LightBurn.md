@@ -85,7 +85,7 @@ If your material is too thick to fit under the laser head in at its current heig
 
 ![Frame](https://github.com/CCHS-Melbourne/LaserCutter/blob/master/WikiImages/LightBurn%20-%20Laser%20-%20Frame.png?raw=true)
 
-When the **Frame** button is pressed, the head will trace a rectangle of the outer bounds of where the cut will take place. Use this to help determine that your material is correctly located and the cut will occur where you intend it to. This is especially useful for maximizing use of materials and scraps, or for determining that you pressed 'Origin' correctly in step 10.
+When the **Frame** button is pressed, the head will trace a rectangle of the outer bounds of where the cut will take place. Use this to help determine that your material is correctly located and the cut will occur where you intend it to. This is especially useful for maximizing use of materials and scraps, or for determining that you pressed 'Origin' correctly in step 11.
 
 There are also **Frame** options in the LightBurn **Laser** tab. The square option is the same function as on the machine, and the circle option is a "rubber band" frame, which will more accurately show where the cut will occur.
 
