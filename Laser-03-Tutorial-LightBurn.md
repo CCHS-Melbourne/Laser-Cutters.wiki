@@ -53,13 +53,19 @@ Click the Preview button to open the preview window. In here you can check to se
 
 Send your job to the laser cutter by clicking the **Send** button on the right of the **Laser** tab. Make sure the laser cutter has first been turned on following the [On procedure](https://github.com/CCHS-Melbourne/LaserCutter/wiki/Laser-03-Operation#on-procedure). When prompted, save your file as the default option and overwrite the existing job.
 
-### 8. Place the material on the bed
+### 8. Turn on the camera
+
+![Camera](https://github.com/CCHS-Melbourne/LaserCutter/blob/master/WikiImages/LightBurn%20-%20Camera.png?raw=true)
+
+From the **Camera Control** tab, select the USB camera from the drop-down menu. Having the camera on screen while cutting will allow other people in the space more familiar with the machine to identify when [things are going wrong](https://github.com/CCHS-Melbourne/LaserCutter/blob/master/WikiImages/Fire.jpg?raw=true).
+
+### 9. Place the material on the bed
 
 Often materials can be marked on the underside when the laser hits the cut bed, this is most apparent on very slow cuts. To minimize this, make use of the blocks or spacer bolts to space your material off the bed. Make sure to consider where the cut will occur and place your spacers accordingly. If your design contains fast detailed movements of the laser head, there is potential for your material to move on top of your spacers. Take this into consideration when choosing to use spacers and how you use them.
 
 If you are cutting acrylic, remove the protective paper film from both sides of the material to prevent potential fires. The plastic protective film can be left on, but it is advisable to remove it from the top surface if you have etch layers.
 
-### 9. Set the focal depth
+### 10. Set the focal depth
 
 ![Focus](https://github.com/CCHS-Melbourne/LaserCutter/blob/master/WikiImages/LightBurn%20-%20Move%20-%20Focus.png?raw=true)
 
@@ -69,26 +75,19 @@ You can also jog the head using the arrow buttons on the machine's console.
 
 If you are not able to guide the head over the material because it's thickness combined with the spacers are too high, you may need to [lower the bed](https://github.com/CCHS-Melbourne/LaserCutter/wiki/Laser-03-Operation#raising-and-lowering-the-bed) first. 
 
-### 10. Set the origin
+### 11. Set the origin
 
 Use the arrow buttons on the machine console or in the **Move** tab to guide the head around the bed. The Origin is wherever the centre of the Green square is, typically this is in the top right corner of your part, though it can be changed easily by changing the Job Origin location in the **Laser** tab. Align the laser head appropriately over your material then press **Origin** on the machine console to set the origin where the head is.
 
 If your material is too thick to fit under the laser head in at its current height, you may need to [lower the bed](https://github.com/CCHS-Melbourne/LaserCutter/wiki/Laser-03-Operation#raising-and-lowering-the-bed).
 
-### 11. Check the frame
+### 12. Check the frame
 
 ![Frame](https://github.com/CCHS-Melbourne/LaserCutter/blob/master/WikiImages/LightBurn%20-%20Laser%20-%20Frame.png?raw=true)
 
 When the **Frame** button is pressed, the head will trace a rectangle of the outer bounds of where the cut will take place. Use this to help determine that your material is correctly located and the cut will occur where you intend it to. This is especially useful for maximizing use of materials and scraps, or for determining that you pressed 'Origin' correctly in step 10.
 
 There are also **Frame** options in the LightBurn **Laser** tab. The square option is the same function as on the machine, and the circle option is a "rubber band" frame, which will more accurately show where the cut will occur.
-
-### 12. Turn on the camera
-
-![Camera](https://github.com/CCHS-Melbourne/LaserCutter/blob/master/WikiImages/LightBurn%20-%20Camera.png?raw=true)
-
-From the **Camera Control** tab, select the USB camera from the drop-down menu. Having the camera on screen while cutting will allow other people in the space more familiar with the machine to identify when [things are going wrong](https://github.com/CCHS-Melbourne/LaserCutter/blob/master/WikiImages/Fire.jpg?raw=true).
-
 
 ### 13. Turn on the fan
 
