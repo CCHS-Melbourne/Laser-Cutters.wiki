@@ -61,6 +61,8 @@ If you are cutting acrylic, remove the protective paper film from both sides of 
 
 ### 9. Set the focal depth
 
+![Focus](https://github.com/CCHS-Melbourne/LaserCutter/blob/master/WikiImages/LightBurn%20-%20Move%20-%20Focus.png?raw=true)
+
 From the **Move** tab, jog the laser head so that the Z-height sensor is over your material (and supported underneath if spaced), then press **Focus Z** button. The machine will automatically raise the bed to the sensor, then lower it to the correct focal depth.
 
 You can also jog the head using the arrow buttons on the machine's console.
