@@ -23,7 +23,7 @@ The library is accessible by clicking on the **Library** tab at the bottom of th
 Navigate through the tree to find the material and setting you wish to use and then - with the appropriate layer selected - click the **Assign to layer** button.
 
 
-### 4. Also have a layer you'd like engraved?
+### 4. Do you have a layer you'd like engraved?
 
 Etch settings are also included in the material library. They can be found under the **No Thickness** section of the appropriate material.
 
