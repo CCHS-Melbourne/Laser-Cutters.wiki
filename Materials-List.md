@@ -37,6 +37,8 @@ Plyco* LaserPly varieties up to 12mm
 
 Paper / cardboard
 
+Balsa wood
+
 Cork
 
 Cotton fabric
