@@ -16,11 +16,11 @@ LightBurn does not recognise the layers used by the software used to create the 
 
 ![Library](https://github.com/CCHS-Melbourne/LaserCutter/blob/master/WikiImages/LightBurn%20-%20Library.png?raw=true)
 
-[All materials which have been cleared to be cut](https://github.com/CCHS-Melbourne/LaserCutter/wiki/Materials-List) on the laser cutter have setting included in the material library. Optimal settings have already been determined, all you need to do is apply the right settings to your layers and everything will cut perfectly.
+[All materials which have been cleared to be cut](https://github.com/CCHS-Melbourne/LaserCutter/wiki/Materials-List) on the laser cutter have setting included in the material library. Optimal settings have already been determined, all you need to do is assign the right settings to your layers and everything will cut perfectly.
 
 The library is accessible by clicking on the **Library** tab at the bottom of the interface on the right.
 
-Navigate through the tree to find the material and setting you wish to use and then - with the appropriate layer selected - click the **Apply to layer** button.
+Navigate through the tree to find the material and setting you wish to use and then - with the appropriate layer selected - click the **Assign to layer** button.
 
 
 ### 4. Also have a layer you'd like engraved?
