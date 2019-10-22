@@ -75,7 +75,7 @@ From the **Move** tab, jog the laser head so that the Z-height sensor is over yo
 
 You can also jog the head using the arrow buttons on the machine's console.
 
-If you are not able to guide the head over the material because it's thickness combined with the spacers are too high, you may need to [lower the bed](https://github.com/CCHS-Melbourne/LaserCutter/wiki/Laser-03-Operation#raising-and-lowering-the-bed) first. 
+If you are not able to guide the head over the material because it's thickness combined with the spacers are too high, you may need to [lower the bed](https://github.com/CCHS-Melbourne/LaserCutter/wiki/Laser-Operation#raising-and-lowering-the-bed) first. 
 
 ### 11. Set the origin
 
