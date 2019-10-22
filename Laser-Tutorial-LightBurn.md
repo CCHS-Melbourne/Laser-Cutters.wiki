@@ -1,4 +1,4 @@
-# Big Laser: Basic Cutting Tutorial
+# Basic Laser Cutting Tutorial
 
 ## In LightBurn:
 
