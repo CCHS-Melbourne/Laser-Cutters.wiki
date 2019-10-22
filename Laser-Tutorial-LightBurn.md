@@ -81,8 +81,6 @@ If you are not able to guide the head over the material because it's thickness c
 
 Use the arrow buttons on the machine console or in the **Move** tab to guide the head around the bed. The Origin is wherever the centre of the Green square is, typically this is in the top right corner of your part, though it can be changed easily by changing the Job Origin location in the **Laser** tab. Align the laser head appropriately over your material then press **Origin** on the machine console to set the origin where the head is.
 
-If your material is too thick to fit under the laser head in at its current height, you may need to [lower the bed](https://github.com/CCHS-Melbourne/LaserCutter/wiki/Laser-03-Operation#raising-and-lowering-the-bed).
-
 ### 12. Check the frame
 
 ![Frame](https://github.com/CCHS-Melbourne/LaserCutter/blob/master/WikiImages/LightBurn%20-%20Laser%20-%20Frame.png?raw=true)
