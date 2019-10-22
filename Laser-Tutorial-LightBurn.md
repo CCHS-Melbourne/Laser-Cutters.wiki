@@ -51,7 +51,7 @@ Click the Preview button to open the preview window. In here you can check to se
 
 ![Send](https://github.com/CCHS-Melbourne/LaserCutter/blob/master/WikiImages/LightBurn%20-%20Laser%20-%20Send.png?raw=true)
 
-Send your job to the laser cutter by clicking the **Send** button on the right of the **Laser** tab. Make sure the laser cutter has first been turned on following the [On procedure](https://github.com/CCHS-Melbourne/LaserCutter/wiki/Laser-03-Operation#on-procedure). When prompted, save your file as the default option and overwrite the existing job.
+Send your job to the laser cutter by clicking the **Send** button on the right of the **Laser** tab. Make sure the laser cutter has first been turned on following the [On procedure](https://github.com/CCHS-Melbourne/LaserCutter/wiki/Laser-Operation#on-procedure). When prompted, save your file as the default option and overwrite the existing job.
 
 ### 8. Turn on the camera
 
