@@ -61,7 +61,7 @@ From the **Camera Control** tab, select the USB camera from the drop-down menu. 
 
 ### 9. Place the material on the bed
 
-Materals such a plywood and cardboard can be placed directly on the cut bed.
+Materals such plywood and cardboard can be placed directly on the cut bed.
 
 Acrylic can be marked on the underside when the laser reflects off the cut bed, this is most apparent on very slow cuts. To minimize this, make use of the blocks or spacer bolts to space your material off the bed. Make sure to consider where the cut will occur and place your spacers accordingly.
 
@@ -87,7 +87,7 @@ Use the arrow buttons on the machine console or in the **Move** tab to guide the
 
 When the **Frame** button is pressed, the head will trace a rectangle of the outer bounds of where the cut will take place. Use this to help determine that your material is correctly located and the cut will occur where you intend it to. This is especially useful for maximizing use of materials and scraps, or for determining that you pressed 'Origin' correctly in step 11.
 
-There are also **Frame** options in the LightBurn **Laser** tab. The square option is the same function as on the machine, and the circle option is a "rubber band" frame, which will more accurately show where the cut will occur.
+There is an additional frame option shown with a circle icon. This is the "rubber band" frame mode which will more accurately show where the cut will occur.
 
 ### 13. Turn on the fan
 
