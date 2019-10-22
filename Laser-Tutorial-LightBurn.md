@@ -95,7 +95,7 @@ There is an additional frame option shown with a circle icon. This is the "rubbe
 
 ### 14. Press Start
 
-Press the **Start/Pause** button on the laser cutter to begin your cut. While it is also possible to start the job from the **Laser** tab, using this method to start the cut can result in errors.
+Press the **Start/Pause** button on the laser cutter to begin your cut. While it is possible to start the job from the **Laser** tab, using this method cut can result in errors.
 
 Keep an eye on your job to make sure that everything happens as expected. In case of fire, hit the emergency stop button immediately. There is a fire extinguisher attached to the pigeon holes nearby the machine if necessary.
 
