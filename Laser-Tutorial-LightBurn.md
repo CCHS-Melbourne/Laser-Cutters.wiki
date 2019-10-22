@@ -57,7 +57,7 @@ Send your job to the laser cutter by clicking the **Send** button on the right o
 
 ![Camera](https://github.com/CCHS-Melbourne/LaserCutter/blob/master/WikiImages/LightBurn%20-%20Camera.png?raw=true)
 
-From the **Camera Control** tab, select the USB camera from the drop-down menu. Having the camera on screen while cutting will allow other people in the space more familiar with the machine to identify when [things are going wrong](https://github.com/CCHS-Melbourne/LaserCutter/blob/master/WikiImages/Fire.jpg?raw=true).
+From the **Camera Control** tab, select the USB camera from the drop-down menu. It takes a few seconds for the camera to initialize. Having the camera on screen while cutting will allow other people in the space more familiar with the machine to identify when [things are going wrong](https://github.com/CCHS-Melbourne/LaserCutter/blob/master/WikiImages/Fire.jpg?raw=true).
 
 ### 9. Place the material on the bed
 
