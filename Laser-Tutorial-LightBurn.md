@@ -2,6 +2,8 @@
 
 ## In LightBurn:
 
+![LightBurn Icon](https://github.com/CCHS-Melbourne/LaserCutter/blob/master/WikiImages/LightBurn%20-%20Icon.jpg?raw=true)
+
 ### 1. Import
 
 ![Import](https://github.com/CCHS-Melbourne/LaserCutter/blob/master/WikiImages/LightBurn%20-%20Tool%20Bar%20-%20Import.png?raw=true)
