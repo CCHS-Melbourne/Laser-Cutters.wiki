@@ -37,7 +37,7 @@ For Fill etching, the laser head will pass back and forth over the material many
 
 From the **Laser** tab, make sure that **Optimize cut path** is turned on.
 
-Open the **Optimization Settings** menu and make sure that the **Delete overlapping lines** option is turned on.
+Open the **Optimization Settings** menu and make sure that the **Remove overlapping lines** option is turned on.
 
 Look through the cut order and priority setting and make sure that everything makes sense. You may need to re-order your layers by clicking on the layer, then pressing the up and down arrows to the right of the layers to re-order them.
 
@@ -53,13 +53,7 @@ Click the Preview button to open the preview window. In here you can check to se
 
 Send your job to the laser cutter by clicking the **Send** button on the right of the **Laser** tab. Make sure the laser cutter has first been turned on following the [On procedure](https://github.com/CCHS-Melbourne/LaserCutter/wiki/Laser-Operation#on-procedure). When prompted, save your file as the default option and overwrite the existing job.
 
-### 8. Turn on the camera
-
-![Camera](https://github.com/CCHS-Melbourne/LaserCutter/blob/master/WikiImages/LightBurn%20-%20Camera.png?raw=true)
-
-From the **Camera Control** tab, select the USB camera from the drop-down menu. It takes a few seconds for the camera to initialize. Having the camera on screen while cutting will allow other people in the space more familiar with the machine to identify when [things are going wrong](https://github.com/CCHS-Melbourne/LaserCutter/blob/master/WikiImages/Fire.jpg?raw=true).
-
-### 9. Place the material on the bed
+### 8. Place the material on the bed
 
 Materals such plywood and cardboard can be placed directly on the cut bed.
 
@@ -67,7 +61,7 @@ Acrylic can be marked on the underside when the laser reflects off the cut bed, 
 
 If you are cutting acrylic, remove the protective paper film from both sides of the material to prevent potential fires. The plastic protective film can be left on, but it is advisable to remove it from the top surface if you have etch layers.
 
-### 10. Set the focal depth
+### 9. Set the focal depth
 
 ![Focus](https://github.com/CCHS-Melbourne/LaserCutter/blob/master/WikiImages/LightBurn%20-%20Move%20-%20Focus.png?raw=true)
 
@@ -76,6 +70,12 @@ From the **Move** tab, jog the laser head so that the Z-height sensor is over yo
 You can also jog the head using the arrow buttons on the machine's console.
 
 If you are not able to guide the head over the material because it's thickness combined with the spacers are too high, you may need to [lower the bed](https://github.com/CCHS-Melbourne/LaserCutter/wiki/Laser-Operation#raising-and-lowering-the-bed) first. 
+
+### 10. Turn on the camera
+
+![Camera](https://github.com/CCHS-Melbourne/LaserCutter/blob/master/WikiImages/LightBurn%20-%20Camera.png?raw=true)
+
+From the **Camera Control** tab, select the USB camera from the drop-down menu. It takes a few seconds for the camera to initialize. Having the camera on screen while cutting will allow other people in the space more familiar with the machine to identify when [things are going wrong](https://github.com/CCHS-Melbourne/LaserCutter/blob/master/WikiImages/Fire.jpg?raw=true).
 
 ### 11. Set the origin
 
@@ -107,7 +107,7 @@ If you've been cutting plastic of any kind, leave the exhaust fan on and the lid
 
 Remove your parts and all debris and material from the cut bed. Keep the surface on top of the laser cutter clear. Delete all files left on the desktop of the computer. Anything left on the computer may be deleted without warning.
 
-### 18. Home the machine
+### 18. Home the machine and set the origin there
 
 ![Home](https://github.com/CCHS-Melbourne/LaserCutter/blob/master/WikiImages/LightBurn%20-%20Laser%20-%20Home.png?raw=true)
 
