@@ -115,6 +115,6 @@ Remove your parts and all debris and material from the cut bed. Keep the surface
 
 Return the head to the back right of the cut bed **and set the origin there**. Background: Immediately after being turned on, the laser head will return to machine home (back right) then move very quickly to the last origin position. If the origin is not located at the back of the machine there is potential for the head to rapidly and unexpectedly move into the cut area. This could potentially harm the machine or the operator if the on-procedure is not followed correctly.
 
-### 19. Label and date your material.
+### 19. Label and date your material
 
 If you've purchased a sheet of plywood or acrylic and wish to leave it in the space, please label it with your name and the date.
