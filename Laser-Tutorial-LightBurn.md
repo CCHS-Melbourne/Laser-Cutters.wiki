@@ -71,23 +71,25 @@ You can also jog the head using the arrow buttons on the machine's console.
 
 If you are not able to guide the head over the material because it's thickness combined with the spacers are too high, you may need to [lower the bed](https://github.com/CCHS-Melbourne/LaserCutter/wiki/Laser-Operation#raising-and-lowering-the-bed) first. 
 
-### 10. Turn on the camera
+### 10. Set the origin
+
+The origin is the position from which the laser cutter will start its operation. This position can be set anywhere on the print bed. 
+
+Use the arrow buttons on the machine console or in the **Move** tab to guide the head around the bed. In LightBurn, the Origin is wherever the centre of the Green square is, typically this is in the top right corner of your part, though it can be changed easily by changing the Job Origin location in the **Laser** tab. Align the laser head appropriately over your material then press **Origin** on the machine console to set the origin where the head is.
+
+### 11. Check the frame
+
+![Frame](https://github.com/CCHS-Melbourne/LaserCutter/blob/master/WikiImages/LightBurn%20-%20Laser%20-%20Frame.png?raw=true)
+
+When the **Frame** button is pressed, the head will trace a rectangle of the outer bounds of where the cut will take place. Use this to help determine that your material is correctly located and the cut will occur where you intend it to. This is especially useful for maximizing use of materials and scraps, or for determining that you pressed 'Origin' correctly in step 10.
+
+There is an additional frame option shown with a circle icon. This is the "rubber band" frame mode which will more accurately show where the cut will occur.
+
+### 12. Turn on the camera
 
 ![Camera](https://github.com/CCHS-Melbourne/LaserCutter/blob/master/WikiImages/LightBurn%20-%20Camera.png?raw=true)
 
 From the **Camera Control** tab, select the USB camera from the drop-down menu. It takes a few seconds for the camera to initialize. Having the camera on screen while cutting will allow other people in the space more familiar with the machine to identify when [things are going wrong](https://github.com/CCHS-Melbourne/LaserCutter/blob/master/WikiImages/Fire.jpg?raw=true).
-
-### 11. Set the origin
-
-Use the arrow buttons on the machine console or in the **Move** tab to guide the head around the bed. The Origin is wherever the centre of the Green square is, typically this is in the top right corner of your part, though it can be changed easily by changing the Job Origin location in the **Laser** tab. Align the laser head appropriately over your material then press **Origin** on the machine console to set the origin where the head is.
-
-### 12. Check the frame
-
-![Frame](https://github.com/CCHS-Melbourne/LaserCutter/blob/master/WikiImages/LightBurn%20-%20Laser%20-%20Frame.png?raw=true)
-
-When the **Frame** button is pressed, the head will trace a rectangle of the outer bounds of where the cut will take place. Use this to help determine that your material is correctly located and the cut will occur where you intend it to. This is especially useful for maximizing use of materials and scraps, or for determining that you pressed 'Origin' correctly in step 11.
-
-There is an additional frame option shown with a circle icon. This is the "rubber band" frame mode which will more accurately show where the cut will occur.
 
 ### 13. Turn on the fan
 
