@@ -1,6 +1,6 @@
 # Basic Laser Cutting Tutorial
 
-## In LightBurn:
+### Load LightBurn:
 
 ![LightBurn Icon](https://github.com/CCHS-Melbourne/LaserCutter/blob/master/WikiImages/LightBurn%20-%20Icon.jpg?raw=true)
 
