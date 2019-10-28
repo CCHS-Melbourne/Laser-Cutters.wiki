@@ -55,7 +55,7 @@ Send your job to the laser cutter by clicking the **Send** button on the right o
 
 ### 8. Place the material on the bed
 
-Materals such plywood and cardboard can be placed directly on the cut bed.
+Materials such plywood and cardboard can be placed directly on the cut bed.
 
 Acrylic can be marked on the underside when the laser reflects off the cut bed, this is most apparent on very slow cuts. To minimize this, make use of the blocks or spacer bolts to space your material off the bed. Make sure to consider where the cut will occur and place your spacers accordingly.
 
@@ -101,7 +101,9 @@ Keep an eye on your job to make sure that everything happens as expected. In cas
 
 ### 15. Wait 60 seconds
 
-If you've been cutting plastic of any kind, leave the exhaust fan on and the lid closed for 60 seconds after the cut has completed to allow for smoke and gasses to fully clear the chamber and prevent them from entering the space or your lungs. The lid may be opened after only a few seconds for materials like cardboard and ply.
+The lid may be opened after only a few seconds for materials like cardboard and ply.
+
+If you've been cutting plastic of any kind, however, leave the exhaust fan on and the lid closed for 60 seconds after the cut has completed to allow for smoke and gasses to fully clear the chamber and prevent them from entering the space or your lungs.
 
 ### 17. Clean up after yourself
 
@@ -111,6 +113,8 @@ Remove your parts and all debris and material from the cut bed. Keep the surface
 
 ![Home](https://github.com/CCHS-Melbourne/LaserCutter/blob/master/WikiImages/LightBurn%20-%20Laser%20-%20Home.png?raw=true)
 
-Return the head to the back right of the cut bed **and set the origin there**. Background: Immediately after being turned on, the laser head will return to machine home (back right) then move very quickly to the last origin position. If the origin is not located at the back of the machine there is potential for the head to rapidly and unexpectedly move into the cut area. This could potentially harm the machine or the operator if the on-procedure is not followed correctly. 
+Return the head to the back right of the cut bed **and set the origin there**. Background: Immediately after being turned on, the laser head will return to machine home (back right) then move very quickly to the last origin position. If the origin is not located at the back of the machine there is potential for the head to rapidly and unexpectedly move into the cut area. This could potentially harm the machine or the operator if the on-procedure is not followed correctly.
 
+### 19. Label and date your material.
 
+If you've purchased a sheet of plywood or acrylic and wish to leave it in the space, please label it with your name and the date.
