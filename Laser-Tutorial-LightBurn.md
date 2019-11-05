@@ -73,7 +73,7 @@ If you are cutting acrylic, remove the protective paper film from both sides of 
 
 From the **Move** tab, jog the laser head so that the Z-height sensor is over your material (and supported underneath if spaced), then press **Focus Z** button. The machine will automatically raise the bed to the sensor, then lower it to the correct focal depth.
 
-You can also jog the head using the arrow buttons on the machine's console.
+You can also jog the head using the arrow buttons on [the machine's console](https://github.com/CCHS-Melbourne/LaserCutter/blob/master/WikiImages/Console.jpg?raw=true).
 
 If you are not able to guide the head over the material because it's thickness combined with the spacers are too high, you may need to [lower the bed](https://github.com/CCHS-Melbourne/LaserCutter/wiki/Laser-Operation#raising-and-lowering-the-bed) first. 
 
@@ -81,7 +81,7 @@ If you are not able to guide the head over the material because it's thickness c
 
 The origin is the position from which the laser cutter will start its operation. This position can be set anywhere on the print bed. 
 
-Use the arrow buttons on the machine console or in the **Move** tab to guide the head around the bed. In LightBurn, the Origin is wherever the centre of the Green square is, typically this is in the top right corner of your part, though it can be changed easily by changing the Job Origin location in the **Laser** tab. Align the laser head appropriately over your material then press **Origin** on the machine console to set the origin where the head is.
+Use the arrow buttons on [the machine's console](https://github.com/CCHS-Melbourne/LaserCutter/blob/master/WikiImages/Console.jpg?raw=true) or in the **Move** tab to guide the head around the bed. In LightBurn, the Origin is wherever the centre of the Green square is, typically this is in the top right corner of your part, though it can be changed easily by changing the Job Origin location in the **Laser** tab. Align the laser head appropriately over your material then press **Origin** on the machine console to set the origin where the head is.
 
 ### 11. Check the frame
 
