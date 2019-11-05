@@ -16,6 +16,8 @@ Import your **DXF, AI, SVG, or PDF** vector file using either the 'Import' butto
 
 LightBurn does not recognise the layers used by the software used to create the file. Instead, layers are created according to the colours used in your file. If everything in your file needs to be cut with the same setting, then everything can be on the same layer. If not, select the objects which need to be on their own layer and create a new layer for them by clicking on one of the colours in the lower left of the interface.
 
+![Layer Bar](https://github.com/CCHS-Melbourne/LaserCutter/blob/master/WikiImages/LightBurn%20-%20Layers%2001.png?raw=true)
+
 ### 3. Select settings from the material library.
 
 ![Library](https://github.com/CCHS-Melbourne/LaserCutter/blob/master/WikiImages/LightBurn%20-%20Library.png?raw=true)
