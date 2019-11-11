@@ -45,6 +45,8 @@ Cotton fabric
 
 Corflute - Must be watched carefully as it is prone to catching fire. Use material library settings. Do not elevate corflute from the cut bed.
 
+EVA foam (Smells. Please be courteous.) [Datasheet.](http://www.hoehnplastics.com/pdf/sds-101-ethylene-vinyl-acetate.pdf)
+
 ## Forbidden materials:
 
 PVC (contains chlorine)
@@ -57,6 +59,6 @@ Any material containing chlorine
 
 MDF
 
-Opaque polypropylene sheets (melts badly, leaves dense residue). Thinner clear PP may be ok. Check beforehand.
+Opaque polypropylene sheets >3mm (creates dense smoke, leaves residue on optics and bed). Thinner clear PP ok. Check beforehand.
 
 *Depending on the manufacturer, plywood and MDF may contain glues which produce gasses which can damage the optics of the lasers (a lesson learned the expensive way), and cake the bed with resin which is difficult and time consuming to remove. For this reason we only allow the cutting of plywood which has been sourced by the space and made available for cutting.
