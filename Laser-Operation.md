@@ -13,6 +13,7 @@ Operational
 # Off procedure
 
 * Turn off the fan.
+* Move the laser head to the rear-right of the bed and set the origin there.
 * Turn off the laser cutter using the emergency stop button.
 * Clear the cut bed of any materials and debris.
 * Close the door.
