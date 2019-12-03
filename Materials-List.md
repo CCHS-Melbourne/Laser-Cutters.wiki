@@ -55,6 +55,8 @@ PVC (contains chlorine)
 
 Vinyl (contains chlorine)
 
+Delrin (contains formaldahyde)
+
 Any material containing chlorine
 
 **Plywood which is not LaserPly from Plyco***
