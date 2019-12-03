@@ -65,4 +65,4 @@ MDF
 
 Opaque polypropylene sheets >3mm (creates dense smoke, leaves residue on optics and bed). Thinner clear PP ok. Check beforehand.
 
-*Depending on the manufacturer, plywood and MDF may contain glues which produce gasses which can damage the optics of the lasers (a lesson learned the expensive way), and cake the bed with resin which is difficult and time consuming to remove. For this reason we only allow the cutting of plywood which has been sourced by the space and made available for cutting.
+*Depending on the manufacturer, plywood and MDF may contain glues which include chemicals which can produce gasses which can damage the optics of the lasers (a lesson learned the expensive way), be harmful to people in the space (notably, formaldehyde), and cake the bed with resin which is difficult and time consuming to remove. For this reason we only allow the cutting of plywood which has been sourced by the space and made available for cutting.
