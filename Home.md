@@ -54,6 +54,6 @@ Log work in the [Maintenance Log](https://github.com/CCHS-Melbourne/LaserCutter/
 
 # File Formats
 
-All the laser cutters at the space will import **DXF** vector file format into the toolchain software. For universal compatibility, it is the file format of choice at the space.
+Lightburn supports **DXF, SVG, AI** and **PDF** vector file formats. For universal compatibility, **DXF** is the preferred format.
 
 For etching functions, all laser cutting toolchain software at the space supports the importing of **BMP, PNG,** and **JPG** raster image formats. While more formats are supported is recommended to choose one of these.
