@@ -55,7 +55,9 @@ PVC (contains chlorine)
 
 Vinyl (contains chlorine)
 
-Delrin (contains formaldahyde)
+Neoprene (contains chlorine)
+
+Delrin (contains formaldahyde) [Datasheet.](https://www.pennfibre.com/downloads/msds/Delrin%20500CL_MSDS.pdf)
 
 Any material containing chlorine
 
