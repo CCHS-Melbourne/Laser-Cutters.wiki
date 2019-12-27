@@ -1,3 +1,5 @@
+2019-12-27 - Bed and rails cleaned
+
 2019-12-25 - Lens and mirrors cleaned
 
 2019-12-08 - Bed cleaned
@@ -6,7 +8,7 @@
 
 2019-09-19 - Bed and rails cleaned
 
-2019-09-10 - Lens, mirrors and rails cleaned. Bed leveled.
+2019-09-10 - Lens, mirrors and rails cleaned. Bed levelled.
 
 2019-08-03 - Lens and rails cleaned
 
@@ -16,6 +18,6 @@
 
 2019-05-25 - Lens, mirrors and rails cleaned. Bed cleaned.  Note: Bed was very sticky.
 
-2019-05-09 - Lens cleaned as precaution after plywood was cut for 2 minutes without exhaust/compressor running.
+2019-05-09 - Lens cleaned as a precaution after plywood was cut for 2 minutes without exhaust/compressor running.
 
 2019-04-25 - Lens, mirrors and rails cleaned.
