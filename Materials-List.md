@@ -63,7 +63,7 @@ Any material containing chlorine
 
 **Plywood which is not LaserPly from Plyco***
 
-MDF
+MDF*
 
 Polypropylene sheets >3mm (creates dense smoke, leaves residue on optics and bed). Thinner PP ok. Check beforehand.
 
