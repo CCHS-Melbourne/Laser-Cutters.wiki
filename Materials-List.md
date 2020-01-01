@@ -1,28 +1,28 @@
-Many materials not on the approved list produce carcinogenic gasses when cut. Materials cut with incorrect setting can cause fires. Some materials can produce excessive smoke and residues that coat the mirrors and lenses. For these reasons we require that you strictly adhere to the approved materials list and use recommended settings.
+Many materials not on the approved list produce carcinogenic gasses when cut. Materials cut with incorrect setting can cause fires. Some materials can produce excessive smoke and residues that coat the mirrors and lenses. For these reasons, we require that you strictly adhere to the approved materials list and use recommended settings.
 
 ## Materials we stock:
 
 **Ply:**
 
-3mm Plyco Birch LaserPly - 500 x 750mm - $20
+3mm Plyco Birch LaserPly - 750 x 500mm - $20
 
-3mm Plyco Poplar LaserPly - 600 x 900mm - $20
+3mm Plyco Poplar LaserPly - 900 x 600mm - $20
 
 **Acrylic Large Sheets:**
 
-2mm Clear Acrylic - 400 x 600mm - $15
+2mm Clear Acrylic - 600 x 400mm - $15
 
-3mm Clear Acrylic - 400 x 600mm - $20
+3mm Clear Acrylic - 600 x 500mm - $20
 
 **Acrylic Small Sheets:**
 
-1.5mm Clear Acrylic - 240 x 360mm - $5
+1.5mm Clear Acrylic - 360 x 240mm - $5
 
-2mm Black Acrylic - 240 x 360mm - $7.50
+2mm Black Acrylic - 360 x 240mm - $7.50
 
-3mm Transparent Blue - 240 x 360mm - $10
+3mm Transparent Blue - 360 x 240mm - $10
 
-3mm Mirror Backed - 240 x 360mm - $10
+3mm Mirror Backed - 360 x 240mm - $10
 
 
 
