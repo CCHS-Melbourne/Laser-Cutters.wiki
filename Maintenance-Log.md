@@ -1,3 +1,5 @@
+2020-01-20 - Lens and rails cleaned
+
 2019-12-27 - Bed and rails cleaned
 
 2019-12-25 - Lens and mirrors cleaned
