@@ -99,7 +99,7 @@ From the **Camera Control** tab, select the USB camera from the drop-down menu. 
 
 ### 14. Press Start
 
-**! Before pressing start**, note that there's a known issue where sometimes the head will move to the first cut position, then the bed will raise (or lower) unexpectedly and will not stop. Hit the E-STOP immediately if this happens.
+**! Before pressing start**, note that there's a known issue where sometimes the head will move to the first cut position, then the bed will raise (or lower) unexpectedly and will not stop. **Hit the E-STOP immediately** if this happens.
 
 Ask for assistance. You may need to clear your material from the bed before turning the machine back on. Keep in mind that as soon as you do turn it on, the head will move quickly to the machine home, then back to wherever the origin is set.
 To fix this issue, reset the focal depth and try re-sending your job to the laser cutter.
