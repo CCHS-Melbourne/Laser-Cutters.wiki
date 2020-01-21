@@ -71,25 +71,21 @@ If you've used spacers to keep your material off the bed, it's best to place the
 
 ![Auto Focus](https://github.com/CCHS-Melbourne/LaserCutter/blob/master/WikiImages/Auto%20Focus.jpg?raw=true)
 
-### 9. Send your job to the laser cutter
-
-![Send](https://github.com/CCHS-Melbourne/LaserCutter/blob/master/WikiImages/LightBurn%20-%20Laser%20-%20Send.png?raw=true)
-
-Send your job to the laser cutter by clicking the **Send** button on the right of the **Laser** tab. Make sure the laser cutter has first been turned on following the [On procedure](https://github.com/CCHS-Melbourne/LaserCutter/wiki/Laser-Operation#on-procedure). When prompted, save your file as the default option and overwrite the existing job.
-
-### 10. Set the origin
+### 9. Set the origin
 
 The origin is the position from which the laser cutter will start its operation. This position can be set anywhere on the print bed. 
 
 Use the arrow buttons on [the machine's console](https://github.com/CCHS-Melbourne/LaserCutter/blob/master/WikiImages/Console.jpg?raw=true) to guide the head around the bed. In LightBurn, the Origin is wherever the centre of the Green square is, typically this is in the top right corner of your part, though it can be changed easily by changing the Job Origin location in the **Laser** tab. Align the laser head appropriately over your material then press **Origin** on the machine console to set the origin where the head is.
 
+### 10. Send your job to the laser cutter
+
+![Send](https://github.com/CCHS-Melbourne/LaserCutter/blob/master/WikiImages/LightBurn%20-%20Laser%20-%20Send.png?raw=true)
+
+Send your job to the laser cutter by clicking the **Send** button on the right of the **Laser** tab. Make sure the laser cutter has first been turned on following the [On procedure](https://github.com/CCHS-Melbourne/LaserCutter/wiki/Laser-Operation#on-procedure). When prompted, save your file as the default option and overwrite the existing job.
+
 ### 11. Check the frame
 
-![Frame](https://github.com/CCHS-Melbourne/LaserCutter/blob/master/WikiImages/LightBurn%20-%20Laser%20-%20Frame.png?raw=true)
-
-When the **Frame** button is pressed, the head will trace a rectangle of the outer bounds of where the cut will take place. Use this to help determine that your material is correctly located and the cut will occur where you intend it to. This is especially useful for maximizing use of materials and scraps, or for determining that you pressed 'Origin' correctly in step 10.
-
-There is an additional frame option shown with a circle icon. This is the "rubber band" frame mode which will more accurately show where the cut will occur.
+When the Frame button on the machine console is pressed, the head will trace a rectangle of the outer bounds of where the cut will take place. Use this to help determine that your material is correctly located and the cut will occur where you intend it to. This is especially useful for maximizing use of materials and scraps, or for determining that you pressed Origin correctly in step 9.
 
 ### 12. Turn on the camera
 
