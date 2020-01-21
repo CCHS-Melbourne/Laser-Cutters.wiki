@@ -99,6 +99,11 @@ From the **Camera Control** tab, select the USB camera from the drop-down menu. 
 
 ### 14. Press Start
 
+**! Before pressing start**, note that there's a known issue where sometimes the head will move to the first cut position, then the bed will raise (or lower) unexpectedly and will not stop. Hit the E-STOP immediately if this happens.
+
+Ask for assistance. You may need to clear your material from the bed before turning the machine back on. Keep in mind that as soon as you do turn it on, the head will move quickly to the machine home, then back to wherever the origin is set.
+To fix this issue, reset the focal depth and try re-sending your job to the laser cutter.
+
 Press the **Start/Pause** button on the laser cutter to begin your cut. While it is possible to start the job from the **Laser** tab, using this method cut can result in errors.
 
 Keep an eye on your job to make sure that everything happens as expected. In case of fire, hit the emergency stop button immediately. There is a fire extinguisher attached to the pigeon holes nearby the machine if necessary.
@@ -107,7 +112,7 @@ Keep an eye on your job to make sure that everything happens as expected. In cas
 
 The lid may be opened after only a few seconds for materials like cardboard and ply.
 
-If you've been cutting plastic of any kind, however, leave the exhaust fan on and the lid closed for 60 seconds after the cut has completed to allow for smoke and gasses to fully clear the chamber and prevent them from entering the space or your lungs.
+If you've been cutting plastic of any kind, however, leave the exhaust fan on and the lid closed for 60 seconds after the cut has completed allowing for smoke and gasses to fully clear the chamber and prevent them from entering the space or your lungs.
 
 ### 17. Clean up after yourself
 
