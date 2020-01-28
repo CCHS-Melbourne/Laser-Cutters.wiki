@@ -8,4 +8,4 @@
 * Power Range: 7% - 80%
 * Max Speed: 400mm/s
 * Max cut area: 990 x 580mm
-* Software: RD Works 8
+* Software: ~~RD Works 8~~ LightBurn
