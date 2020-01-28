@@ -12,7 +12,7 @@ Many materials not on the approved list produce carcinogenic gasses when cut. Ma
 
 2mm Clear Acrylic - 600 x 400mm - $15
 
-3mm Clear Acrylic - 600 x 500mm - $20
+3mm Clear Acrylic - 600 x 400mm - $20
 
 **Acrylic Small Sheets:**
 
