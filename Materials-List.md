@@ -57,9 +57,9 @@ Vinyl (contains chlorine)
 
 Neoprene (contains chlorine)
 
-Delrin (contains formaldahyde) [Datasheet.](https://www.pennfibre.com/downloads/msds/Delrin%20500CL_MSDS.pdf)
-
 Any material containing chlorine
+
+Delrin (contains formaldahyde) [Datasheet.](https://www.pennfibre.com/downloads/msds/Delrin%20500CL_MSDS.pdf)
 
 **Plywood which is not LaserPly from Plyco***
 
