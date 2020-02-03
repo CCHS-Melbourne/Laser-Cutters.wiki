@@ -59,11 +59,11 @@ Neoprene (contains chlorine)
 
 Any material containing chlorine
 
-Delrin (contains formaldahyde) [Datasheet.](https://www.pennfibre.com/downloads/msds/Delrin%20500CL_MSDS.pdf)
-
 **Plywood which is not LaserPly from Plyco***
 
 MDF* (contains formaldahyde) [Datasheet.](https://www.borgmanufacturing.com.au/documents/borg-customwood-mdf-sds.pdf)
+
+Delrin (contains formaldahyde) [Datasheet.](https://www.pennfibre.com/downloads/msds/Delrin%20500CL_MSDS.pdf)
 
 Polypropylene sheets >3mm (creates dense smoke, leaves residue on optics and bed). Thinner PP ok. Check beforehand.
 
