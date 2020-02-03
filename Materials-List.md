@@ -63,7 +63,7 @@ Any material containing chlorine
 
 **Plywood which is not LaserPly from Plyco***
 
-MDF* [Datasheet.](https://www.borgmanufacturing.com.au/documents/borg-customwood-mdf-sds.pdf)
+MDF* (contains formaldahyde) [Datasheet.](https://www.borgmanufacturing.com.au/documents/borg-customwood-mdf-sds.pdf)
 
 Polypropylene sheets >3mm (creates dense smoke, leaves residue on optics and bed). Thinner PP ok. Check beforehand.
 
