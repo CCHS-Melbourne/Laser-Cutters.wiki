@@ -45,6 +45,8 @@ Cotton fabric
 
 Leather - Watch carefully
 
+Laser Rubber (for stamps) [Datasheet.](https://s3.amazonaws.com/jpmagento-public/documents/msds/laserbits_msds_rubbersheet_nooder.pdf) 
+
 Corflute - Must be watched carefully as it is prone to catching fire. Use material library settings. Do not elevate corflute from the cut bed.
 
 EVA foam (Smells. Please be courteous.) [Datasheet.](http://www.hoehnplastics.com/pdf/sds-101-ethylene-vinyl-acetate.pdf)
