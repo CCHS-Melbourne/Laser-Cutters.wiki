@@ -16,4 +16,4 @@ Cutting ability greatly diminished - lens replacement didn't fix issue.
 
 Tube may be EOL, or possible power supply issue to tube.
 
-In April of 2019, the blue laser was taken into the care of the steam club and Rob B.
+In April of 2019, the blue laser was taken into the care of [Bulla Hill Railway](http://bullahillrailway.org.au/) and Rob B.
