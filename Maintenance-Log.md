@@ -1,3 +1,5 @@
+2020-03-05 - Bed cleaned
+
 2020-01-27 - Bed cleaned (formaldehyde)
 
 2020-01-20 - Lens and rails cleaned
