@@ -18,9 +18,3 @@ running
 * Always use common sense around the laser cutter
 * Remember the laser cutter contains components which are highly dangerous if improperly used –
 show the machine the required level of respect at all times!
-
-# File Formats
-
-Lightburn supports **DXF, SVG, AI** and **PDF** vector file formats. For universal compatibility, **DXF** is the preferred format.
-
-For etching functions, all laser cutting toolchain software at the space supports the importing of **BMP, PNG,** and **JPG** raster image formats. While more formats are supported is recommended to choose one of these.
