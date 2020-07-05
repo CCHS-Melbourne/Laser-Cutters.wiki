@@ -14,7 +14,7 @@ The LightBurn material library has a Kerf Offset variable and values have been s
 
 In order for LightBurn to correctly apply kerf offsets, it is necessary that all of your shapes are closed loops, otherwise, LightBurn cannot determine the difference between an internal or external cut, thus does not know which side is waste.
 
-## Related observations:
+### Related observations:
 
 Thicker acrylic (10mm) has an unusual behaviour where the slow cut results in the material softening and potentially remelting together after the beam has passed. In this case, the kerf can go down to 0 at the bottom edge. You may need to apply pressure to remove your piece from the stock.
 Plastics, in general, are significantly dimensionally affected by heat. Over the course of 5 minutes after a cut, part dimensions will change.
