@@ -1,6 +1,6 @@
 # Laser Cutter - Knowledge Base
 
-## Tolerances:
+## Tolerances
 
 The kerf width is variable depending on a number of factors including material type, thickness, speed of cut, and air-assist pressure, lens focal depth. Material type and thickness are the dominant factors. Pulse lines and drag lines both contribute to variability of the kerf. It is typically around the 0.15-0.25mm width for materials we cut at the space.
 
@@ -16,7 +16,7 @@ Thicker acrylic (10mm) has an unusual behaviour where the slow cut results in th
 Plastics in general are significantly dimentionally affected by heat. Over the course of 5 minutes after a cut part dimensions will change.
 The lasercut edge of 3mm birch laserply tends to become sticky with resin/glue while it is still warm. Bearings can be pressed into a tightly toleranced hole in the first minues after cutting that will become difficult to remove after the glue/resin rehardens. Likewise, parts that slot together tightly can become difficult to separate. This has proved to be a useful feature.
 
-## Pulse Lines and Drag Lines:
+## Pulse Lines and Drag Lines
 
 As is typical with CO2 lasers, our laser is driven by a PWM signal. % power is a measure of duty-cycle, that is, the amount of time that the beam is on vs. off. With the beam very quickly turning on and off as it moves, it resuts in visible artifacts on the edge of your cut, particularly noticeable when cutting acrylic 3mm or thinner due to the faster speeds at which they are cut. We call these pulse lines. They can be minimised by slowing down your cut, thus effectively merging the pulses close enough together that they are less visible. At the speeds that thicker acrylic (+6mm) is cut, the pulse lines are no longer visible, but a new type of artifact occurs - drag Lines.
 
@@ -24,7 +24,7 @@ Drag lines are a different phenomena occurring at the lower edge of a cut of thi
 Both pulse lines and drag lines are contributors to the variability of the kerf width.
 There is a setting in the controller firmware to change the frequency of the laser. This is likely to impact the appearance of pulse lines, though is likely to also impact other material library variables which have been carefully set.
 
-## Fire:
+## Fire
 
 Please familiarise yourself with the location of the fire extinguisher. Laser cutter fires are the No. cause of fires at hackerspaces the world over.
 
@@ -42,7 +42,7 @@ Recommendation: Use the material library cut settings. We put work into determin
 Cause: Cutting acrylic on a bed covered with residue from cutting plywood.
 Recommendation: Clean the bed semi-regularly. Try to keep plywood cuts to the right side of the bed to allow the left to be typically safer for cutting acrylic. Note: This is thought to occur when of the gasses which come off the acrylic are exposed to the resins on the bed which get heated by the beam. It is the gas that ignites, that then can lead to the acrylic or backing material also igniting. This can also be minimised by cutting acrylic directly on the bed, though this is known to mark the underside of the material.
 
-## Cutting Metal:
+## Cutting Metal
 
 Our laser cutter is not capable of cutting metal, even thin aluminium is beyond our scope.
 
