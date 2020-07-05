@@ -31,15 +31,19 @@ Please familiarise yourself with the location of the fire extinguisher. Laser cu
 ### Situations most likely to cause a fire:
 
 Cause: Leaving paper backing on acrylic during cuts.
+
 Recommendation: Always remove the paper backing from acrylic. Polypropylene backing film is fine.
 
 Cause: Cutting at incorrect focal depth.
+
 Recommendation: Always remember to set the focal depth correctly.
 
-Cause: Cutting flammable materials (wood/cardboard/paper) too slowly or with the power set too high
+Cause: Cutting flammable materials (wood/cardboard/paper) too slowly or with the power set too high.
+
 Recommendation: Use the material library cut settings. We put work into determining the best settings for each material both in terms of quality of cut, but also in terms of safety.
 
 Cause: Cutting acrylic on a bed covered with residue from cutting plywood.
+
 Recommendation: Clean the bed semi-regularly. Try to keep plywood cuts to the right side of the bed to allow the left to be typically safer for cutting acrylic. Note: This is thought to occur when of the gasses which come off the acrylic are exposed to the resins on the bed which get heated by the beam. It is the gas that ignites, that then can lead to the acrylic or backing material also igniting. This can also be minimised by cutting acrylic directly on the bed, though this is known to mark the underside of the material.
 
 ## Cutting Metal
