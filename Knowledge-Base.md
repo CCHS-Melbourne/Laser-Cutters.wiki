@@ -49,7 +49,7 @@ Our laser cutter is not capable of cutting metal, even thin aluminium is beyond 
 We have successfully experimented with engraving metal with the help of CerMark or TherMark spray. It is very effective and results in very clear, sharp marking of metal surfaces. Please purchase your own can if you want to experiment with this, it is expensive.
 Dry moly lube is reportedly also very effective for laser engraving metal at only $16 USD for a can, though a local source has not been found.
 
-# Exhaust System
+## Exhaust System
 
 It is essential to exhaust gasses from the laser cutter enclosures to minimize smell and exposure to harmful gasses produced by the cutting process.
 
@@ -57,9 +57,11 @@ As of Sept 2018, the Black laser has been disconnected from the exhaust system a
 
 The Big laser's exhaust should only be run while a cutting procedure is being performed and for 1 minute after finishing a cut. Also, the big laser's exhaust is loud, be considerate of other users by turning the fan off after giving time for gasses to clear the enclosure.
   
-# Coolant System
+## Coolant System
 
 **!!!** Firing a laser without a coolant system running can significantly reduce the life span of the laser.
+
+The water cooling system is linked to the power of the laser cutter. It will turn on automatically when the laser cutter is turned on as long as its own switch is not turned off. Do not turn off the water cooler power switch.
 
 
 
