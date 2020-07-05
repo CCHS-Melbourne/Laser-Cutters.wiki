@@ -53,11 +53,16 @@ Cause: Cutting acrylic on a bed covered with residue from cutting plywood.
 
 Recommendation: Clean the bed semi-regularly. Try to keep plywood cuts to the right side of the bed to allow the left to be typically safer for cutting acrylic. Note: This is thought to occur when of the gasses which come off the acrylic are exposed to the resins on the bed which get heated by the beam. It is the gas that ignites, that then can lead to the acrylic or backing material also igniting. This can also be minimised by cutting acrylic directly on the bed, though this is known to mark the underside of the material.
 
-# Cutting Metal
+# Metal
+
+### Cutting Metal
 
 Our laser cutter is not capable of cutting metal, even thin aluminium is beyond our scope.
 
+### Engraving Metal
+
 We have successfully experimented with engraving metal with the help of CerMark or TherMark spray. It is very effective and results in very clear, sharp marking of metal surfaces. Please purchase your own can if you want to experiment with this, it is expensive.
+
 Dry moly lube is reportedly also very effective for laser engraving metal at only $16 USD for a can, though a local source has not been found.
 
 # Exhaust System
