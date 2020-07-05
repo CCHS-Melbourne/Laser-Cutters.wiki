@@ -1,4 +1,4 @@
-# Lens Cleaning Procedure:
+# Lens Cleaning Procedure
 
 Move the laser head to an easy to reach position somewhere in the middle of the bed.
 
@@ -37,7 +37,7 @@ Reinsert the barrel all the way and lightly screw the locking screws.
 Set the focal depth.
 
 
-# Setting the focal depth:
+# Setting the focal depth
 
 Place a flat hard surface between the bed and the Z-height sensor switch.
 
@@ -53,7 +53,7 @@ Remove the calibration block.
 
 Return the laser head to the machine home position and set the origin there.
 
-# Cleaning the mirrors:
+# Cleaning the mirrors
 
 **Warning:** Mirrors are finely calibrated elements. Be very careful when cleaning the mirrors. **DO NOT** adjust the mirrors unless you are committed to a complete re-calibration of the entire optic path.
 
@@ -62,7 +62,7 @@ Spray 100% isopropyl alcohol onto the tip of a cotton bud.
 Wipe the surface of the mirrors **very gently** with the cotton bud.
 
 
-# Cleaning the rails:
+# Cleaning the rails
 
 With a cotton bud, remove the grime that collects in front of the linear bearings for boths sides on all 3 bearings.
 
@@ -77,3 +77,23 @@ Move the laser head to the opposite corner.
 Clean of any residue with a cloth rag.
 
 Return the laser head to the machine home position and set the origin there.
+
+# Cleaning the bed
+
+Please wear appropriate safety gear. Protect your eyes, lungs and skin.
+
+Lower the bed away from the laser head so it is not hit when removing the bed.
+
+Insert a screwdriver under the front edge of the bed and lever it up.
+
+Take the bed outside.
+
+Spray oven cleaner over the entire surface of the bed and leave for a period as recommended (20 mins).
+
+Use the hose to wash off the spray
+
+It is likely you will need to repeat the oven cleaner treatment, 2-3 times is typical.
+
+Leave the bed outside in the sun to dry
+
+Only return the bed to the laser cutter after the bed has completely dried. Take note of the sticker on the top front of the bed denoting orientation. The bed will only sit flat and level in this orientation.
