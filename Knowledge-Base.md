@@ -35,7 +35,7 @@ There is a setting in the controller firmware to change the frequency of the las
 
 Please familiarise yourself with the location of the fire extinguisher. Laser cutter fires are the No. cause of fires at hackerspaces the world over.
 
-## Situations most likely to cause a fire:
+### Situations most likely to cause a fire:
 
 Cause: Leaving paper backing on acrylic during cuts.
 
