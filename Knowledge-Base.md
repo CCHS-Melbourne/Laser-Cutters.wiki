@@ -1,5 +1,12 @@
 # Laser Cutter - Knowledge Base
 
+
+## File Formats
+
+Lightburn supports **DXF, SVG, AI** and **PDF** vector file formats. For universal compatibility, **DXF** is the preferred format.
+
+For etching functions, all laser cutting toolchain software at the space supports the importing of **BMP, PNG,** and **JPG** raster image formats. While more formats are supported is recommended to choose one of these.
+
 ## Tolerances
 
 The kerf width is variable depending on a number of factors including material type, thickness, speed of cut, and air-assist pressure, lens focal depth. Material type and thickness are the dominant factors. Pulse lines and drag lines both contribute to variability of the kerf. It is typically around the 0.15-0.25mm width for materials we cut at the space.
@@ -8,13 +15,13 @@ In order to account for the width of the cut, a kerf offset needs to be applied 
 
 The LightBurn material library has a Kerf Offset variable and values have been set for every material in the library. Some of these offset values have been rigorously tested to provide a tight fit with known stock material, others are estimated and are a good starting point.
 
-In order for LightBurn to correctly apply kerf offsets, it is necessary that all of your shapes are closed loops, otherwise LightBurn cannot determine the difference between an internal or external cut, thus does not know which side is waste.
+In order for LightBurn to correctly apply kerf offsets, it is necessary that all of your shapes are closed loops, otherwise, LightBurn cannot determine the difference between an internal or external cut, thus does not know which side is waste.
 
 ### Related observations:
 
 Thicker acrylic (10mm) has an unusual behaviour where the slow cut results in the material softening and potentially remelting together after the beam has passed. In this case, the kerf can go down to 0 at the bottom edge. You may need to apply pressure to remove your piece from the stock.
-Plastics in general are significantly dimentionally affected by heat. Over the course of 5 minutes after a cut part dimensions will change.
-The lasercut edge of 3mm birch laserply tends to become sticky with resin/glue while it is still warm. Bearings can be pressed into a tightly toleranced hole in the first minues after cutting that will become difficult to remove after the glue/resin rehardens. Likewise, parts that slot together tightly can become difficult to separate. This has proved to be a useful feature.
+Plastics, in general, are significantly dimensionally affected by heat. Over the course of 5 minutes after a cut, part dimensions will change.
+The laser-cut edge of 3mm birch laserply tends to become sticky with resin/glue while it is still warm. Bearings can be pressed into a tightly toleranced hole in the first minutes after cutting that will become difficult to remove after the glue/resin rehardens. Likewise, parts that slot together tightly can become difficult to separate. This has proved to be a useful feature.
 
 ## Pulse Lines and Drag Lines
 
