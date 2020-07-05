@@ -1,13 +1,10 @@
-# Laser Cutter - Knowledge Base
-
-
-## File Formats
+# File Formats
 
 Lightburn supports **DXF, SVG, AI** and **PDF** vector file formats. For universal compatibility, **DXF** is the preferred format.
 
 For etching functions, all laser cutting toolchain software at the space supports the importing of **BMP, PNG,** and **JPG** raster image formats. While more formats are supported is recommended to choose one of these.
 
-## Tolerances
+# Tolerances
 
 The kerf width is variable depending on a number of factors including material type, thickness, speed of cut, and air-assist pressure, lens focal depth. Material type and thickness are the dominant factors. Pulse lines and drag lines both contribute to variability of the kerf. It is typically around the 0.15-0.25mm width for materials we cut at the space.
 
@@ -17,13 +14,13 @@ The LightBurn material library has a Kerf Offset variable and values have been s
 
 In order for LightBurn to correctly apply kerf offsets, it is necessary that all of your shapes are closed loops, otherwise, LightBurn cannot determine the difference between an internal or external cut, thus does not know which side is waste.
 
-### Related observations:
+## Related observations:
 
 Thicker acrylic (10mm) has an unusual behaviour where the slow cut results in the material softening and potentially remelting together after the beam has passed. In this case, the kerf can go down to 0 at the bottom edge. You may need to apply pressure to remove your piece from the stock.
 Plastics, in general, are significantly dimensionally affected by heat. Over the course of 5 minutes after a cut, part dimensions will change.
 The laser-cut edge of 3mm birch laserply tends to become sticky with resin/glue while it is still warm. Bearings can be pressed into a tightly toleranced hole in the first minutes after cutting that will become difficult to remove after the glue/resin rehardens. Likewise, parts that slot together tightly can become difficult to separate. This has proved to be a useful feature.
 
-## Pulse Lines and Drag Lines
+# Pulse Lines and Drag Lines
 
 As is typical with CO2 lasers, our laser is driven by a PWM signal. % power is a measure of duty-cycle, that is, the amount of time that the beam is on vs. off. With the beam very quickly turning on and off as it moves, it resuts in visible artifacts on the edge of your cut, particularly noticeable when cutting acrylic 3mm or thinner due to the faster speeds at which they are cut. We call these pulse lines. They can be minimised by slowing down your cut, thus effectively merging the pulses close enough together that they are less visible. At the speeds that thicker acrylic (+6mm) is cut, the pulse lines are no longer visible, but a new type of artifact occurs - drag Lines.
 
@@ -31,11 +28,11 @@ Drag lines are a different phenomena occurring at the lower edge of a cut of thi
 Both pulse lines and drag lines are contributors to the variability of the kerf width.
 There is a setting in the controller firmware to change the frequency of the laser. This is likely to impact the appearance of pulse lines, though is likely to also impact other material library variables which have been carefully set.
 
-## Fire
+# Fire
 
 Please familiarise yourself with the location of the fire extinguisher. Laser cutter fires are the No. cause of fires at hackerspaces the world over.
 
-### Situations most likely to cause a fire:
+## Situations most likely to cause a fire:
 
 Cause: Leaving paper backing on acrylic during cuts.
 
@@ -53,14 +50,14 @@ Cause: Cutting acrylic on a bed covered with residue from cutting plywood.
 
 Recommendation: Clean the bed semi-regularly. Try to keep plywood cuts to the right side of the bed to allow the left to be typically safer for cutting acrylic. Note: This is thought to occur when of the gasses which come off the acrylic are exposed to the resins on the bed which get heated by the beam. It is the gas that ignites, that then can lead to the acrylic or backing material also igniting. This can also be minimised by cutting acrylic directly on the bed, though this is known to mark the underside of the material.
 
-## Cutting Metal
+# Cutting Metal
 
 Our laser cutter is not capable of cutting metal, even thin aluminium is beyond our scope.
 
 We have successfully experimented with engraving metal with the help of CerMark or TherMark spray. It is very effective and results in very clear, sharp marking of metal surfaces. Please purchase your own can if you want to experiment with this, it is expensive.
 Dry moly lube is reportedly also very effective for laser engraving metal at only $16 USD for a can, though a local source has not been found.
 
-## Exhaust System
+# Exhaust System
 
 It is essential to exhaust gasses from the laser cutter enclosures to minimize smell and exposure to harmful gasses produced by the cutting process.
 
@@ -68,21 +65,21 @@ As of Sept 2018, the Black laser has been disconnected from the exhaust system a
 
 The Big laser's exhaust should only be run while a cutting procedure is being performed and for 1 minute after finishing a cut. Also, the big laser's exhaust is loud, be considerate of other users by turning the fan off after giving time for gasses to clear the enclosure.
   
-## Coolant System
+# Coolant System
 
 **!!!** Firing a laser without a coolant system running can significantly reduce the life span of the laser.
 
 The water cooling system is linked to the power of the laser cutter. It will turn on automatically when the laser cutter is turned on as long as its own switch is not turned off. Do not turn off the water cooler power switch.
 
 
-## Mirror Alignment
+# Mirror Alignment
 
 Precise mirror alignment is essential to the proper function of the laser cutters. Even a slight deviation from perfect alignment can have significant effects on the cutting ability of the machines. Realigning the mirrors is a highly time-consuming process. **DO NOT TOUCH THE MIRRORS** unless you are committed and capable of realigning them completely.
 
 [Mirror alignment guide.](https://github.com/CCHS-Melbourne/LaserCutter/wiki/Mirror-Alignment)
 Video: [A comprehensive YouTube tutorial of an alignment process.](https://www.youtube.com/watch?v=e1c3keOKL6Y)
 
-## Lens and Mirror Maintenance
+# Lens and Mirror Maintenance
 
 Lenses and mirrors require semi-regular cleaning to keep the optics performing at optimal levels. Over time, oils on the lens will get baked on, permanently damaging the lens. Here at CCHS we clean the lens once a month.
 
