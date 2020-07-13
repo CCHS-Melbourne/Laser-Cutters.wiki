@@ -6,6 +6,8 @@ Many materials not on the approved list produce carcinogenic gasses when cut. Ma
 
 3mm Plyco Birch LaserPly - 750 x 500mm - $20
 
+6mm Plyco Poplar LaserPly - 900 x 600mm - $40
+
 3mm Plyco Poplar LaserPly - 900 x 600mm - $20
 
 **Acrylic Large Sheets:**
