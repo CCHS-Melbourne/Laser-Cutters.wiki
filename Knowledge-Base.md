@@ -21,6 +21,24 @@ Thicker acrylic (10mm) has an unusual behaviour where the slow cut results in th
 Plastics, in general, are significantly dimensionally affected by heat. Over the course of 5 minutes after a cut, part dimensions will change.
     
 The laser-cut edge of 3mm birch laserply tends to become sticky with resin/glue while it is still warm. Bearings can be pressed into a tightly toleranced hole in the first minutes after cutting that will become difficult to remove after the glue/resin rehardens. Likewise, parts that slot together tightly can become difficult to separate. This has proved to be a useful feature.
+ 
+
+# New materials and the Material Library
+
+Bad cut setting can result in a poor quality of cut, damage to the machine, produce unnecessary additional smoke and residues that require additional maintenance - and as always - a high potential for fire. Some materials cut fantastically well but only when you get it right. Other materials are more forgiving but still have good and bad settings or setting that have different qualities. This is why we like to get scientific about new materials.
+
+If someone wants to cut a new material (or a new thickness of a known material), first we determine that the material is safe to cut by checking Product Safety Datasheets. Typically you will find your answer in finding the materials chemical composition or in the fire safety portion of the datasheet. If it is safe, we do a series of test grids to determine optimal cut settings for that material.
+
+Test grids were set up in RD Works*, and are located in the Laser Diagnostics folder on the desktop. Each test contains only 18 variations of speed and power due to the limitations of RD Works. First, a broad estimate of the expected power and speed for the material is made, and an appropriate test grid selected. Multiple test grids may need to be run to find the optimal setting. 
+
+![Test Grids](https://github.com/CCHS-Melbourne/LaserCutter/blob/master/WikiImages/Test%20Grid.jpg)
+
+We observe the cut process carefully and then assess the resulting grid to determine what settings are likely to result in a safe, consistent and high-quality cut. The material is entered into the material library with the appropriate settings, and from here on we can expect consistent cut performance with that material.
+
+We do this work so you don't have to. It helps to keep the laser cutting in good working order, to keep cutting safe, and to prevent laser cutting from being an obstacle from completing your project.
+
+*Eventually these test will be migrated to LightBurn, but not as of the writing of this document.
+
 
 # Pulse Lines and Drag Lines
 
