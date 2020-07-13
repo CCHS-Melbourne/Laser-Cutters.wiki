@@ -51,7 +51,7 @@ There is a setting in the controller firmware to change the frequency of the las
 
 # Fire
 
-Please familiarise yourself with the location of the fire extinguisher. Laser cutter fires are the No. cause of fires at hackerspaces the world over.
+Please familiarise yourself with the location of the fire extinguishers at CCHS. Laser cutter fires are the No. 1 cause of fires at hackerspaces the world over.
 
 ### Situations most likely to cause a fire:
 
