@@ -97,6 +97,7 @@ The Big laser's exhaust should only be run while a cutting procedure is being pe
 
 The water cooling system is linked to the power of the laser cutter. It will turn on automatically when the laser cutter is turned on as long as its own switch is not turned off. Do not turn off the water cooler power switch.
 
+The coolant within the system is distilled water. The water level in the system will drop over time and needs to be checked every few months. Log this in the [Maintenance Log](https://github.com/CCHS-Melbourne/LaserCutter/wiki/Maintenance-Log).
 
 # Mirror Alignment
 
