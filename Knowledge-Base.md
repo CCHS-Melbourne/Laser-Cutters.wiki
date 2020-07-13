@@ -71,6 +71,10 @@ Cause: Cutting acrylic on a bed covered with residue from cutting plywood.
 
 Recommendation: Clean the bed semi-regularly. Try to keep plywood cuts to the right side of the bed to allow the left to be typically safer for cutting acrylic. Note: This is thought to occur when of the gasses which come off the acrylic are exposed to the resins on the bed which get heated by the beam. It is the gas that ignites, that then can lead to the acrylic or backing material also igniting. This can also be minimised by cutting acrylic directly on the bed, though this is known to mark the underside of the material.
 
+# Plywood
+
+At CCHS we cut only LaserPly sourced from Plyco. The difference between LaserPly and ordinary plywood is that typically, plywood will be glued together using a glue containing formaldehyde. Not only is it dangerous for people to breath while in the space, but it also coats the bed with resin containing formaldehyde which gets released again each time it is heated. DO NOT CUT NON-LASERPLY PLYWOOD.
+
 # Metal
 
 ### Cutting Metal
