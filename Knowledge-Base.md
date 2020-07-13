@@ -6,7 +6,7 @@ For etching functions, all laser cutting toolchain software at the space support
 
 # Tolerances
 
-The kerf width is variable depending on a number of factors including material type, thickness, speed of cut, and air-assist pressure, lens focal depth. Material type and thickness are the dominant factors. Pulse lines and drag lines both contribute to variability of the kerf. It is typically around the 0.15-0.25mm width for materials we cut at the space.
+The kerf width is variable depending on a number of factors including material type, thickness, speed of cut, air-assist pressure, and lens focal depth. Material type and thickness are the dominant factors. Pulse lines and drag lines both contribute to the variability of the kerf. It is typically around the 0.15-0.25mm width for materials we cut at the space.
 
 In order to account for the width of the cut, a kerf offset needs to be applied to move the path of the beam slightly to the waste side of the cut. This is important if you want to control the tightness of the fit between parts.
 
@@ -20,7 +20,7 @@ Thicker acrylic (10mm) has an unusual behaviour where the slow cut results in th
 
 Plastics, in general, are significantly dimensionally affected by heat. Over the course of 5 minutes after a cut, part dimensions will change.
     
-The laser-cut edge of 3mm birch laserply tends to become sticky with resin/glue while it is still warm. Bearings can be pressed into a tightly toleranced hole in the first minutes after cutting that will become difficult to remove after the glue/resin rehardens. Likewise, parts that slot together tightly can become difficult to separate. This has proved to be a useful feature.
+The laser-cut edge of 3mm birch LaserPly tends to become sticky with resin/glue while it is still warm. Bearings can be pressed into a tightly toleranced hole in the first minutes after cutting that will become difficult to remove after the glue/resin rehardens. Likewise, parts that slot together tightly can become difficult to separate. This has proved to be a useful feature.
  
 
 # New materials and the Material Library
