@@ -1,6 +1,6 @@
 2020-04-07 - Lens and mirrors cleaned
 
-2020-03-05 - Bed cleaned
+2020-03-05 - Bed cleaned, coolant water topped up.
 
 2020-01-27 - Bed cleaned (formaldehyde)
 
