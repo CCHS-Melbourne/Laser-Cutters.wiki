@@ -1,3 +1,5 @@
+2020-11-24 - Coolant water level checked - ~75% full
+
 2020-04-07 - Lens and mirrors cleaned
 
 2020-03-05 - Bed cleaned, coolant water topped up.
