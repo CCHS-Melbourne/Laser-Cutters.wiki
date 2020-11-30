@@ -13,12 +13,11 @@ Operational
 # Off procedure
 
 * Turn off the fan.
-* Move the laser head to the rear-right of the bed and set the origin there.
+* Home the machine: Return the head to the far back-right of the cut bed and set the origin there.
 * Turn off the laser cutter using the emergency stop button.
 * Clear the cut bed of any materials and debris.
 * Close the door.
 * **Do NOT** turn off the chiller power switch. It will turn off automatically and resume next time the cutter is turned on.
-* Home the machine: Return the head to the far back-right of the cut bed and set the origin there.
 * Remove all materials from the top of the laser cutter.
 * Exit LightBurn/RD Works and shut down the computer.
 
