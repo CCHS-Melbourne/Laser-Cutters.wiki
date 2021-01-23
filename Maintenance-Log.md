@@ -1,3 +1,5 @@
+2020-12-22 - Lens, mirrors, rails, bed cleaned.
+
 2020-12-05 - Coolant topped up
 
 2020-11-24 - Coolant water level checked - ~75% full
