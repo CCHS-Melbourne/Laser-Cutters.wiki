@@ -1,3 +1,5 @@
+2021-01-25 - Lens, mirrors, rails cleaned.
+
 2020-12-22 - Lens, mirrors, rails, bed cleaned.
 
 2020-12-05 - Coolant topped up
