@@ -71,7 +71,7 @@ MDF* (contains formaldahyde) [(Datasheet)](https://www.borgmanufacturing.com.au/
 
 Delrin (contains formaldahyde) [(Datasheet)](https://www.pennfibre.com/downloads/msds/Delrin%20500CL_MSDS.pdf)
 
-Fake leather (PVC / Chlorine)
+Fake leather (PVC / chlorine)
 
 Polypropylene sheets >3mm (creates dense smoke, leaves residue on optics and bed). Thinner PP ok. Check beforehand. [(Datasheet)](https://www.opalindia.in/PDF/PP/Material%20Safety%20Data%20Sheet_PP_Co%20Polymer.pdf)
 
