@@ -49,11 +49,11 @@ Cotton fabric
 
 Leather - Watch carefully
 
-Laser Rubber (for stamps) [Datasheet.](https://s3.amazonaws.com/jpmagento-public/documents/msds/laserbits_msds_rubbersheet_nooder.pdf) 
+Laser Rubber (for stamps) [(Datasheet)](https://s3.amazonaws.com/jpmagento-public/documents/msds/laserbits_msds_rubbersheet_nooder.pdf) 
 
 Corflute - Must be watched carefully as it is prone to catching fire. Use material library settings. Do not elevate corflute from the cut bed.
 
-EVA foam (Smells. Please be courteous.) [Datasheet.](http://www.hoehnplastics.com/pdf/sds-101-ethylene-vinyl-acetate.pdf)
+EVA foam (May smell. Please be courteous.) [(Datasheet)](http://www.hoehnplastics.com/pdf/sds-101-ethylene-vinyl-acetate.pdf)
 
 ## Forbidden materials:
 
@@ -67,9 +67,9 @@ Any material containing chlorine
 
 **Plywood which is not LaserPly from Plyco***
 
-MDF* (contains formaldahyde) [Datasheet.](https://www.borgmanufacturing.com.au/documents/borg-customwood-mdf-sds.pdf)
+MDF* (contains formaldahyde) [(Datasheet)](https://www.borgmanufacturing.com.au/documents/borg-customwood-mdf-sds.pdf)
 
-Delrin (contains formaldahyde) [Datasheet.](https://www.pennfibre.com/downloads/msds/Delrin%20500CL_MSDS.pdf)
+Delrin (contains formaldahyde) [(Datasheet)](https://www.pennfibre.com/downloads/msds/Delrin%20500CL_MSDS.pdf)
 
 Fake leather (PVC / Chlorine)
 
