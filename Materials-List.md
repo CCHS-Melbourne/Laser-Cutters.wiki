@@ -73,6 +73,6 @@ Delrin (contains formaldahyde) [(Datasheet)](https://www.pennfibre.com/downloads
 
 Fake leather (PVC / Chlorine)
 
-Polypropylene sheets >3mm (creates dense smoke, leaves residue on optics and bed). Thinner PP ok. Check beforehand. [Datasheet.](https://www.opalindia.in/PDF/PP/Material%20Safety%20Data%20Sheet_PP_Co%20Polymer.pdf)
+Polypropylene sheets >3mm (creates dense smoke, leaves residue on optics and bed). Thinner PP ok. Check beforehand. [(Datasheet)](https://www.opalindia.in/PDF/PP/Material%20Safety%20Data%20Sheet_PP_Co%20Polymer.pdf)
 
 *Depending on the manufacturer, plywood and MDF may contain glues which include chemicals which can produce gasses which can damage the optics of the lasers (a lesson learned the expensive way), be harmful to people in the space (Formaldehyde is classified as a confirmed human carcinogen (IARC Group 1) and respiratory sensitiser), and cake the bed with resin which is difficult and time consuming to remove. For these reasons we only allow the cutting of plywood which has been sourced by the space and made available for cutting.
