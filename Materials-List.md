@@ -39,7 +39,7 @@ Plyco* LaserPly varieties up to 12mm
 
 Paper / cardboard
 
-Corrugated cardboard [Datasheet.](https://www.bestcarton.co.il/wp-content/uploads/pdf/msds-best-carton.pdf)
+Corrugated cardboard [(Datasheet)](https://www.bestcarton.co.il/wp-content/uploads/pdf/msds-best-carton.pdf)
 
 Balsa wood
 
