@@ -39,6 +39,8 @@ Plyco* LaserPly varieties up to 12mm
 
 Paper / cardboard
 
+Corrugated cardboard [Datasheet.](https://www.bestcarton.co.il/wp-content/uploads/pdf/msds-best-carton.pdf)
+
 Balsa wood
 
 Cork
@@ -68,6 +70,8 @@ Any material containing chlorine
 MDF* (contains formaldahyde) [Datasheet.](https://www.borgmanufacturing.com.au/documents/borg-customwood-mdf-sds.pdf)
 
 Delrin (contains formaldahyde) [Datasheet.](https://www.pennfibre.com/downloads/msds/Delrin%20500CL_MSDS.pdf)
+
+Fake leather (PVC / Chlorine)
 
 Polypropylene sheets >3mm (creates dense smoke, leaves residue on optics and bed). Thinner PP ok. Check beforehand. [Datasheet.](https://www.opalindia.in/PDF/PP/Material%20Safety%20Data%20Sheet_PP_Co%20Polymer.pdf)
 
