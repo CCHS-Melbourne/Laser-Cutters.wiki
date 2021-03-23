@@ -35,25 +35,27 @@ Many materials not on the approved list produce carcinogenic gasses when cut. Ma
 
 Acrylic
 
-Plyco* LaserPly varieties up to 12mm
-
-Paper / cardboard
-
-Corrugated cardboard [(Datasheet)](https://www.bestcarton.co.il/wp-content/uploads/pdf/msds-best-carton.pdf)
-
 Balsa wood
+
+Corflute - Must be watched carefully as it is prone to catching fire. Use material library settings. Do not elevate corflute from the cut bed.
 
 Cork
 
+Corrugated cardboard [(Datasheet)](https://www.bestcarton.co.il/wp-content/uploads/pdf/msds-best-carton.pdf)
+
 Cotton fabric
+
+EVA foam (May smell. Please be courteous.) [(Datasheet)](http://www.hoehnplastics.com/pdf/sds-101-ethylene-vinyl-acetate.pdf)
+
+Paper / cardboard
+
+PETG
+
+Plyco* LaserPly varieties up to 12mm
 
 Leather - Watch carefully
 
 Laser Rubber (for stamps) [(Datasheet)](https://s3.amazonaws.com/jpmagento-public/documents/msds/laserbits_msds_rubbersheet_nooder.pdf) 
-
-Corflute - Must be watched carefully as it is prone to catching fire. Use material library settings. Do not elevate corflute from the cut bed.
-
-EVA foam (May smell. Please be courteous.) [(Datasheet)](http://www.hoehnplastics.com/pdf/sds-101-ethylene-vinyl-acetate.pdf)
 
 ## Forbidden materials:
 
@@ -67,7 +69,7 @@ Any material containing chlorine
 
 **Plywood which is not LaserPly from Plyco***
 
-LDPE - Messy, poor cut quality
+LDPE - Messy, poor cut quality (Use PETG instead)
 
 MDF* (contains formaldahyde) [(Datasheet)](https://www.borgmanufacturing.com.au/documents/borg-customwood-mdf-sds.pdf)
 
