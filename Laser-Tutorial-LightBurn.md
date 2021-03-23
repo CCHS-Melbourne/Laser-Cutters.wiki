@@ -73,7 +73,7 @@ If you've used spacers to keep your material off the bed, it's best to place the
 
 ### 9. Set the origin
 
-The origin is the position from which the laser cutter will start its operation. This position can be set anywhere on the print bed. 
+The origin is the position from which the laser cutter will start its operation. This position can be set anywhere on the cut bed. 
 
 Use the arrow buttons on [the machine's console](https://github.com/CCHS-Melbourne/LaserCutter/blob/master/WikiImages/Console.jpg?raw=true) to guide the head around the bed. In LightBurn, the Origin is wherever the centre of the Green square is, typically this is in the top right corner of your part, though it can be changed easily by changing the Job Origin location in the **Laser** tab. Align the laser head appropriately over your material then press **Origin** on the machine console to set the origin where the head is.
 
