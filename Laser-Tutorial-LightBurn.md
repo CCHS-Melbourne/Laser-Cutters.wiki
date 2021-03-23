@@ -106,7 +106,7 @@ To fix this issue, reset the focal depth and try re-sending your job to the lase
 
 Press the **Start/Pause** button on the laser cutter to begin your cut. While it is possible to start the job from the **Laser** tab, using this method cut can result in errors.
 
-Keep an eye on your job to make sure that everything happens as expected. In case of fire, hit the emergency stop button immediately. There is a fire extinguisher attached to the pigeon holes nearby the machine if necessary.
+Keep an eye on your job to make sure that everything happens as expected. In case of fire, hit the emergency stop button immediately. There is a fire extinguisher on the wall a meter to the right of the machine if necessary.
 
 ### 15. Wait 60 seconds
 
@@ -126,4 +126,4 @@ Return the head to the back right of the cut bed **and set the origin there**. B
 
 ### 19. Label and date your material
 
-If you've purchased a sheet of plywood or acrylic and wish to leave it in the space, please label it with your name and the date.
+If you've purchased a sheet of plywood or acrylic and wish to leave the remainder at the space, please label it with your name and the date.
