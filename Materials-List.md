@@ -33,7 +33,7 @@ Many materials not on the approved list produce carcinogenic gasses when cut. Ma
 
 ## Approved Materials:
 
-Acrylic
+Acrylic [(Datasheet)](https://www.inscribe.com.au/Acrylic-MSDS.pdf)
 
 Balsa wood
 
