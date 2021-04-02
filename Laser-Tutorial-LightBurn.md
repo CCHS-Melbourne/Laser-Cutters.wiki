@@ -108,11 +108,11 @@ Press the **Start/Pause** button on the laser cutter to begin your cut. While it
 
 Keep an eye on your job to make sure that everything happens as expected. In case of fire, hit the emergency stop button immediately. There is a fire extinguisher on the wall a meter to the right of the machine if necessary.
 
-### 15. Wait 60 seconds
+### 15. Wait 45 seconds
 
-The lid may be opened after only a few seconds for materials like cardboard and ply.
+The lid may be opened as soon as the smoke clears for materials like cardboard and ply.
 
-If you've been cutting plastic of any kind, however, leave the exhaust fan on and the lid closed for 60 seconds after the cut has completed allowing for smoke and gasses to fully clear the chamber and prevent them from entering the space or your lungs.
+If you've been cutting plastic of any kind, however, leave the exhaust fan on and the lid closed for 45 seconds after the cut has completed allowing for smoke and gasses to fully clear the chamber and prevent them from entering the space or your lungs. There should be a handy timer located nearby.
 
 ### 17. Clean up after yourself
 
