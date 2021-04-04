@@ -1,4 +1,12 @@
-Many materials not on the approved list produce carcinogenic gasses when cut. Materials cut with incorrect setting can cause fires. Some materials can produce excessive smoke and residues that coat the mirrors and lenses. For these reasons, we require that you strictly adhere to the approved materials list and use recommended settings.
+To assess the safety of new materials, we first refer to the MSDS (Material Safety Data Sheet) for the material in question. Close attention is paid to the Hazardous Decomposition, and Fire Fighting Measures sections to gauge whether a material is safe to cut.
+
+Many materials decompose into carcinogenic, and neurotoxic gasses.
+
+Materials cut with incorrect setting can cause fires. Some materials can produce excessive smoke and residues that coat the mirrors and lenses. For these reasons, we require that you strictly adhere to the approved materials list and use recommended settings.
+
+While we want you to be able to be permissive about material usage, we prioritise the safety of our members and the continued reliable operation of the machine. If you're not sure, ask. We're always happy to add new materials to the list if it's safe to do so.
+
+
 
 ## Materials we stock:
 
