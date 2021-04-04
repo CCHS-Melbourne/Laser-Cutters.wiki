@@ -49,7 +49,7 @@ EVA foam (May smell. Please be courteous.) [(Datasheet)](http://www.hoehnplastic
 
 Paper / cardboard
 
-PETG
+PETG [(Datasheet)](https://www.jabil.com/dam/jcr:c1b33de2-a557-4c96-8bad-c3834e9b8810/jabil-petg-sds.pdf) Vent for a 60 seconds after cut - we may need to review.
 
 Plyco* LaserPly varieties up to 12mm
 
