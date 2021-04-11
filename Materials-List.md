@@ -73,11 +73,11 @@ Neoprene (contains chlorine)
 
 Any material containing chlorine
 
-PETG [(Datasheet)](https://www.jabil.com/dam/jcr:c1b33de2-a557-4c96-8bad-c3834e9b8810/jabil-petg-sds.pdf) (Hydrogen Cyanide)
+PETG (hydrogen cyanide) [(Datasheet)](https://www.jabil.com/dam/jcr:c1b33de2-a557-4c96-8bad-c3834e9b8810/jabil-petg-sds.pdf)
 
 **Plywood which is not LaserPly from Plyco***
 
-LDPE - Messy, poor cut quality (Use PETG instead)
+LDPE - Messy, poor cut quality
 
 MDF* (contains formaldahyde) [(Datasheet)](https://www.borgmanufacturing.com.au/documents/borg-customwood-mdf-sds.pdf)
 
