@@ -49,7 +49,7 @@ Corflute - Must be watched carefully as it is prone to catching fire. Use materi
 
 Cork
 
-Corrugated cardboard [(Datasheet)](https://www.bestcarton.co.il/wp-content/uploads/pdf/msds-best-carton.pdf)
+Corrugated cardboard [(Datasheet)](https://www.bestcarton.co.il/wp-content/uploads/pdf/msds-best-carton.pdf) (Not waterproof corrugated cardboard)
 
 Cotton fabric
 
