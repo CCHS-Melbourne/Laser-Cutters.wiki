@@ -65,11 +65,11 @@ Laser Rubber (for stamps) [(Datasheet)](https://s3.amazonaws.com/jpmagento-publi
 
 ## Forbidden materials:
 
-PVC (contains chlorine)
+PVC (chlorine)
 
-Vinyl (contains chlorine)
+Vinyl (chlorine)
 
-Neoprene [(DataSheet)](https://www.landscapepros.com/wp-content/uploads/2021/01/Neoprene-SDS.pdf) (contains chlorine)
+Neoprene (chlorine) [(DataSheet)](https://www.landscapepros.com/wp-content/uploads/2021/01/Neoprene-SDS.pdf)
 
 Any material with chlorine as a decomposition product
 
@@ -79,9 +79,9 @@ LDPE - Messy, poor cut quality
 
 **Plywood which is not LaserPly from Plyco***
 
-MDF* (contains formaldahyde) [(Datasheet)](https://www.borgmanufacturing.com.au/documents/borg-customwood-mdf-sds.pdf)
+MDF* (formaldahyde) [(Datasheet)](https://www.borgmanufacturing.com.au/documents/borg-customwood-mdf-sds.pdf)
 
-Delrin (contains formaldahyde) [(Datasheet)](https://www.pennfibre.com/downloads/msds/Delrin%20500CL_MSDS.pdf)
+Delrin (formaldahyde) [(Datasheet)](https://www.pennfibre.com/downloads/msds/Delrin%20500CL_MSDS.pdf)
 
 Fake leather (PVC / chlorine)
 
