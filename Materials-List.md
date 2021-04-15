@@ -75,6 +75,8 @@ Any material with chlorine as a decomposition product
 
 PETG (hydrogen cyanide) [(Datasheet)](https://www.jabil.com/dam/jcr:c1b33de2-a557-4c96-8bad-c3834e9b8810/jabil-petg-sds.pdf)
 
+Corrugated Cardboard - Waterproof [(CP-88 Datasheet)](http://extolohio.com/info/childers-cp-88-chil-spray-adhesive-msds/)
+
 LDPE - Messy, poor cut quality
 
 **Plywood which is not LaserPly from Plyco***
