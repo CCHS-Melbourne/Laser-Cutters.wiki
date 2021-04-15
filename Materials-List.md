@@ -69,7 +69,7 @@ PVC (contains chlorine)
 
 Vinyl (contains chlorine)
 
-Neoprene (contains chlorine)
+Neoprene [(DataSheet)](https://www.landscapepros.com/wp-content/uploads/2021/01/Neoprene-SDS.pdf) (contains chlorine)
 
 Any material with chlorine as a decomposition product
 
