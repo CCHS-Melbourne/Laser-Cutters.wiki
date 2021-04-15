@@ -41,19 +41,19 @@ While we want you to be able to be permissive about material usage, we prioritis
 
 ## Approved Materials:
 
-Acrylic [(Datasheet)](https://www.inscribe.com.au/Acrylic-MSDS.pdf)
+Acrylic [(MSDS)](https://www.inscribe.com.au/Acrylic-MSDS.pdf)
 
 Balsa wood
 
-Corflute - Must be watched carefully as it is prone to catching fire. Use material library settings. Do not elevate corflute from the cut bed.
+Corflute - Must be watched carefully as it is prone to catching fire. Use material library settings. Do not elevate corflute from the cut bed. [(MSDS)](https://www.tremco.com.au/TremcoAustralia/media/SiteAssets/Safety%20Data%20Sheets%20(SDS)/Coreflute-SDS_1.pdf?ext=.pdf)
 
 Cork
 
-Corrugated cardboard [(Datasheet)](https://www.bestcarton.co.il/wp-content/uploads/pdf/msds-best-carton.pdf) (Not waterproof corrugated cardboard)
+Corrugated cardboard [(MSDS)](https://www.bestcarton.co.il/wp-content/uploads/pdf/msds-best-carton.pdf) (Not waterproof corrugated cardboard)
 
 Cotton fabric
 
-EVA foam (May smell. Please be courteous.) [(Datasheet)](http://www.hoehnplastics.com/pdf/sds-101-ethylene-vinyl-acetate.pdf)
+EVA foam (May smell. Please be courteous.) [(MSDS)](http://www.hoehnplastics.com/pdf/sds-101-ethylene-vinyl-acetate.pdf)
 
 Paper / cardboard
 
@@ -61,7 +61,7 @@ Plyco* LaserPly varieties up to 12mm
 
 Leather - Watch carefully
 
-Laser Rubber (for stamps) [(Datasheet)](https://s3.amazonaws.com/jpmagento-public/documents/msds/laserbits_msds_rubbersheet_nooder.pdf) 
+Laser Rubber (for stamps) [(MSDS)](https://s3.amazonaws.com/jpmagento-public/documents/msds/laserbits_msds_rubbersheet_nooder.pdf) 
 
 ## Forbidden materials:
 
@@ -69,26 +69,26 @@ PVC (chlorine)
 
 Vinyl (chlorine)
 
-Neoprene (chlorine) [(DataSheet)](https://www.landscapepros.com/wp-content/uploads/2021/01/Neoprene-SDS.pdf)
+Neoprene (chlorine) [(MSDS)](https://www.landscapepros.com/wp-content/uploads/2021/01/Neoprene-SDS.pdf)
 
 Any material with chlorine as a decomposition product
 
-PETG (hydrogen cyanide) [(Datasheet)](https://www.jabil.com/dam/jcr:c1b33de2-a557-4c96-8bad-c3834e9b8810/jabil-petg-sds.pdf)
+PETG (hydrogen cyanide) [(MSDS)](https://www.jabil.com/dam/jcr:c1b33de2-a557-4c96-8bad-c3834e9b8810/jabil-petg-sds.pdf)
 
-Corrugated Cardboard - Waterproof [(CP-88 Datasheet)](http://extolohio.com/info/childers-cp-88-chil-spray-adhesive-msds/)
+Corrugated Cardboard - Waterproof [(CP-88 MSDS)](http://extolohio.com/info/childers-cp-88-chil-spray-adhesive-msds/)
 
 LDPE - Messy, poor cut quality
 
 **Plywood which is not LaserPly from Plyco***
 
-MDF* (formaldahyde) [(Datasheet)](https://www.borgmanufacturing.com.au/documents/borg-customwood-mdf-sds.pdf)
+MDF* (formaldahyde) [(MSDS)](https://www.borgmanufacturing.com.au/documents/borg-customwood-mdf-sds.pdf)
 
-Delrin (formaldahyde) [(Datasheet)](https://www.pennfibre.com/downloads/msds/Delrin%20500CL_MSDS.pdf)
+Delrin (formaldahyde) [(MSDS)](https://www.pennfibre.com/downloads/msds/Delrin%20500CL_MSDS.pdf)
 
 Fake leather (PVC / chlorine)
 
 
 
-Polypropylene sheets >3mm (creates dense smoke, leaves residue on optics and bed). Thinner PP ok. Check beforehand. [(Datasheet)](https://www.opalindia.in/PDF/PP/Material%20Safety%20Data%20Sheet_PP_Co%20Polymer.pdf)
+Polypropylene sheets >3mm (creates dense smoke, leaves residue on optics and bed). Thinner PP ok. Check beforehand. [(MSDS)](https://www.opalindia.in/PDF/PP/Material%20Safety%20Data%20Sheet_PP_Co%20Polymer.pdf)
 
 *Depending on the manufacturer, plywood and MDF may contain glues which include chemicals which can produce gasses which can damage the optics of the lasers (a lesson learned the expensive way), be harmful to people in the space (Formaldehyde is classified as a confirmed human carcinogen (IARC Group 1) and respiratory sensitiser), and cake the bed with resin which is difficult and time consuming to remove. For these reasons we only allow the cutting of plywood which has been sourced by the space and made available for cutting.
