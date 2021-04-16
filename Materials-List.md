@@ -75,7 +75,7 @@ Any material with chlorine as a decomposition product
 
 PETG (hydrogen cyanide) [(MSDS)](https://www.jabil.com/dam/jcr:c1b33de2-a557-4c96-8bad-c3834e9b8810/jabil-petg-sds.pdf)
 
-Corrugated Cardboard - Waterproof [(CP-88 MSDS)](http://extolohio.com/info/childers-cp-88-chil-spray-adhesive-msds/)
+Corrugated Cardboard - Waterproof [(CP-88 MSDS)](http://extolohio.com/wp-content/uploads/sites/2/childerscp88adhesivemsds.pdf)
 
 LDPE - Messy, poor cut quality
 
