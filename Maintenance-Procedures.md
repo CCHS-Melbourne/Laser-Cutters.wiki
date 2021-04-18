@@ -1,4 +1,4 @@
-# Lens Cleaning Procedure
+# Cleaning the Lens
 
 Move the laser head to an easy to reach position somewhere in the middle of the bed.
 
