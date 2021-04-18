@@ -45,7 +45,7 @@ Place a flat hard surface between the bed and the Z-height sensor switch.
 
 Place the focal depth calibration block beneath the laser nozzle.
 
-While holding the barrel, unscrew the barrel holding screws and lower the barrel till the nozzle is resting on the calibration block. 
+While holding the barrel, unscrew the barrel holding screws and lower the barrel untill the nozzle is resting on the calibration block. 
 
 Re-tighten the barrel holding screws while the compressed air tube is at a 45° angle on the x/y plane.
 
