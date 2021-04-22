@@ -1,7 +1,3 @@
-# Operational Status
-
-Operational
-
 # On procedure
 
 * Turn on the computer and monitor.
