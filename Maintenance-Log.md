@@ -1,3 +1,5 @@
+2021-04-24 - Bed cleaned
+
 2021-04-10 - Lens, mirrors, rails cleaned.
 
 2021-01-25 - Lens, mirrors, rails cleaned.
