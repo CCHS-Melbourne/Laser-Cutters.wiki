@@ -101,8 +101,8 @@ D+/D - Safety interlock (close circuit to enable laser)
 Original Manufacturer: Redsail
 Model: M400 / 3040
 Laser Tube: Sealed CO2 40 watts max
-OEM Manual (do not use, use this document instead):
-https://www.manualslib.com/manual/804295/Redsail-Rs3040a.html#manual
+[OEM Manual](https://www.manualslib.com/manual/804295/Redsail-Rs3040a.html#manual) (do not use, use this document instead):
+
 
 ## Other Components:
 
