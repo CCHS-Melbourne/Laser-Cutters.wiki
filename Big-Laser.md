@@ -10,7 +10,9 @@
 * Max cut area: 990 x 580mm
 * Software: ~~RD Works 8~~ LightBurn
 
-[Laser Tutorial](https://github.com/CCHS-Melbourne/LaserCutter/wiki/Laser-Tutorial-LightBurn)
+***
+
+##[Laser Tutorial](https://github.com/CCHS-Melbourne/LaserCutter/wiki/Laser-Tutorial-LightBurn)
 
 ***
 
