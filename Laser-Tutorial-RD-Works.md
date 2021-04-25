@@ -2,7 +2,7 @@
 
 ## Note:
 
-The RD Works laser cutting tutorial has been depreciated. If you wish to learn how to use the Laser Cutter, please follow [the LightBurn tutorial](https://github.com/CCHS-Melbourne/LaserCutter/wiki/Laser-Tutorial-LightBurn). It's better in every way.
+The RD Works laser cutting tutorial has been depreciated. If you wish to learn how to use the Laser Cutter, please follow [the LightBurn tutorial](https://github.com/CCHS-Melbourne/LaserCutter/wiki/Laser-Tutorial-LightBurn). It's better in every way. Complete documentation for RD works is available in a folder in the back room.
 
 ## In RD Works:
 
