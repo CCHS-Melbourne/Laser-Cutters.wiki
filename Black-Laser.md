@@ -7,7 +7,7 @@
 * Firmware: GRBL
 * Software: CamBam > Pronterface
 
-# LCD Error Messages
+## LCD Error Messages
 
 * “READY TO CUT” – machine is ready to cut and laser is armed
 * “CLOSE COVER(S)” – ensure all 5 covers are properly closed and locked shut
@@ -18,7 +18,7 @@
 chiller is powered on and that liquid is flowing through the laser tube
 * “CHECK TEMPERATURE 2” – as above
 
-# If a Fault Occurs
+## If a Fault Occurs
 
 * Follow the power-down procedure
 * If you plan on opening the side cover (marked “Dangerous Voltage Inside”) you should do so
@@ -34,17 +34,19 @@ can clearly see the coolant flowing, there may be a fault with one or more senso
 Do not attempt to repair the machine yourself without the approval of the committee and/or the
 project champions. See the “Reporting a Problem / Contacting the Project Champions” section.
 
-# Flashing Firmware
+## Flashing Firmware
 
-Flash the firmware using the standard procedure for uploading a sketch to an arduino. The Laser Cutter
+Flash the firmware using the standard procedure for uploading a sketch to an Arduino. The Laser Cutter
 USB cable is used to do this.
 
-# Maintenance
+[Current Firmware](https://github.com/CCHS-Melbourne/LaserCutter/wiki/Black-Laser-%5BMarlin-K40%5D)
 
-Check the water in the chiller is clean / replace with fresh distilled water /check water level
+## Maintenance
+
+Check the water in the chiller is clean / replace with fresh distilled water / check water level
 Clean the bed area and underneath the bed area
 
-# General Machine Information
+## General Machine Information
 
 There are three controller boards on the cutter; a high-voltage power supply, an Arduino Mega and an
 Arduino Uno. The high-voltage supply is positioned behind a plastic casing and is labelled with warnings
@@ -84,7 +86,7 @@ The grounding has been tested between the pin at the mains inlet plug and variou
 surrounding mains wiring connections and the power supplies and found to be low-resistance and
 reliably connected.
 
-# PSU Wiring:
+## PSU Wiring:
 
 K+/KLaser - Test button (not functional on this power supply, does nothing)
 
@@ -102,7 +104,8 @@ Laser Tube: Sealed CO2 40 watts max
 OEM Manual (do not use, use this document instead):
 https://www.manualslib.com/manual/804295/Redsail-Rs3040a.html#manual
 
-### Other Components:
+## Other Components:
+
 * Genuine Arduino Mega 2560 + Partial RAMPS + 2x Pololu Stepstick Drivers
 * Arduino Uno with 20x4 Character LCD + I2C backpack
 * 12V, 2.5Amp PSU
