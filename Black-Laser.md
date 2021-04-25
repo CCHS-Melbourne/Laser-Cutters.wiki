@@ -3,7 +3,7 @@
 * Acquired: August 2015 (kindly donated to the CCHS by James Muraca)
 * Laser type: CO2 Glass sealed laser tube
 * Laser power: 40w
-* Bed size:
+* Bed size: 300x400mm
 * Firmware: GRBL
 * Software: CamBam > Pronterface
 
@@ -99,8 +99,11 @@ D+/D - Safety interlock (close circuit to enable laser)
 # Original Specifications
 
 Original Manufacturer: Redsail
+
 Model: M400 / 3040
+
 Laser Tube: Sealed CO2 40 watts max
+
 [OEM Manual](https://www.manualslib.com/manual/804295/Redsail-Rs3040a.html#manual) (do not use, use this document instead):
 
 
