@@ -1,27 +1,28 @@
-==========================================
-Turnkey K40 Laser Arduino + Ramps Firmware
-==========================================
-An example of this firmware in action : https://www.youtube.com/watch?v=6DKSxDIkqoA
 
-Based off Marlin for 3D printers, for more info see https://github.com/MarlinFirmware/Marlin
+# Turnkey K40 Laser Arduino + Ramps Firmware
+
+An example of this firmware in action: https://www.youtube.com/watch?v=6DKSxDIkqoA
+
+Based on Marlin for 3D printers, for more info see https://github.com/MarlinFirmware/Marlin
 Original credits for building this firmware from stock Marlin go to THinkscape and Lansing Makers Network and John for help with raster support. 
 This firmware is based on their foundation work.
 
 This firmware is designed to be used in conjunction with my Inkscape 0.91 gcode exporter https://github.com/TurnkeyTyranny/laser-gcode-exporter-inkscape-plugin
 
-Safety Warnings
-==================
+***
+
+## Safety Warnings
+
 Ensure that the Power Supply 5v rail is connected to RAMPS I2C 5v pin and that the D1 diode is removed from the RAMPS board as shown in the wiring diagram. If this pin is not connected the laser will fire when you disconnect your ramps board from USB power.
 
-Wiring
-==================
+## Wiring
+
 Wire your RAMPS board to your original laser end stops and laser power supply as shown in the wiring diagram in this repo.
 
 
-Configuring and compilation:
-============================
+## Configuring and compilation:
 
-Install the arduino software IDE/toolset (Some configurations also work with 1.x.x)
+Install the Arduino software IDE/toolset (Some configurations also work with 1.x.x)
    http://www.arduino.cc/en/Main/Software
 
 * Download the Marlin firmware to your PC and extract it
@@ -29,11 +30,11 @@ Install the arduino software IDE/toolset (Some configurations also work with 1.x
 
 * Start the Arduino IDE.
 
-    ** Select Tools -> Board -> Arduino Mega 2560    or your microcontroller
+    * Select Tools -> Board -> Arduino Mega 2560    or your microcontroller
 
-    ** Select the correct serial port in Tools ->Serial Port (Usually Com7 or the highest port number)
+    * Select the correct serial port in Tools ->Serial Port (Usually Com7 or the highest port number)
 
-    ** Open Marlin.ino found in the 'Marlin' directory
+    * Open Marlin.ino found in the 'Marlin' directory
 
 
 * Click the Verify/Compile button
@@ -48,8 +49,7 @@ Install the arduino software IDE/toolset (Some configurations also work with 1.x
 * Burn your eyeballs out!
 
 
-Features of this repo:
-========================
+## Features of this repo
 
 *   Modified for K40 power supplies that use 'Firing Pin Signal Low' to fire.
 *   Design in Inkscape, export to GCode, print!
@@ -86,33 +86,31 @@ Stock Marlin Features:
 *   RC Servo Support, specify angle or duration for continuous rotation servos.
 
 
-*LCD Menu:*
+## LCD Menu
 
 If your hardware supports it, you can build yourself a LCD-CardReader+Click+encoder combination. It will enable you to realtime tune temperatures,
 accelerations, velocities, flow rates, select and print files from the SD card, preheat, disable the steppers, and do other fancy stuff.
 One working hardware is documented here: http://www.thingiverse.com/thing:12663
 Also, with just a 20x4 or 16x2 display, useful data is shown.
 
-*SD card folders:*
+## SD card folders
 
-If you have an SD card reader attached to your controller, also folders work now. Listing the files in pronterface will show "/path/subpath/file.g".
+If you have an SD card reader attached to your controller, also folders work now. Listing the files in Pronterface will show "/path/subpath/file.g".
 You can write to file in a subfolder by specifying a similar text using small letters in the path.
 Also, backup copies of various operating systems are hidden, as well as files not ending with ".g".
-
-*SD card folders:*
 
 If you place a file auto[0-9].g into the root of the sd card, it will be automatically executed if you boot the printer. The same file will be executed by selecting "Autostart" from the menu.
 First *0 will be performed, than *1 and so on. That way, you can heat up or even print automatically without user interaction.
 
-*Endstop trigger reporting:*
+## Endstop trigger reporting
 
 If an endstop is hit while moving towards the endstop, the location at which the firmware thinks that the endstop was triggered is outputed on the serial port.
+
 This is useful, because the user gets a warning message.
 However, also tools like QTMarlin can use this for finding acceptable combinations of velocity+acceleration.
 
 
-Implemented G Codes:
-====================
+## Implemented G Codes
 
 *  G0  -> Go to a coordinate with laser not firing
 *  G1  - Coordinated Movement X Y Z E with laser firing
@@ -125,7 +123,8 @@ Implemented G Codes:
 *  G91 - Use Relative Coordinates
 *  G92 - Set current position to cordinates given
 
-M Codes
+## M Codes
+
 *  M0   - Unconditional stop - Wait for user to press a button on the LCD (Only if ULTRA_LCD is enabled)
 *  M1   - Same as M0
 *  M5   - Stop firing the laser immediately.
