@@ -11,3 +11,11 @@
 * Software: ~~RD Works 8~~ LightBurn
 
 [Laser Tutorial](https://github.com/CCHS-Melbourne/LaserCutter/wiki/Laser-Tutorial-LightBurn)
+
+***
+
+## Spares:
+
+80W tube
+"Professional" lens
+Controller panel
