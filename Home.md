@@ -5,8 +5,6 @@
 
 ### If anything is going wrong, hit the big red emergency stop button.
 
-* Review the entire instruction document and ensure you are familiar with it before cutting
-* Always follow every instruction for each procedure in this document (power on/off etc)
 * Do not attempt to operate the laser cutter with any of the panels open
 * Do not attempt to defeat the safety interlocks
 * Do not attempt to operate the machine if it has been tagged “DO NOT USE”
