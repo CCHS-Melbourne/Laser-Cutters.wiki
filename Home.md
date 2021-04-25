@@ -1,6 +1,8 @@
 # CCHS: Laser Wiki
 ### An overview of the laser cutters at CCHS
 
+If you want to expand your laser cutting knowledge, check out the [Knowledge Base](https://github.com/CCHS-Melbourne/LaserCutter/wiki/Knowledge-Base).
+
 # Safety Rules
 
 ### If anything is going wrong, hit the big red emergency stop button.
