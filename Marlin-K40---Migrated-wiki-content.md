@@ -20,7 +20,7 @@ Ensure that the Power Supply 5v rail is connected to RAMPS I2C 5v pin and that t
 Wire your RAMPS board to your original laser end stops and laser power supply as shown in the wiring diagram in this repo.
 
 
-## Configuring and compilation:
+## Configuring and compilation
 
 Install the Arduino software IDE/toolset (Some configurations also work with 1.x.x)
    http://www.arduino.cc/en/Main/Software
@@ -48,6 +48,7 @@ Install the Arduino software IDE/toolset (Some configurations also work with 1.x
 
 * Burn your eyeballs out!
 
+***
 
 ## Features of this repo
 
@@ -58,7 +59,8 @@ Install the Arduino software IDE/toolset (Some configurations also work with 1.x
 *   Vector cutting of lines and arcs at your given power level.
 *   Pulse Per Millimetre cutting of vector lines at your own ppm rate and power - defaults to 60us pulses.
 
-Stock Marlin Features:
+## Stock Marlin Features
+
 *   Interrupt based movement with real linear acceleration
 *   High steprate
 *   Look ahead (Keep the speed high when possible. High cornering speed)
@@ -108,7 +110,6 @@ If an endstop is hit while moving towards the endstop, the location at which the
 
 This is useful, because the user gets a warning message.
 However, also tools like QTMarlin can use this for finding acceptable combinations of velocity+acceleration.
-
 
 ## Implemented G Codes
 
