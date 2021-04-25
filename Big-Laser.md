@@ -16,6 +16,8 @@
 
 ## Spares:
 
-80W tube
-"Professional" lens
+80W laser tube
+
 Controller panel
+
+"Professional" lens
