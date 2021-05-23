@@ -81,7 +81,7 @@ At CCHS we cut only LaserPly sourced from Plyco. The difference between LaserPly
 
 ## Leather
 
-We've found that ~3mm cuts well. There are settings in the material library. It does smell a bit so please be courteous. The top surface of the leather can mark. Cover the surface with regular masking tape is a very effective way to prevent marking. You can use the same settings as the masking tape requires minimal power to cut through.
+We've found that ~3mm cuts well. There are settings in the material library. It does smell a bit so please be courteous. The top surface of the leather can mark. Covering the surface with regular masking tape is a very effective way to prevent marking. You can use the same cut settings as the masking tape requires minimal power to cut through.
 
 ## Metal
 
