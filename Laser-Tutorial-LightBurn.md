@@ -126,4 +126,4 @@ Return the head to the back right of the cut bed **and set the origin there**. B
 
 ### 19. Label and date your material
 
-If you've purchased a sheet of plywood or acrylic and wish to leave the remainder at the space, please label it with your name and the date.
+If you've purchased a sheet of plywood or acrylic and wish to leave the remainder at the space, please label it with your name and the date (Month and year is enough).
