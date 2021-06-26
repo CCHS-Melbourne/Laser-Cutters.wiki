@@ -45,7 +45,7 @@ Acrylic [(MSDS)](https://www.inscribe.com.au/Acrylic-MSDS.pdf)
 
 Balsa wood
 
-Corflute - Must be watched carefully as it is prone to catching fire. Use material library settings. Do not elevate corflute from the cut bed. [(MSDS)](https://www.tremco.com.au/TremcoAustralia/media/SiteAssets/Safety%20Data%20Sheets%20(SDS)/Coreflute-SDS_1.pdf?ext=.pdf)
+Corflute (PP) - Must be watched carefully as it is prone to catching fire. Use material library settings. Do not elevate corflute from the cut bed. [(MSDS)](https://www.tremco.com.au/TremcoAustralia/media/SiteAssets/Safety%20Data%20Sheets%20(SDS)/Coreflute-SDS_1.pdf?ext=.pdf)
 
 Cork
 
@@ -57,7 +57,7 @@ EVA foam (May smell. Please be courteous.) [(MSDS)](http://www.hoehnplastics.com
 
 Paper / cardboard
 
-Polypropylene - Thicknesses under 1mm cut well
+Polypropylene (PP) - Sheets <1mm cut well
 
 Plyco* LaserPly varieties up to 12mm
 
