@@ -57,6 +57,8 @@ EVA foam (May smell. Please be courteous.) [(MSDS)](http://www.hoehnplastics.com
 
 Paper / cardboard
 
+Polypropylene - Thicknesses under 1mm cut well
+
 Plyco* LaserPly varieties up to 12mm
 
 Leather - Watch carefully
