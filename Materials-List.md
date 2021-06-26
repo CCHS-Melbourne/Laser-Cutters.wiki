@@ -67,13 +67,13 @@ Laser Rubber (for stamps) [(MSDS)](https://s3.amazonaws.com/jpmagento-public/doc
 
 ## Forbidden materials:
 
+Any material with chlorine as a decomposition product
+
 PVC (chlorine)
 
 Vinyl (chlorine)
 
 Neoprene (chlorine) [(MSDS)](https://www.landscapepros.com/wp-content/uploads/2021/01/Neoprene-SDS.pdf)
-
-Any material with chlorine as a decomposition product
 
 PETG (hydrogen cyanide) [(MSDS)](https://www.jabil.com/dam/jcr:c1b33de2-a557-4c96-8bad-c3834e9b8810/jabil-petg-sds.pdf)
 
