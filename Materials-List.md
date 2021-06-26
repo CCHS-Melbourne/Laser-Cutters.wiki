@@ -57,7 +57,7 @@ EVA foam (May smell. Please be courteous.) [(MSDS)](http://www.hoehnplastics.com
 
 Paper / cardboard
 
-Polypropylene (PP) - Sheets <1mm cut well
+Polypropylene (PP) - Sheets <1mm cut well [(MSDS)](https://www.acplasticsinc.com/techsheets/Polypropylene_MSDS.pdf)
 
 Plyco* LaserPly varieties up to 12mm
 
