@@ -18,7 +18,7 @@ The LightBurn material library has a Kerf Offset variable and values have been s
 
 In order for LightBurn to correctly apply kerf offsets, it is necessary that all of your shapes are closed loops, otherwise, LightBurn cannot determine the difference between an internal or external cut, thus does not know which side is waste.
 
-### Related observations:
+### Related observations
 
 Thicker acrylic (10mm) has an unusual behaviour where the slow cut results in the material softening and potentially remelting together after the beam has passed. In this case, the kerf can go down to 0 at the bottom edge. You may need to apply pressure to remove your piece from the stock.
 
@@ -77,6 +77,8 @@ Recommendation: Clean the bed semi-regularly. Try to keep plywood cuts to the ri
 
 # Materials
 
+Check the [Materials List](https://github.com/CCHS-Melbourne/Laser-Cutters/wiki/Materials-List) for a complete list of materials currently considered safe to cut.
+
 ## Plywood
 
 At CCHS we cut only LaserPly sourced from Plyco. The difference between LaserPly and ordinary plywood is that typically, plywood will be glued together using an adhesive containing formaldehyde. Not only is it dangerous for people to breathe while in the space (Group 1 carcinogen), but it also coats the bed with resin containing formaldehyde which gets released again each time it is heated. DO NOT CUT NON-LASERPLY PLYWOOD. MDF also uses formaldehyde and we don't cut it with the laser cutter for the same reason.
@@ -99,7 +101,7 @@ We have successfully experimented with engraving metal with the help of CerMark 
 
 Dry moly lube is reportedly also very effective for laser engraving metal at only $16 USD for a can, though a local source has not been found.
 
-# Etching:
+# Etching
 
 Etch settings are included in the material library for many materials. They can be found under the *No Thickness* section of the appropriate material. If your material doesn't have etch settings it may just not have been tested. The etch setting for cardboard tends to work well on many material and has obviated the need to make settings for many materials. We will work to make the library more complete as the need arises and good settings are found.
 
@@ -107,7 +109,7 @@ The Vector etch settings are for tracing vector lines that will compromise your 
 
 For Fill etching, the laser head will pass back and forth over the material many times like an old dot-matrix printer to create the image. This is very slow and typically we try to avoid using it. There are deep settings for converting raster image (jpg/png etc.) into a contrasted format that will etch well. These settings include options for dithered image conversions, newspaper print style halftone, and high contrast BW conversions among others. Finding good settings for any combination of material and any particular image may take some experimentation.
 
-### Etching tips:
+### Etching tips
 
 Covering your piece with masking tape will prevent charing and produce a clean sharp line. Regular/cheap masking tape works fine, there's no need to waste the expensive blue painter's tape.
 
@@ -116,6 +118,15 @@ After etching acrylic, you can push acrylic paint into the etch with your finger
 Using a combination of both fill and vector etching can produce clean results. The fill etch method can result in a jagged edge akin to pixelation, especially noticeable on shallow angle lines and curves. Vector etching the outline of a shape after the fill etch can remove these artifacts.
 
 Lowering the bed to defocus the laser is an effective way to make vector lines thicker, and to increase the charring to make a more visible line. A 4mm offset is good. At that distance it is effective, but also, it negates the slight wobble in the lead-screws which makes the bed oscillate slightly as it raises and lowers. If you want high accuracy, each 4mm the oscillation realigns. There is a 4mm thick spacer that can be placed under the Z-height sensor during an [Auto-Focus procedure](https://github.com/CCHS-Melbourne/Laser-Cutters/wiki/Laser-Operation#auto-focus) to achieve this offset. 
+
+
+# Acrylic Glue
+
+The effective bonding of acrylic can be achieved with solvent-based agents that effectively melt surfaces together. We've used Acribond with good results. The internet suggests dissolving acrylic shavings into acetone as an alternative, we have not tried it but would like to know how well it works. 
+
+Superglue will leave a frosted, unsightly fog around the glued area on acrylic.
+
+Multiple layers of acrylic can be bonded together at the edges if stacked when cut. An oily residue typically gets trapped between the layers, which can be unsightly and off-gasses over an extended period of time.
 
 
 # Exhaust System
