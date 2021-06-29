@@ -44,9 +44,9 @@ We do this work so you don't have to. It helps to keep the laser cutting in good
 
 # Pulse Lines and Drag Lines
 
-As is typical with CO2 lasers, our laser is driven by a PWM signal. % power is a measure of duty-cycle, that is, the amount of time that the beam is on vs. off. With the beam very quickly turning on and off as it moves, it resuts in visible artifacts on the edge of your cut, particularly noticeable when cutting acrylic 3mm or thinner due to the faster speeds at which they are cut. We call these pulse lines. They can be minimised by slowing down your cut, thus effectively merging the pulses close enough together that they are less visible. At the speeds that thicker acrylic (+6mm) is cut, the pulse lines are no longer visible, but a new type of artifact occurs - drag Lines.
+As is typical with CO2 lasers, our laser is driven by a PWM signal. % power is a measure of duty-cycle, that is, the amount of time that the beam is on vs. off. With the beam very quickly turning on and off as it moves, it results in visible artifacts on the edge of your cut, particularly noticeable when cutting acrylic 3mm or thinner due to the faster speeds at which they are cut. We call these pulse lines. They can be minimised by slowing down your cut, thus effectively merging the pulses close enough together that they are less visible. At the speeds that thicker acrylic (+6mm) is cut, the pulse lines are no longer visible, but a new type of artifact occurs - drag Lines.
 
-Drag lines are a different phenomena occurring at the lower edge of a cut of thicker cuts of acrylic. They are caused by melting at the surface and sweep backward from the direction of the path of the laser. Where typically the kerf of the cut is almost entirely converted to gas, the extended time that the material is exposed to the beam due to it's thickness results in more heating and subsequent melting at the surface of the cut.  
+Drag lines are a different phenomena occurring at the lower edge of a cut of thicker cuts of acrylic. They are caused by melting at the surface and sweep backward from the direction of the path of the laser. Where typically the kerf of the cut is almost entirely converted to gas, the extended time that the material is exposed to the beam due to its thickness results in more heating and subsequent melting at the surface of the cut.  
 Both pulse lines and drag lines are contributors to the variability of the kerf width.
 
 There is a setting in the controller firmware to change the frequency of the laser. This is likely to impact the appearance of pulse lines, though is likely to also impact other material library variables which have been carefully set.
@@ -95,21 +95,21 @@ We have successfully experimented with engraving metal with the help of CerMark 
 
 Dry moly lube is reportedly also very effective for laser engraving metal at only $16 USD for a can, though a local source has not been found.
 
-### Etching:
+# Etching:
 
 Etch settings are included in the material library for many materials. They can be found under the *No Thickness* section of the appropriate material. If your material doesn't have etch settings it may just not have been tested. The etch setting for cardboard tends to work well on many material and has obviated the need to make settings for many materials. We will work to make the library more complete as the need arises and good settings are found.
 
 The Vector etch settings are for tracing vector lines that will compromise your design. The function is identical to a cut setting but with lower power and/or faster speed, and with kerf offsets removed so the laser path is exactly on the line.
 
-For Fill etching, the laser head will pass back and forth over the material many times like an old dot-matrix printer to create the image. This is very slow and typically we try to avoid using it. There are deep settings for converting raster image (jpg/png etc.) into a contrasted format that will etch well. These settings inclued options for dithered image conversions, newspaper print style halftone, and high contrast BW conversions among others. Finding good settings for any combination of material and any particular image may take some experimentation.
+For Fill etching, the laser head will pass back and forth over the material many times like an old dot-matrix printer to create the image. This is very slow and typically we try to avoid using it. There are deep settings for converting raster image (jpg/png etc.) into a contrasted format that will etch well. These settings include options for dithered image conversions, newspaper print style halftone, and high contrast BW conversions among others. Finding good settings for any combination of material and any particular image may take some experimentation.
 
-# Etching tips:
+### Etching tips:
 
 Covering your piece with masking tape will prevent charing and produce a clean sharp line. Regular/cheap masking tape works fine, there's no need to waste the expensive blue painter's tape.
 
 After etching acrylic, you can use push acrylic paint into the etch with your finger to increase the contrast, the wipe away the exess. On light/white acrylic, a Sharpie will also work well using isopropyl alcohol to clean off the exess. This technique has proven highly effective.
 
-Lowering the bed to slightly defocus the laser is an effective way to make vector lines slightly thicker. A 4mm offset is good firstly because it seems to work well, but also because there's a slight wobble in the lead-screws which makes the bed oscillate slightly as it raises and lowers. If you want high accuracy, each 4mm the oscillation realligns. There is a 4mm thick spacer that can be placed under the Z-height sensor during an Auto-Focus procedure to achieve this offset. 
+Lowering the bed to slightly defocus the laser is an effective way to make vector lines slightly thicker. A 4mm offset is good firstly because it seems to work well, but also because there's a slight wobble in the lead-screws which makes the bed oscillate slightly as it raises and lowers. If you want high accuracy, each 4mm the oscillation realligns. There is a 4mm thick spacer that can be placed under the Z-height sensor during an [Auto-Focus procedure](https://github.com/CCHS-Melbourne/Laser-Cutters/wiki/Laser-Operation#auto-focus) to achieve this offset. 
 
 
 # Exhaust System
