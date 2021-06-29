@@ -8,6 +8,8 @@ While LightBurn can import vector file formats, it will not honour layers set by
 
 # Tolerances
 
+The consistency and repeatability of the laser cutter is around 0.01 mm, however, achieving dimensional precision is dependant on a number of variables. 
+
 The kerf width is variable depending on a number of factors including material type, thickness, speed of cut, air-assist pressure, and lens focal depth. Material type and thickness are the dominant factors. Pulse lines and drag lines both contribute to the variability of the kerf. It is typically around the 0.15-0.25mm width for materials we cut at the space.
 
 In order to account for the width of the cut, a kerf offset needs to be applied to move the path of the beam slightly to the waste side of the cut. This is important if you want to control the tightness of the fit between parts.
