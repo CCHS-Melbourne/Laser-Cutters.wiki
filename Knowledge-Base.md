@@ -107,7 +107,7 @@ For Fill etching, the laser head will pass back and forth over the material many
 
 Covering your piece with masking tape will prevent charing and produce a clean sharp line. Regular/cheap masking tape works fine, there's no need to waste the expensive blue painter's tape.
 
-After etching acrylic, you can push acrylic paint into the etch with your finger to increase the contrast, then wipe away the excess. On light/white acrylic, a Sharpie will also work well using isopropyl alcohol to clean off the excess. This technique has proven highly effective.
+After etching acrylic, you can push acrylic paint into the etch with your finger to increase the contrast, then wipe away the excess. On light/white acrylic, a Sharpie will also work well - use isopropyl alcohol to clean off the excess. This technique has proven highly effective.
 
 Using a combination of both fill and vector etching can produce clean results. The fill etch method can result in a jagged edge akin to pixelation, especially noticeable on shallow angle lines and curves. Vector etching the outline of a shape after the fill etch can remove these artifacts.
 
