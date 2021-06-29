@@ -77,7 +77,9 @@ Recommendation: Clean the bed semi-regularly. Try to keep plywood cuts to the ri
 
 ## Plywood
 
-At CCHS we cut only LaserPly sourced from Plyco. The difference between LaserPly and ordinary plywood is that typically, plywood will be glued together using a glue containing formaldehyde. Not only is it dangerous for people to breath while in the space, but it also coats the bed with resin containing formaldehyde which gets released again each time it is heated. DO NOT CUT NON-LASERPLY PLYWOOD.
+At CCHS we cut only LaserPly sourced from Plyco. The difference between LaserPly and ordinary plywood is that typically, plywood will be glued together using an adhesive containing formaldehyde. Not only is it dangerous for people to breathe while in the space (Group 1 carcinogen), but it also coats the bed with resin containing formaldehyde which gets released again each time it is heated. DO NOT CUT NON-LASERPLY PLYWOOD. MDF also uses formaldehyde and we don't cut it with the laser cutter for the same reason.
+
+Sometimes a middle layer of plywood may contain knots that require multiple passes to cut through. If a knot has been encountered and the cut not fully penetrated, a darker sooty char on the top surface of the material is typically visible. Learning to spot this before moving your material will give you the option to recut the line using the *Cut Selected Graphics* switch in the *Laser* tab. To use this tool, enable the switch then select only the lines that didn't cut through in your design. Then *Send* to the laser cutter like any normal cut.
 
 ## Leather
 
@@ -111,7 +113,7 @@ After etching acrylic, you can push acrylic paint into the etch with your finger
 
 Using a combination of both fill and vector etching can produce clean results. The fill etch method can result in a jagged edge akin to pixelation, especially noticeable on shallow angle lines and curves. Vector etching the outline of a shape after the fill etch can remove these artifacts.
 
-Lowering the bed to slightly defocus the laser is an effective way to make vector lines slightly thicker, and to increase the charring to make a more visible line. A 4mm offset is good, firstly because it seems to work well, but also because there's a slight wobble in the lead-screws which makes the bed oscillate slightly as it raises and lowers. If you want high accuracy, each 4mm the oscillation realigns. There is a 4mm thick spacer that can be placed under the Z-height sensor during an [Auto-Focus procedure](https://github.com/CCHS-Melbourne/Laser-Cutters/wiki/Laser-Operation#auto-focus) to achieve this offset. 
+Lowering the bed to defocus the laser is an effective way to make vector lines thicker, and to increase the charring to make a more visible line. A 4mm offset is good. At that distance it is effective, but also, it negates the slight wobble in the lead-screws which makes the bed oscillate slightly as it raises and lowers. If you want high accuracy, each 4mm the oscillation realigns. There is a 4mm thick spacer that can be placed under the Z-height sensor during an [Auto-Focus procedure](https://github.com/CCHS-Melbourne/Laser-Cutters/wiki/Laser-Operation#auto-focus) to achieve this offset. 
 
 
 # Exhaust System
