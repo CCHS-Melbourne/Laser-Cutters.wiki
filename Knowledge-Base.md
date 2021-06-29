@@ -29,6 +29,8 @@ The laser-cut edge of 3mm birch LaserPly tends to become sticky with resin/glue 
 
 # New materials and the Material Library
 
+Check the [Materials List](https://github.com/CCHS-Melbourne/Laser-Cutters/wiki/Materials-List) for a complete list of materials currently considered safe to cut.
+
 Bad cut setting can result in a poor quality of cut, damage to the machine, produce unnecessary additional smoke and residues that require additional maintenance - and as always - a high potential for fire. Some materials cut fantastically well but only when you get it right. Other materials are more forgiving but still have good and bad settings or setting that have different qualities. This is why we like to get scientific about new materials.
 
 If someone wants to cut a new material (or a new thickness of a known material), first we determine that the material is safe to cut by checking Product Safety Datasheets. Typically you will find your answer in the materials chemical composition or in the fire safety portion of the datasheet which will contain a 'decomposition products' section - this is typically the most relevant information. If it is safe, we do a series of test grids to determine optimal cut settings for that material.
@@ -41,7 +43,7 @@ We observe the cut process carefully and then assess the resulting grid to deter
 
 We do this work so you don't have to. It helps to keep the laser cutting in good working order, to keep cutting safe, and to prevent laser cutting from being an obstacle from completing your project.
 
-*Eventually these test will be migrated to LightBurn, but not as of the writing of this document.
+*Eventually these tests will be migrated to LightBurn, but not as of the writing of this document.
 
 
 # Pulse Lines and Drag Lines
@@ -76,8 +78,6 @@ Cause: Cutting acrylic on a bed covered with residue from cutting plywood.
 Recommendation: Clean the bed semi-regularly. Try to keep plywood cuts to the right side of the bed to allow the left to be typically safer for cutting acrylic. Note: This is thought to occur when of the gasses which come off the acrylic are exposed to the resins on the bed which get heated by the beam. It is the gas that ignites, that then can lead to the acrylic or backing material also igniting. This can also be minimised by cutting acrylic directly on the bed, though this is known to mark the underside of the material.
 
 # Materials
-
-Check the [Materials List](https://github.com/CCHS-Melbourne/Laser-Cutters/wiki/Materials-List) for a complete list of materials currently considered safe to cut.
 
 ## Plywood
 
