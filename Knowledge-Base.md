@@ -107,9 +107,9 @@ For Fill etching, the laser head will pass back and forth over the material many
 
 Covering your piece with masking tape will prevent charing and produce a clean sharp line. Regular/cheap masking tape works fine, there's no need to waste the expensive blue painter's tape.
 
-After etching acrylic, you can use push acrylic paint into the etch with your finger to increase the contrast, the wipe away the exess. On light/white acrylic, a Sharpie will also work well using isopropyl alcohol to clean off the exess. This technique has proven highly effective.
+After etching acrylic, you can push acrylic paint into the etch with your finger to increase the contrast, then wipe away the excess. On light/white acrylic, a Sharpie will also work well using isopropyl alcohol to clean off the excess. This technique has proven highly effective.
 
-Using a combination of both fill and vector etching can produce clean results. The fill etch method can result in a jagged edge akin to pixellation, especially noticeable on shallow angle lines and curves. Vector etching the outline of a shape after the fill etch can remove these artifacts.
+Using a combination of both fill and vector etching can produce clean results. The fill etch method can result in a jagged edge akin to pixelation, especially noticeable on shallow angle lines and curves. Vector etching the outline of a shape after the fill etch can remove these artifacts.
 
 Lowering the bed to slightly defocus the laser is an effective way to make vector lines slightly thicker, and to increase the charring to make a more visible line. A 4mm offset is good, firstly because it seems to work well, but also because there's a slight wobble in the lead-screws which makes the bed oscillate slightly as it raises and lowers. If you want high accuracy, each 4mm the oscillation realigns. There is a 4mm thick spacer that can be placed under the Z-height sensor during an [Auto-Focus procedure](https://github.com/CCHS-Melbourne/Laser-Cutters/wiki/Laser-Operation#auto-focus) to achieve this offset. 
 
