@@ -111,6 +111,8 @@ We have successfully experimented with engraving metal with the help of CerMark 
 
 Dry moly lube is reportedly also very effective for laser engraving metal at only $16 USD for a can, though a local source has not been found.
 
+***
+
 # Etching
 
 Etch settings are included in the material library for many materials. They can be found under the **No Thickness** section of the appropriate material. If your material doesn't have etch settings it may just not have been tested. The etch setting for cardboard tends to work well on many material and has obviated the need to make settings for many materials. We will work to make the library more complete as the need arises and good settings are found.
@@ -129,6 +131,7 @@ Using a combination of both fill and vector etching can produce clean results. T
 
 Lowering the bed to defocus the laser is an effective way to make vector lines thicker, and to increase the charring to make a more visible line. A 4mm offset is good. At that distance it is effective, but also, it negates the slight wobble in the lead-screws which makes the bed oscillate slightly as it raises and lowers. If you want high accuracy, each 4mm the oscillation realigns. There is a 4mm thick spacer that can be placed under the Z-height sensor during an [Auto-Focus procedure](https://github.com/CCHS-Melbourne/Laser-Cutters/wiki/Laser-Operation#auto-focus) to achieve this offset. 
 
+***
 
 # Acrylic Glue
 
@@ -138,6 +141,7 @@ Superglue will leave a frosted, unsightly fog around the glued area on acrylic.
 
 Multiple layers of acrylic can be bonded together at the edges if stacked when cut. An oily residue typically gets trapped between the layers that can be unsightly and off-gasses over an extended period of time.
 
+***
 
 # Exhaust System
 
