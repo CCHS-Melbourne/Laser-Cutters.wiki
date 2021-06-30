@@ -95,7 +95,7 @@ If there is an issue with Acrylic it is that it is brittle. Thinner pieces don't
 
 If your drafting/design software does not have filleting tool, there is one in Lightburn. As a general rule though, avoid using Lightburn for this kind of work if you can. Firstly, it's not a great drafting application, but mostly because doing your design work on the production machine can tie it up while others would like to be cutting. 
 
-# Acrylic Glue
+### Acrylic Glue
 
 The effective bonding of acrylic can be achieved with solvent-based agents that effectively melt surfaces together. We've used Acribond with good results. The internet suggests dissolving acrylic shavings into acetone as an alternative, we have not tried it but would like to know how well it works. 
 
