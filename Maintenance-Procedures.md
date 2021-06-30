@@ -1,4 +1,4 @@
-Lenses and mirrors require semi-regular cleaning to keep the optics performing at optimal levels. Over time, oils on the lens will get baked on, permanently damaging the lens. Here at CCHS we clean the lens once a month.
+Lenses and mirrors require semi-regular cleaning to keep the optics performing at optimal levels. Over time, oils and residue on the lens will build up. The more foreign material there is on the lens, the less light will be transmitted, converting that energy to heat instead. This in turn bakes the foreign material onto the lens, permanently damaging it. To prevent all that, here at CCHS we clean the lens once a month.
 
 ![Particulate matter on focusing lens](https://github.com/CCHS-Melbourne/LaserCutter/blob/master/WikiImages/Big%20Laser%20Lens.jpg?raw=true)
 This image shows the buildup of particulate matter on the lens and [in the barrel](https://github.com/CCHS-Melbourne/LaserCutter/blob/master/WikiImages/Barrel%20Particulate.jpg) after only 8 weeks of use. This period included some, but not a significant amount of plywood cutting. Clean the lens at regular intervals, especially if a lot of fibrous materials are being cut.
