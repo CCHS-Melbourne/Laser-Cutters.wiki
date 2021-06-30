@@ -97,6 +97,8 @@ Our laser cutter is not capable of cutting metal, even thin aluminium is beyond 
 
 ### Engraving Metal
 
+Without a surface treatment applied, the laser will have essentially no effect on metal beyond increasing its temperature.
+
 We have successfully experimented with engraving metal with the help of CerMark or TherMark spray. It is very effective and results in very clear, sharp marking of metal surfaces. Please purchase your own can if you want to experiment with this, it is expensive.
 
 Dry moly lube is reportedly also very effective for laser engraving metal at only $16 USD for a can, though a local source has not been found.
