@@ -87,6 +87,22 @@ Recommendation: Clean the bed semi-regularly. Try to keep plywood cuts to the ri
 
 # Materials
 
+## Acrylic
+
+Acrylic is well suited to laser cutting. It in very safe in regard to toxicity, it cuts and etches cleanly, and comes in a wide variety of colours, with different opapacities, surface treatments, light diffusing properties, reflective surfaces, and thicknesses.
+
+If there is an issue with Acrylic it is that it is brittle. Thinner pieces don't handle impacts well, and flexing can easily result in cracking in corners. For this reason it's good practice to never have sharp internal corners. Filleting [(or dog-boning)](https://raw.githubusercontent.com/CCHS-Melbourne/Laser-Cutters/master/WikiImages/Dog%20Bone%20Fillet.png) your corners is highly recommended. External corners can also be dangerously sharp. Fillet your external corners as well. Just fillet everything.
+
+If your drafting/design software does not have filleting tool, there is one in Lightburn. As a general rule though, avoid using Lightburn for this kind of work if you can. Firstly, it's not a great drafting application, but mostly because doing your design work on the production machine can tie it up while others would like to be cutting. 
+
+# Acrylic Glue
+
+The effective bonding of acrylic can be achieved with solvent-based agents that effectively melt surfaces together. We've used Acribond with good results. The internet suggests dissolving acrylic shavings into acetone as an alternative, we have not tried it but would like to know how well it works. 
+
+Superglue will leave a frosted, unsightly fog around the glued area on acrylic.
+
+Multiple layers of acrylic can be bonded together at the edges if stacked when cut. An oily residue typically gets trapped between the layers that can be unsightly and off-gasses over an extended period of time.
+
 ## Plywood
 
 At CCHS we cut only LaserPly sourced from Plyco. The difference between LaserPly and ordinary plywood is that typically, plywood will be glued together using an adhesive containing formaldehyde. Not only is it dangerous for people to breathe while in the space (Group 1 carcinogen), but it also coats the bed with resin containing formaldehyde which gets released again each time it is heated. LaserPly does not contain formaldehyde. DO NOT CUT NON-LASERPLY PLYWOOD. MDF also uses formaldehyde and we don't cut it with the laser cutter for the same reason.
@@ -131,15 +147,6 @@ Using a combination of both fill and vector etching can produce clean results. T
 
 Lowering the bed to defocus the laser is an effective way to make vector lines thicker, and to increase the charring to make a more visible line. A 4mm offset is good. At that distance it is effective, but also, it negates the slight wobble in the lead-screws which makes the bed oscillate slightly as it raises and lowers. If you want high accuracy, each 4mm the oscillation realigns. There is a 4mm thick spacer that can be placed under the Z-height sensor during an [Auto-Focus procedure](https://github.com/CCHS-Melbourne/Laser-Cutters/wiki/Laser-Operation#auto-focus) to achieve this offset. 
 
-***
-
-# Acrylic Glue
-
-The effective bonding of acrylic can be achieved with solvent-based agents that effectively melt surfaces together. We've used Acribond with good results. The internet suggests dissolving acrylic shavings into acetone as an alternative, we have not tried it but would like to know how well it works. 
-
-Superglue will leave a frosted, unsightly fog around the glued area on acrylic.
-
-Multiple layers of acrylic can be bonded together at the edges if stacked when cut. An oily residue typically gets trapped between the layers that can be unsightly and off-gasses over an extended period of time.
 
 ***
 
