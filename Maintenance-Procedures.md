@@ -7,7 +7,7 @@ This image shows the buildup of particulate matter on the lens and [in the barre
 
 Move the laser head to an easy to reach position somewhere in the middle of the bed.
 
-Turn on the laser cutter and lower the bed 50mm.
+Lower the bed 50mm to make space for the removal of the barrel.
 
 While holding the barrel, unscrew the screws holding the barrel in place.
 
@@ -17,7 +17,7 @@ Unscrew the barrel from the nozzle.
 
 Place the barrel on a clean cotton cloth.
 
-With a pointy tool unscrew the locking ring.
+With a pointed tool unscrew the locking ring taking care not to scratch the lens.
 
 With the cotton cloth over your finger, insert your finger into the barrel. Turn the barrel over to allow the lens to fall onto your finger.
 
@@ -29,19 +29,17 @@ With a cotton cloth over your finger, place the lens onto your finger.
 
 Make sure that the lens is oriented with the rounded side of the lens facing upwards. 
 
-Insert the lens into the barrel and then carefully invert. 
+Insert the lens up and into the barrel and then carefully invert. 
 
 Lightly tap the barrel to make the lens seat centrally.
 
-Replace the locking ring and tighten with the pointy tool.
+Replace the locking ring and tighten with the pointed tool.
 
 Screw the barrel back onto the nozzle.
 
 Reinsert the barrel all the way and lightly screw the locking screws.
 
 Set the focal depth.
-
-Log your work in the [Maintenance Log](https://github.com/CCHS-Melbourne/LaserCutter/wiki/Maintenance-Log).
 
 # Setting the focal depth
 
@@ -60,6 +58,8 @@ Re-tighten the barrel holding screws while the compressed air tube is at a 45° 
 Remove the calibration block.
 
 Return the laser head to the machine home position and set the origin there.
+
+Log your work in the [Maintenance Log](https://github.com/CCHS-Melbourne/LaserCutter/wiki/Maintenance-Log).
 
 # Cleaning the mirrors
 
