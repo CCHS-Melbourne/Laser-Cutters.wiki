@@ -135,7 +135,7 @@ It is essential to exhaust gasses from the laser cutter enclosures to minimize s
 
 As of Sept 2018, the Black laser has been disconnected from the exhaust system and remains non-operational. 
 
-The Big laser's exhaust should only be run while a cutting procedure is being performed and for 1 minute after finishing a cut. Also, the big laser's exhaust is loud, be considerate of other users by turning the fan off after giving time for gasses to clear the enclosure.
+The Big laser's exhaust should only be run while a cutting procedure is being performed and for 45 seconds after finishing a cut. Also, the big laser's exhaust is loud, be considerate of other users by turning the fan off after giving time for gasses to clear the enclosure.
   
 # Coolant System
 
