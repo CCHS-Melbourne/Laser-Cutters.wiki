@@ -3,8 +3,6 @@ Lenses and mirrors require semi-regular cleaning to keep the optics performing a
 ![Particulate matter on focusing lens](https://github.com/CCHS-Melbourne/LaserCutter/blob/master/WikiImages/Big%20Laser%20Lens.jpg?raw=true)
 This image shows the buildup of particulate matter on the lens and [in the barrel](https://github.com/CCHS-Melbourne/LaserCutter/blob/master/WikiImages/Barrel%20Particulate.jpg) after only 8 weeks of use. This period included some, but not a significant amount of plywood cutting. Clean the lens at regular intervals, especially if a lot of fibrous materials are being cut.
 
-After performing maintenance tasks, log your work in the [Maintenance Log](https://github.com/CCHS-Melbourne/LaserCutter/wiki/Maintenance-Log).
-
 # Cleaning the Lens
 
 Move the laser head to an easy to reach position somewhere in the middle of the bed.
@@ -43,6 +41,7 @@ Reinsert the barrel all the way and lightly screw the locking screws.
 
 Set the focal depth.
 
+Log your work in the [Maintenance Log](https://github.com/CCHS-Melbourne/LaserCutter/wiki/Maintenance-Log).
 
 # Setting the focal depth
 
@@ -70,6 +69,7 @@ Spray 100% isopropyl alcohol onto the tip of a cotton bud.
 
 Wipe the surface of the mirrors **very gently** with the cotton bud.
 
+Log your work in the [Maintenance Log](https://github.com/CCHS-Melbourne/LaserCutter/wiki/Maintenance-Log).
 
 # Cleaning the rails
 
@@ -86,6 +86,8 @@ Move the laser head to the opposite corner.
 Clean of any residue with a cloth rag.
 
 Return the laser head to the machine home position and set the origin there.
+
+Log your work in the [Maintenance Log](https://github.com/CCHS-Melbourne/LaserCutter/wiki/Maintenance-Log).
 
 # Cleaning the bed
 
@@ -106,3 +108,5 @@ It is likely you will need to repeat the oven cleaner treatment, 2-3 times is ty
 Leave the bed outside in the sun to dry
 
 Only return the bed to the laser cutter after the bed has completely dried. Take note of the sticker on the top front of the bed denoting orientation. The bed will only sit flat and level in this orientation.
+
+Log your work in the [Maintenance Log](https://github.com/CCHS-Melbourne/LaserCutter/wiki/Maintenance-Log).
