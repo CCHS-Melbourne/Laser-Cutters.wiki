@@ -89,11 +89,11 @@ Recommendation: Clean the bed semi-regularly. Try to keep plywood cuts to the ri
 
 ## Acrylic
 
-Acrylic is well suited to laser cutting. It in very safe in regard to toxicity, it cuts and etches cleanly, and comes in a wide variety of colours, with different opapacities, surface treatments, light diffusing properties, reflective surfaces, and thicknesses.
+Acrylic is well suited to laser cutting. It is very safe in regard to toxicity, it cuts and etches cleanly, and comes in a wide variety of colours, with different opacities, surface treatments, light-diffusing properties, reflective surfaces, and thicknesses.
 
-If there is an issue with Acrylic it is that it is brittle. Thinner pieces don't handle impacts well, and flexing can easily result in cracking in corners. For this reason it's good practice to never have sharp internal corners. Filleting [(or dog-boning)](https://raw.githubusercontent.com/CCHS-Melbourne/Laser-Cutters/master/WikiImages/Dog%20Bone%20Fillet.png) your corners is highly recommended. External corners can also be dangerously sharp. Fillet your external corners as well. Just fillet everything.
+If there is an issue with Acrylic it is that it can be brittle depending on how you design your pieces. Thinner pieces don't handle impacts well, and flexing can easily result in cracking - especially in corners. For this reason, it's good practice to never have sharp internal corners. Filleting [(or dog-boning)](https://raw.githubusercontent.com/CCHS-Melbourne/Laser-Cutters/master/WikiImages/Dog%20Bone%20Fillet.png) your corners is highly recommended. External corners can also be dangerously sharp. Fillet your external corners as well. Just fillet everything.
 
-If your drafting/design software does not have filleting tool, there is one in Lightburn. As a general rule though, avoid using Lightburn for this kind of work if you can. Firstly, it's not a great drafting application, but mostly because doing your design work on the production machine can tie it up while others would like to be cutting. 
+If your drafting/design software does not have a filleting tool, there is one in Lightburn. As a general rule though, avoid using Lightburn for this kind of work if you can. Firstly, it's not a great drafting application, but mostly because doing your design work on the production machine can tie it up while others would like to be cutting. 
 
 ### Acrylic Glue
 
