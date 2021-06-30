@@ -110,3 +110,15 @@ Leave the bed outside in the sun to dry
 Only return the bed to the laser cutter after the bed has completely dried. Take note of the sticker on the top front of the bed denoting orientation. The bed will only sit flat and level in this orientation.
 
 Log your work in the [Maintenance Log](https://github.com/CCHS-Melbourne/LaserCutter/wiki/Maintenance-Log).
+
+# Topping up the Coolant
+
+Unscrew the cap
+
+Shine a torch into the opening to check the water level
+
+If the water level is below 70%, add distilled water
+
+Use a clean funnel to add distilled water
+
+Log your work in the [Maintenance Log](https://github.com/CCHS-Melbourne/LaserCutter/wiki/Maintenance-Log).
