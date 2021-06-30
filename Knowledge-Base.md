@@ -152,17 +152,3 @@ Precise mirror alignment is essential to the proper function of the laser cutter
 [Mirror alignment guide.](https://github.com/CCHS-Melbourne/LaserCutter/wiki/Mirror-Alignment)
 Video: [A comprehensive YouTube tutorial of an alignment process.](https://www.youtube.com/watch?v=e1c3keOKL6Y)
 
-# Lens and Mirror Maintenance
-
-Lenses and mirrors require semi-regular cleaning to keep the optics performing at optimal levels. Over time, oils on the lens will get baked on, permanently damaging the lens. Here at CCHS we clean the lens once a month.
-
-![Particulate matter on focusing lens](https://github.com/CCHS-Melbourne/LaserCutter/blob/master/WikiImages/Big%20Laser%20Lens.jpg?raw=true)
-This image shows the buildup of particulate matter on the lens and [in the barrel](https://github.com/CCHS-Melbourne/LaserCutter/blob/master/WikiImages/Barrel%20Particulate.jpg) after only 8 weeks of use. This period included some, but not a significant amount of plywood cutting. Clean the lens at regular intervals, especially if a lot of fibrous materials are being cut.
-
-* Use only 100% isopropyl alcohol.
-* Clean using an outward wipe from the centre using a cotton bud, take care not to leave cotton fibres behind.
-* Avoid touching the lens directly with your fingers.
-* Take extreme care to avoid moving the mirrors.
-
-Log work in the [Maintenance Log](https://github.com/CCHS-Melbourne/LaserCutter/wiki/Maintenance-Log).
-
