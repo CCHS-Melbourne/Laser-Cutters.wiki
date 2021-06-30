@@ -8,7 +8,7 @@ While we want to be permissive about the material we can cut, we prioritise the 
 
 
 
-## Materials we stock:
+# Materials we stock:
 
 **Ply:**
 
@@ -39,7 +39,7 @@ While we want to be permissive about the material we can cut, we prioritise the 
 
 
 
-## Approved Materials:
+# Approved Materials:
 
 Acrylic [(MSDS)](https://www.inscribe.com.au/Acrylic-MSDS.pdf)
 
@@ -65,7 +65,7 @@ Leather - Watch carefully
 
 Laser Rubber (for stamps) [(MSDS)](https://s3.amazonaws.com/jpmagento-public/documents/msds/laserbits_msds_rubbersheet_nooder.pdf) 
 
-## Forbidden materials:
+# Forbidden materials:
 
 Any material with chlorine as a decomposition product
 
