@@ -18,6 +18,11 @@
 * Remove all materials from the top of the laser cutter.
 * Exit LightBurn/RD Works and shut down the computer.
 
+# Moving the Laser Head
+
+While not in the menu, the head can be controlled using the arrow buttons. Hit Esc on the control panel to exit the menu.
+[Console](https://raw.githubusercontent.com/CCHS-Melbourne/Laser-Cutters/master/WikiImages/Console.jpg)
+
 # Raising and lowering the bed
 
 Press the **Z/U** button on the console to enter the menu.
