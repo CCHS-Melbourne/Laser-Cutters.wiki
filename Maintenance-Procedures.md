@@ -117,8 +117,6 @@ Unscrew the cap
 
 Shine a torch into the opening to check the water level
 
-If the water level is below 70%, add distilled water
-
-Use a clean funnel to add distilled water
+If the water level is below 70%, add distilled water using a clean funnel
 
 Log your work in the [Maintenance Log](https://github.com/CCHS-Melbourne/LaserCutter/wiki/Maintenance-Log).
