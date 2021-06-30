@@ -135,7 +135,7 @@ Etch settings are included in the material library for many materials. They can 
 
 The Vector etch settings are for tracing vector lines that will compromise your design. The function is identical to a cut setting but with lower power and/or faster speed, and with kerf offsets removed so the laser path is exactly on the line.
 
-For Fill etching, the laser head will pass back and forth over the material many times like an old dot-matrix printer to create the image. This is very slow and typically we try to avoid using it. There are deep settings for converting raster image (jpg/png etc.) into a contrasted format that will etch well. These settings include options for dithered image conversions, newspaper print style halftone, and high contrast BW conversions among others. Finding good settings for any combination of material and any particular image may take some experimentation.
+For Fill etching, the laser head will pass back and forth over the material many times like an old dot-matrix printer to create the image. This is very slow and typically we try to avoid using it. There are deep settings for converting raster image (jpg/png etc.) into a contrasted format that will etch well. These settings include options for dithered image conversions, newspaper print style halftone, and high contrast BW conversions among others. Finding good settings for any combination of material and any particular image may take some experimentation. With persistence, great results can be achieved, but please be mindful of the time it takes to experiment with this typically slow process if others are waiting to use the machine.
 
 ### Etching tips
 
