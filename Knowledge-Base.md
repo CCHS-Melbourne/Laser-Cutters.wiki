@@ -126,7 +126,7 @@ The effective bonding of acrylic can be achieved with solvent-based agents that 
 
 Superglue will leave a frosted, unsightly fog around the glued area on acrylic.
 
-Multiple layers of acrylic can be bonded together at the edges if stacked when cut. An oily residue typically gets trapped between the layers, which can be unsightly and off-gasses over an extended period of time.
+Multiple layers of acrylic can be bonded together at the edges if stacked when cut. An oily residue typically gets trapped between the layers that can be unsightly and off-gasses over an extended period of time.
 
 
 # Exhaust System
@@ -139,11 +139,8 @@ The Big laser's exhaust should only be run while a cutting procedure is being pe
   
 # Coolant System
 
-**!!!** Firing a laser without a coolant system running can significantly reduce the life span of the laser.
-
-The water cooling system is linked to the power of the laser cutter. It will turn on automatically when the laser cutter is turned on as long as its own switch is not turned off. Do not turn off the water cooler power switch.
-
-The coolant within the system is distilled water. The water level in the system will drop over time and needs to be checked every few months. Log checks and refills in the [Maintenance Log](https://github.com/CCHS-Melbourne/LaserCutter/wiki/Maintenance-Log).
+**!!!** Firing a laser without a coolant system running can significantly reduce the life span of the tube.
+More info about the coolant system is provided in the page for the [Big Laser](https://github.com/CCHS-Melbourne/Laser-Cutters/wiki/Big-Laser#coolant-system).
 
 # Mirror Alignment
 
