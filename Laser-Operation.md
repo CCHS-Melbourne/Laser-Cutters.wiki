@@ -21,7 +21,8 @@
 # Moving the Laser Head
 
 While not in the menu, the head can be controlled using the arrow buttons. Hit Esc on the control panel to exit the menu.
-[Console](https://raw.githubusercontent.com/CCHS-Melbourne/Laser-Cutters/master/WikiImages/Console.jpg)
+
+![Console](https://raw.githubusercontent.com/CCHS-Melbourne/Laser-Cutters/master/WikiImages/Console.jpg)
 
 # Raising and lowering the bed
 
