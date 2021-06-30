@@ -44,6 +44,8 @@ Set the focal depth.
 
 # Setting the focal depth
 
+Make sure the end of the nozzle is set higher than the trigger point of the Z-height sensor switch.
+
 Place a flat hard surface between the bed and the Z-height sensor switch.
 
 [Run the Auto Focus procedure.](https://github.com/CCHS-Melbourne/LaserCutter/wiki/Laser-Operation#auto-focus)
