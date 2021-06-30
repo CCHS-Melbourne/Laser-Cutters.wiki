@@ -1,3 +1,8 @@
+Lenses and mirrors require semi-regular cleaning to keep the optics performing at optimal levels. Over time, oils on the lens will get baked on, permanently damaging the lens. Here at CCHS we clean the lens once a month.
+
+![Particulate matter on focusing lens](https://github.com/CCHS-Melbourne/LaserCutter/blob/master/WikiImages/Big%20Laser%20Lens.jpg?raw=true)
+This image shows the buildup of particulate matter on the lens and [in the barrel](https://github.com/CCHS-Melbourne/LaserCutter/blob/master/WikiImages/Barrel%20Particulate.jpg) after only 8 weeks of use. This period included some, but not a significant amount of plywood cutting. Clean the lens at regular intervals, especially if a lot of fibrous materials are being cut.
+
 # Cleaning the Lens
 
 Move the laser head to an easy to reach position somewhere in the middle of the bed.
