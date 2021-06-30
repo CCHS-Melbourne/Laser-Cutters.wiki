@@ -6,6 +6,8 @@ For etching functions, all laser cutting toolchain software at the space support
 
 While LightBurn can import vector file formats, it will not honour layers set by the software used to create the files. It will, however, create different layers based on the colour of the lines in your file. If your cut requires multiple layers, colour your lines accordingly.
 
+***
+
 # Tolerances
 
 The consistency and repeatability of the laser cutter is around 0.01 mm, however, achieving dimensional precision is dependant on a number of variables that affect the kerf. 
@@ -25,7 +27,8 @@ Thicker acrylic (10mm) has an unusual behaviour where the slow cut results in th
 Plastics, in general, are significantly dimensionally affected by heat. Over the course of 5 minutes after a cut, part dimensions will change.
     
 The laser-cut edge of 3mm birch LaserPly tends to become sticky with resin/glue while it is still warm. Bearings can be pressed into a tightly toleranced hole in the first minutes after cutting that will become difficult to remove after the glue/resin rehardens. Likewise, parts that slot together tightly can become difficult to separate. This has proved to be a useful feature.
- 
+
+***
 
 # New materials and the Material Library
 
@@ -45,6 +48,7 @@ We do this work so you don't have to. It helps to keep the laser cutting in good
 
 *Eventually these tests will be migrated to LightBurn, but not as of the writing of this document.
 
+*** 
 
 # Pulse Lines and Drag Lines
 
@@ -54,6 +58,8 @@ Drag lines are a different phenomena occurring at the lower edge of a cut of thi
 Both pulse lines and drag lines are contributors to the variability of the kerf width.
 
 There is a setting in the controller firmware to change the frequency of the laser. This is likely to impact the appearance of pulse lines, though is likely to also impact other material library variables which have been carefully set. The internet suggests that higher pulse frequencies can affect the life of the laser. With all this considered, we err on the side of reliability.
+
+***
 
 # Fire
 
@@ -76,6 +82,8 @@ Recommendation: Use the material library cut settings. We put work into determin
 Cause: Cutting acrylic on a bed covered with residue from cutting plywood.
 
 Recommendation: Clean the bed semi-regularly. Try to keep plywood cuts to the right side of the bed to allow the left to be typically safer for cutting acrylic. Note: This is thought to occur when of the gasses which come off the acrylic are exposed to the resins on the bed which get heated by the beam. It is the gas that ignites, that then can lead to the acrylic or backing material also igniting. This can also be minimised by cutting acrylic directly on the bed, though this is known to mark the underside of the material.
+
+***
 
 # Materials
 
