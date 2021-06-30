@@ -10,7 +10,7 @@
 # Off procedure
 
 * Turn off the fan.
-* Home the machine: Return the head to the far back-right of the cut bed and set the origin there.
+* Home the machine: Return the head to the far back-right of the cut bed **and set the origin there**.
 * Turn off the laser cutter using the emergency stop button.
 * Clear the cut bed of any materials and debris.
 * Close the door.
