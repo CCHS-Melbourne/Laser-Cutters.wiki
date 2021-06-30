@@ -162,7 +162,7 @@ The Big laser's exhaust should only be run while a cutting procedure is being pe
   
 # Coolant System
 
-**!!!** Firing a laser without a coolant system running can significantly reduce the life span of the tube. The water chiller has a switch that should always be left on, it is tied to the power of the laser cutter and will turn on and off with it. More info about the coolant system is provided on the page for the [Big Laser](https://github.com/CCHS-Melbourne/Laser-Cutters/wiki/Big-Laser#coolant-system).
+**!!!** Firing a laser without a coolant system running can significantly reduce the life span of the tube. The water chiller has a switch that should always be left in the on position - the unit is tied to the power of the laser cutter and will turn on and off with it. More info about the coolant system is provided on the page for the [Big Laser](https://github.com/CCHS-Melbourne/Laser-Cutters/wiki/Big-Laser#coolant-system).
 
 # Mirror Alignment
 
