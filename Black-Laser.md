@@ -7,6 +7,8 @@
 * Firmware: GRBL
 * Software: CamBam > Pronterface
 
+***
+
 # On Procedure
 
 1. Check power cables to Laser Cutter, Air Compressor and Chiller unit are securely plugged in and
@@ -34,6 +36,8 @@ the Error Messages reference section below and rectify as needed
 5. Ensure all material has been removed from the cutting bed and that you are leaving the
 machine in a clean state ready for the next person to use
 6. If not using the Cutter again, shut down the laptop and close its lid
+
+***
 
 ## LCD Error Messages
 
