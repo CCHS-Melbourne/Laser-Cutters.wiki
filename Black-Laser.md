@@ -148,6 +148,8 @@ Laser Tube: Sealed CO2 40 watts max
 * Various switches and wiring upgrades / modifications
 * Other components (stepper motors, mechanical parts) remain OEM
 
+***
+
 # Turnkey K40 Laser Arduino + Ramps Firmware
 
 An example of this firmware in action: https://www.youtube.com/watch?v=6DKSxDIkqoA
