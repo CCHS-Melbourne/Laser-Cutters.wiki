@@ -4,11 +4,11 @@ When aligning mirrors, always place a material which the laser cannot burn throu
 
 If the target is placed over the mirror on a 45° angle, you will need to take refraction into account as the beam reflects off the back side of the mirror. In the case of the mirrors at the space, you should aim to have the beam striking a few millimeters to the right of center (from here on we'll just call this 'center' to keep things simple).
 
-### Align The Tube:
+### Align the tube
 
 Align the laser tube to strike the center of the rear mirror by adjusting the laser mounts.
 
-### First Mirror:
+### First mirror
 
 Place a target on the second mirror.
 
@@ -18,15 +18,15 @@ After each adjustment, fire the laser on the second mirror target in near and fa
 
 If the stirkes hit in the same position in near and far locations but they are not in the center, you will need to adjust either the tube position up/down if the strike is low/high, or the first mirror lateral position if the strike is left/right of center. You may need to realign the first mirror several times in a back and forth process to complete this step.
 
-### Second Mirror
+### Second mirror
 
 Once the strike is centred on the second mirror in near and far positions, follow the same process to align the second mirror to the third mirror opening in both near and far positions on the X axis. If you have correctly aligned the second mirror, it shouldn't matter where on the Y axis you do this test, however you will need to check that the laser strikes the same position at all 4 corners of the bed to complete this step.
 
 If once aligned the strike is not in the center of the opening, you may need to either adjust the second mirror position and then realign the second mirror again, or adjust the laser head vertical position.
 
-### Third Mirror
+### Third mirror
 
-The aim of this step is to make the laser passes through the center of the lens. Move the bed to the upmost position and pulse the laser to see where it strikes. The lens directs the beam toward the center, but not completely. Before removing the lens barrel from the head, make sure that you have a gauge of the distance that the tip is from the bed so that you can return it afterward to the same height.
+The aim of this step is to make the laser passes through the center of the lens. Move the bed to the upmost position and pulse the laser to see where it strikes a piece of card. The lens directs the beam _toward_ the center, but not completely. Before removing the lens barrel from the head, make sure that you have a gauge of the distance that the tip is from the bed so that you can return it afterward to the same height.
 
 With the barrel off, adjust the mirror so that the strike is in the same position where it was with the barrel and lens in place. Replace the barrel to the correct height and repeat the process. The second time the difference should be very small if there is any at all.
 
