@@ -55,6 +55,8 @@ Cotton fabric
 
 EVA foam (May smell. Please be courteous.) [(MSDS)](http://www.hoehnplastics.com/pdf/sds-101-ethylene-vinyl-acetate.pdf)
 
+Glass - It is possible to etch the surface of glass [(MSDS)](https://www.andrewpearsonglass.com/files/resources/new-msds-glass1.pdf)
+
 Paper / cardboard
 
 Polypropylene (PP) - Sheets <1mm cut well [(MSDS)](https://www.acplasticsinc.com/techsheets/Polypropylene_MSDS.pdf)
