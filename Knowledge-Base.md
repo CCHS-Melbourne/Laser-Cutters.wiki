@@ -1,6 +1,6 @@
 # File preparation
 
-## File Formats
+## File formats
 
 LightBurn supports **DXF, SVG, AI** and **PDF** vector file formats. For universal compatibility, **DXF** is the preferred format.
 
@@ -60,11 +60,11 @@ There are software tools that create boxes with interleaving tabs that connect t
 
 ***
 
-# New materials and the Material Library
+# New materials and the material library
 
 Check the [Materials List](https://github.com/CCHS-Melbourne/Laser-Cutters/wiki/Materials-List) for a complete list of materials currently considered safe to cut.
 
-Bad cut setting can result in a poor quality of cut, damage to the machine, produce unnecessary additional smoke and residues that require additional maintenance - and as always - a high potential for fire. Some materials cut fantastically well but only when you get it right. Other materials are more forgiving but still have good and bad settings or setting that have different qualities. This is why we like to get scientific about new materials.
+Bad cut settings can result in a poor quality of cut, damage to the machine, produce unnecessary additional smoke and residues that require additional maintenance - and as always - a high potential for fire. Some materials cut fantastically well but only when you get it right. Other materials are more forgiving but still have good and bad settings or setting that have different qualities. This is why we like to get scientific about new materials.
 
 If someone wants to cut a new material (or a new thickness of a known material), first we determine that the material is safe to cut by checking Product Safety Datasheets. Typically you will find your answer in the materials chemical composition or in the fire safety portion of the datasheet which will contain a 'decomposition products' section - this is typically the most relevant information. If it is safe, we do a series of test grids to determine optimal cut settings for that material.
 
