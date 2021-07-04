@@ -22,15 +22,15 @@ Closed polygons also affect the cut order of parts. Normally the settings are co
 
 ### Overlapping lines
 
-Although there is a setting to remove overlapping lines, this isn't always applied correctly. It is best practice to keep your drawings neat and without overlapping lines. This will prevent the laser cutter from cutting the same line twice, also it will prevent potential issues with inside and outside shape determination.
+Although there is a setting to remove overlapping lines (lines on top of each other and taking the same path), this isn't always applied correctly. It is best practice to keep your drawings neat and without overlapping lines. This will prevent the laser cutter from cutting the same line twice, also it will prevent potential issues with inside and outside shape determination.
 
 ### SVG
 
-Somewhat common with SVG files is an issue where the output size of the design is not what is expected. It is helpful to draw a rectangle of known size that fully encloses your design (eg. 300mm x 300mm) which you can used to check that the dimensions after importing are correct. If the imported size is not correct, your design can be grouped with that rectangle and resized back to the correct size. The issue is related to the DPI settings of the drawing package used. Try using 96DPI in your document settings, but if all else fails, the rectangle trick above works.
+Somewhat common with SVG files is an issue where the output dimenstion of the design is not what is expected. It is helpful to draw a rectangle of known dimensions that fully encloses your design (eg. 300mm x 300mm) which you can use to check that the dimensions after importing are correct. If the imported size is not correct, your design can be grouped with that rectangle and resized back to the correct size. The issue is related to the DPI settings of the drawing package used. Try using 96DPI in your document settings, but if all else fails, the rectangle trick works well.
 
 ### Illustrator (AI)
 
-While we mentioned that DXF is preferred and Illustrator is capable of exporting to DXF, don't. The resultant exported DXFs from Illustrator aren't always standard. Lightburn can import AI files, try that first before getting creative.
+While we mentioned that DXF is preferred and Illustrator is capable of exporting to DXF, don't. The resultant exported DXFs from Illustrator don't always work without issue. Lightburn can import AI files, try that first before exporting to other formats.
 
 ***
 
