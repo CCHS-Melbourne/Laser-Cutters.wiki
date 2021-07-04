@@ -12,6 +12,14 @@ While LightBurn can import vector file formats, it will not honour layers set by
 
 ### Closed polygons
 
+In order to get very accurate results, the material library setting include kerf offsets. However, the software can only apply them correctly if your shapes are properly closed (no gaps between segments). Otherwise, the program can't determine which side of the line is the part and which is the waste.
+
+Closed polygons also affect the cut order of parts. Normally the settings are configured so that inside shapes get cut before outside shapes. This is especially important when cutting materials spaced off the bed. If your shapes aren't closed, this setting cannot be applied correctly because if a line is not closed, it can be considered neither an inside nor outside shape.
+
+### Overlapping lines
+
+Although there is a setting to remove overlapping lines, this isn't always applied correctly. It is best practice to keep your drawings neat and without overlapping lines. This will prevent the laser cutter from cutting the same line twice, also it will prevent potential issues with inside and outside shape determination.
+
 ### SVG
 
 Somewhat common with SVG files is an issue where the output size of the design is not what is expected. It is helpful to draw a rectangle of known size that fully encloses your design (eg. 300mm x 300mm) which you can used to check that the dimensions after importing are correct. If the imported size is not correct, your design can be grouped with that rectangle and resized back to the correct size. The issue is related to the DPI settings of the drawing package used. Try using 96DPI in your document settings, but if all else fails, the rectangle trick above works.
