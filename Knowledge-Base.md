@@ -6,6 +6,10 @@ For etching functions, all laser cutting toolchain software at the space support
 
 While LightBurn can import vector file formats, it will not honour layers set by the software used to create the files. It will, however, create different layers based on the colour of the lines in your file. If your cut requires multiple layers, colour your lines accordingly.
 
+## SVG
+
+Somewhat common with SVG files is an issue where the output size of the design is not what is expected. It is helpful to draw a rectangle of known size around your design (eg. 300mm x 300mm) which you can use to check that your dimensions are correct. If not, your design can be grouped with the rectangle and resized back to the correct size.
+
 ***
 
 # Tolerances
