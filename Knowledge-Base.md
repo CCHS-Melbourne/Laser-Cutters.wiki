@@ -1,4 +1,6 @@
-# File Formats
+# File Preparation
+
+## File Formats
 
 LightBurn supports **DXF, SVG, AI** and **PDF** vector file formats. For universal compatibility, **DXF** is the preferred format.
 
@@ -8,9 +10,11 @@ For etching functions, all laser cutting toolchain software at the space support
 
 While LightBurn can import vector file formats, it will not honour layers set by the software used to create the files. It will, however, create different layers based on the colour of the lines in your file. If your cut requires multiple layers, colour your lines accordingly.
 
+### Closed polygons
+
 ### SVG
 
-Somewhat common with SVG files is an issue where the output size of the design is not what is expected. It is helpful to draw a rectangle of known size that fully encloses your design (eg. 300mm x 300mm) which you can used to check that your dimensions are correct. If the imported size is not correct, your design can be grouped with that rectangle and resized back to the correct size. The issue is related to the DPI settings of the drawing package used. Try using 96DPI in your document settings, but if all else fails, the rectangle trick above works.
+Somewhat common with SVG files is an issue where the output size of the design is not what is expected. It is helpful to draw a rectangle of known size that fully encloses your design (eg. 300mm x 300mm) which you can used to check that the dimensions after importing are correct. If the imported size is not correct, your design can be grouped with that rectangle and resized back to the correct size. The issue is related to the DPI settings of the drawing package used. Try using 96DPI in your document settings, but if all else fails, the rectangle trick above works.
 
 ***
 
