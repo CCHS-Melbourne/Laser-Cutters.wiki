@@ -8,7 +8,7 @@ While LightBurn can import vector file formats, it will not honour layers set by
 
 ### SVG
 
-Somewhat common with SVG files is an issue where the output size of the design is not what is expected. It is helpful to draw a rectangle of known size around your design (eg. 300mm x 300mm) which you can use to check that your dimensions are correct. If not, your design can be grouped with the rectangle and resized back to the correct size.
+Somewhat common with SVG files is an issue where the output size of the design is not what is expected. It is helpful to draw a rectangle of known size that fully encloses your design (eg. 300mm x 300mm) which you can used to check that your dimensions are correct. If the imported size is not correct, your design can be grouped with that rectangle and resized back to the correct size. The issue is related to the DPI settings of the drawing package used. Try using 96DPI in your document settings, but if all else fails, the rectangle trick above works.
 
 ***
 
