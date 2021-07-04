@@ -46,6 +46,10 @@ Plastics, in general, are significantly dimensionally affected by heat. Over the
     
 The laser-cut edge of 3mm birch LaserPly tends to become sticky with resin/glue while it is still warm. Bearings can be pressed into a tightly toleranced hole in the first minutes after cutting that will become difficult to remove after the glue/resin rehardens. Likewise, parts that slot together tightly can become difficult to separate. This has proved to be a useful feature.
 
+### Box creation tools
+
+There are software tools that create boxes with interleaving tabs that connect the sides. However, these tools often nest parts in a way that doesn't allow for the correct application of kerf offsets. This will result in sloppy tolerances between your parts.
+
 ***
 
 # New materials and the Material Library
