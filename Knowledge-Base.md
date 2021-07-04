@@ -28,6 +28,10 @@ Although there is a setting to remove overlapping lines, this isn't always appli
 
 Somewhat common with SVG files is an issue where the output size of the design is not what is expected. It is helpful to draw a rectangle of known size that fully encloses your design (eg. 300mm x 300mm) which you can used to check that the dimensions after importing are correct. If the imported size is not correct, your design can be grouped with that rectangle and resized back to the correct size. The issue is related to the DPI settings of the drawing package used. Try using 96DPI in your document settings, but if all else fails, the rectangle trick above works.
 
+### Illustrator (AI)
+
+While we mentioned that DXF is preferred and Illustrator is capable of exporting to DXF, don't. The resultant exported DXFs from Illustrator aren't always standard. Lightburn can import AI files, try that first before getting creative.
+
 ***
 
 # Tolerances
