@@ -78,6 +78,12 @@ We do this work so you don't have to. It helps to keep the laser cutting in good
 
 *Eventually these tests will be migrated to LightBurn, but not as of the writing of this document.
 
+### But I still think that more power is more good
+
+It's a common misconception to think that if a cut isn't making it all the way through, that increasing the power level will fix that. This is usually not the case, or at least, it's not as simple as that. What we've found through many experiments is that there is an optimal power setting for each material, and in order to cut thicker, you cut slower.
+
+The primary consideration here is fire. Optimally, the laser will completely ablate the material as it passes, but as your material gets hotter, it will produce more flame and particulate that blocks the path of the laser. Not only will the cut be less clean, it will also cut less deep AND significantly increase the chance of ignition. Trust in the material library settings, and if you're still having a problem, ask someone.
+
 *** 
 
 # Pulse Lines and Drag Lines
