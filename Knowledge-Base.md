@@ -10,6 +10,10 @@ For etching functions, all laser cutting toolchain software at the space support
 
 While LightBurn can import vector file formats, it will not honour layers set by the software used to create the files. It will, however, create different layers based on the colour of the lines in your file. If your cut requires multiple layers, colour your lines accordingly.
 
+### Fonts
+
+if your design uses fonts that we don't have, Lightburn will import it as Arial. Convert your text to curves before exporting to avoid this. (Use **explode text** (TXTEXP) in AutoCAD).
+
 ### Closed polygons
 
 In order to get [very accurate results](https://github.com/CCHS-Melbourne/Laser-Cutters/wiki/Knowledge-Base#tolerances), the material library settings include kerf offsets for most materials. However, the software can only apply them correctly if your shapes are properly closed (no gaps between segments). Otherwise, the program can't determine which side of the line is the part and which is the waste.
