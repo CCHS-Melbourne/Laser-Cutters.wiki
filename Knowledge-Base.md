@@ -1,4 +1,4 @@
-# File Preparation
+# File preparation
 
 ## File Formats
 
