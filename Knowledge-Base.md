@@ -12,7 +12,7 @@ While LightBurn can import vector file formats, it will not honour layers set by
 
 ### Closed polygons
 
-In order to get very accurate results, the material library setting include kerf offsets. However, the software can only apply them correctly if your shapes are properly closed (no gaps between segments). Otherwise, the program can't determine which side of the line is the part and which is the waste.
+In order to get [very accurate results](https://github.com/CCHS-Melbourne/Laser-Cutters/wiki/Knowledge-Base#tolerances), the material library settings include kerf offsets for most materials. However, the software can only apply them correctly if your shapes are properly closed (no gaps between segments). Otherwise, the program can't determine which side of the line is the part and which is the waste.
 
 Closed polygons also affect the cut order of parts. Normally the settings are configured so that inside shapes get cut before outside shapes. This is especially important when cutting materials spaced off the bed. If your shapes aren't closed, this setting cannot be applied correctly because if a line is not closed, it can be considered neither an inside nor outside shape.
 
