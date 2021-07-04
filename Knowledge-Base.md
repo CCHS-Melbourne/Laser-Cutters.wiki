@@ -40,9 +40,9 @@ The consistency and repeatability of the laser cutter is around 0.01 mm, however
 
 The kerf width is dependant on a number of factors including material type, thickness, speed of cut, air-assist pressure, and lens focal depth. Material type and thickness are the dominant factors. Pulse lines and drag lines both contribute to the variability of the kerf. It is typically around the 0.15-0.25mm width for materials we cut at the space.
 
-In order to account for the width of the cut, a kerf offset needs to be applied to move the path of the beam slightly to the waste side of the cut. This is important if you want to control the tightness of the fit between parts.
+In order to account for the width of the cut, a kerf offset needs to be applied to move the path of the beam to the waste side of the cut. This is important if you want to control the tightness of the fit between parts.
 
-The LightBurn material library has a Kerf Offset variable and values have been set for every material in the library. Some of these offset values have been rigorously tested to provide a tight fit with known stock material, others are estimated and are a good starting point.
+The LightBurn material library has a **Kerf Offset** variable and values have been set for every material in the library. Some of these offset values have been rigorously tested to provide a tight fit with known stock material, others are estimated and are a good starting point.
 
 In order for LightBurn to correctly apply kerf offsets, it is necessary that all of your shapes are closed loops, otherwise, LightBurn cannot determine the difference between an internal or external cut, thus does not know which side is waste.
 
@@ -50,7 +50,7 @@ In order for LightBurn to correctly apply kerf offsets, it is necessary that all
 
 Thicker acrylic (10mm) has an unusual behaviour where the slow cut results in the material softening and potentially remelting together after the beam has passed. In this case, the kerf can go down to 0 at the bottom edge. You may need to apply pressure to remove your piece from the stock.
 
-Plastics, in general, are significantly dimensionally affected by heat. Over the course of 5 minutes after a cut, part dimensions will change.
+Plastics, in general, are significantly dimensionally affected by heat. Part dimensions will change as the part cools.
     
 The laser-cut edge of 3mm birch LaserPly tends to become sticky with resin/glue while it is still warm. Bearings can be pressed into a tightly toleranced hole in the first minutes after cutting that will become difficult to remove after the glue/resin rehardens. Likewise, parts that slot together tightly can become difficult to separate. This has proved to be a useful feature.
 
@@ -64,9 +64,9 @@ There are software tools that create boxes with interleaving tabs that connect t
 
 Check the [Materials List](https://github.com/CCHS-Melbourne/Laser-Cutters/wiki/Materials-List) for a complete list of materials currently considered safe to cut.
 
-Bad cut settings can result in a poor quality of cut, damage to the machine, produce unnecessary additional smoke and residues that require additional maintenance - and as always - a high potential for fire. Some materials cut fantastically well but only when you get it right. Other materials are more forgiving but still have good and bad settings or setting that have different qualities. This is why we like to get scientific about new materials.
+Bad cut settings can result in a poor quality of cut, damage to the machine, produce unnecessary additional smoke and residues that require additional maintenance - and as always - a high potential for fire. Some materials cut fantastically well but only when you get it right. Other materials are more forgiving but still have good and bad settings or settings that have different qualities. This is why we like to get scientific about new materials.
 
-If someone wants to cut a new material (or a new thickness of a known material), first we determine that the material is safe to cut by checking Product Safety Datasheets. Typically you will find your answer in the materials chemical composition or in the fire safety portion of the datasheet which will contain a 'decomposition products' section - this is typically the most relevant information. If it is safe, we do a series of test grids to determine optimal cut settings for that material.
+If someone wants to cut a new material (or a new thickness of a known material), first we determine that the material is safe to cut by checking Material Safety Datasheets (MSDS). Typically you will find your answer in the materials chemical composition or in the fire safety portion of the datasheet which will contain a 'decomposition products' section - this is typically the most relevant information. If it is safe, we do a series of test grids to determine optimal cut settings for that material.
 
 Test grids were set up in RD Works*, and are located in the Laser Diagnostics folder on the desktop. Each test contains only 18 variations of speed and power due to the limitations of RD Works. First, a broad estimate of the expected power and speed for the material is made, and an appropriate test grid selected. Multiple test grids may need to be run to find the optimal setting. 
 
