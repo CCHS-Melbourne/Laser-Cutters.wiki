@@ -28,7 +28,7 @@ If once aligned the strike is not in the center of the opening, you may need to 
 
 The aim of this step is to make the laser pass through the center of the lens. Place some card on the bed and fix it so it can't move about. Set the [focal depth](https://github.com/CCHS-Melbourne/Laser-Cutters/wiki/Laser-Operation#auto-focus) and pulse the laser to see where it strikes a piece of card. The lens directs the beam _toward_ the center, but not completely. 
 
-Lower the bed and remove the barrel. You can leave the bed low as the increased distance should improve accuracy. Pulse the laser to see where it strikes the card. Adjust the third mirror until it strikes the same location on the card as when the barrel and lens were still attached.
+Lower the bed and remove the barrel. You can leave the bed low - the increased distance should improve accuracy. Pulse the laser to see where it strikes the card. Adjust the third mirror until it strikes the same location on the card as when the barrel and lens were still attached.
 
 Replace the barrel, autofocus, then repeat the process. The second time the difference should be very small if there is any at all.
 
