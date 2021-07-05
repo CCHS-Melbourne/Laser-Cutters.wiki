@@ -24,9 +24,15 @@ Closed polygons also affect the cut order of parts. Normally the settings are co
 
 Although there is a setting to remove overlapping lines (duplicate lines), this isn't always applied correctly. It is best practice to keep your drawings neat and without overlapping lines. This will prevent the laser cutter from cutting the same line twice, also it will prevent potential issues with inside and outside shape determination.
 
+### Scaling errors
+
+Sometimes imported designs may be the wrong size. It is helpful to draw a rectangle of known dimensions that fully encloses your design (eg. 300mm x 300mm) with your design software which you can use to check that dimensions - after import into LightBurn - are correct. If the imported size is not correct, your design can be grouped with that rectangle and resized back to the correct size.
+
+This issue can be caused by a DPI setting problem in SVGs, or if your software has inadvertently used imperial units (or any non-metric unit).
+
 ### SVG
 
-Somewhat common with SVG files is an issue where the output dimensions of a design are not what is expected. It is helpful to draw a rectangle of known dimensions that fully encloses your design (eg. 300mm x 300mm) which you can use to check that dimensions, after import, are correct. If the imported size is not correct, your design can be grouped with that rectangle and resized back to the correct size. The issue is related to the DPI settings of the drawing package used. Try using 96DPI in your document settings, but if all else fails, the rectangle trick works well.
+Somewhat common with SVG files is an issue where the output dimensions of a design are not correct. This issue is related to the DPI settings of the drawing package used. Try using 96DPI in your document settings, but if all else fails, use the rectangle trick explained in the Scaling errors section.
 
 ### Illustrator (AI)
 
