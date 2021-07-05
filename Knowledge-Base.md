@@ -22,7 +22,7 @@ Closed polygons also affect the cut order of parts. Normally the settings are co
 
 ### Overlapping lines
 
-Although there is a setting to remove overlapping lines (lines on top of each other and taking the same path), this isn't always applied correctly. It is best practice to keep your drawings neat and without overlapping lines. This will prevent the laser cutter from cutting the same line twice, also it will prevent potential issues with inside and outside shape determination.
+Although there is a setting to remove overlapping lines (duplicate lines), this isn't always applied correctly. It is best practice to keep your drawings neat and without overlapping lines. This will prevent the laser cutter from cutting the same line twice, also it will prevent potential issues with inside and outside shape determination.
 
 ### SVG
 
