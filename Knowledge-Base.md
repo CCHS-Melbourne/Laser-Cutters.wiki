@@ -18,7 +18,7 @@ if your design uses fonts that we don't have, Lightburn will import it as Arial.
 
 In order to get [very accurate results](https://github.com/CCHS-Melbourne/Laser-Cutters/wiki/Knowledge-Base#tolerances), the material library settings include kerf offsets for most materials. However, the software can only apply them correctly if your shapes are properly closed (no gaps between segments). Otherwise, the program can't determine which side of the line is the part and which is the waste.
 
-Closed polygons also affect the cut order of parts. Normally the settings are configured so that inside shapes get cut before outside shapes. This is especially important when cutting materials spaced off the bed. If your shapes aren't closed, this setting cannot be applied correctly because if a line is not closed, it can be considered neither an inside nor outside shape.
+Closed polygons also affect the cut order of parts. Normally the settings are configured so that inside shapes are cut before outside shapes. This is especially important when cutting materials spaced off the bed. If your shapes aren't closed, this setting cannot be applied correctly because if a line is not closed, it can be considered neither an inside nor outside shape.
 
 ### Overlapping lines
 
@@ -26,7 +26,7 @@ Although there is a setting to remove overlapping lines (duplicate lines), this 
 
 ### SVG
 
-Somewhat common with SVG files is an issue where the output dimenstion of the design is not what is expected. It is helpful to draw a rectangle of known dimensions that fully encloses your design (eg. 300mm x 300mm) which you can use to check that the dimensions after importing are correct. If the imported size is not correct, your design can be grouped with that rectangle and resized back to the correct size. The issue is related to the DPI settings of the drawing package used. Try using 96DPI in your document settings, but if all else fails, the rectangle trick works well.
+Somewhat common with SVG files is an issue where the output dimensions of a design are not what is expected. It is helpful to draw a rectangle of known dimensions that fully encloses your design (eg. 300mm x 300mm) which you can use to check that dimensions, after import, are correct. If the imported size is not correct, your design can be grouped with that rectangle and resized back to the correct size. The issue is related to the DPI settings of the drawing package used. Try using 96DPI in your document settings, but if all else fails, the rectangle trick works well.
 
 ### Illustrator (AI)
 
@@ -44,7 +44,7 @@ In order to account for the width of the cut, a kerf offset needs to be applied 
 
 The LightBurn material library has a **Kerf Offset** variable and values have been set for every material in the library. Some of these offset values have been rigorously tested to provide a tight fit with known stock material, others are estimated and are a good starting point.
 
-In order for LightBurn to correctly apply kerf offsets, it is necessary that all of your shapes are closed loops, otherwise, LightBurn cannot determine the difference between an internal or external cut, thus does not know which side is waste.
+In order for the software to correctly apply kerf offsets, it is necessary that all of your shapes are closed loops, otherwise, the software cannot determine the difference between an internal or external cut, thus does not know which side is waste.
 
 ### Related observations
 
