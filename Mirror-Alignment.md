@@ -4,11 +4,11 @@ When aligning mirrors, always place a material which the laser cannot burn throu
 
 If the target is placed over the mirror on a 45° angle, you will need to take refraction into account as the beam reflects off the back side of the mirror. In the case of the mirrors at the space, you should aim to have the beam striking a few millimeters to the right of center (from here on we'll just call this 'center' to keep things simple).
 
-### Align the tube
+## Align the tube
 
 Align the laser tube to strike the center of the rear mirror by adjusting the laser mounts.
 
-### First mirror
+## First mirror
 
 Place a target on the second mirror.
 
@@ -18,13 +18,13 @@ After each adjustment, fire the laser on the second mirror target in near and fa
 
 If the stirkes hit in the same position in near and far locations but they are not in the center, you will need to adjust either the tube position up/down if the strike is low/high, or the first mirror lateral position if the strike is left/right of center. You may need to realign the first mirror several times in a back and forth process to complete this step.
 
-### Second mirror
+## Second mirror
 
 Once the strike is centred on the second mirror in near and far positions, follow the same process to align the second mirror to the third mirror opening in both near and far positions on the X axis. If you have correctly aligned the second mirror, it shouldn't matter where on the Y axis you do this test, however you will need to check that the laser strikes the same position at all 4 corners of the bed to complete this step.
 
 If once aligned the strike is not in the center of the opening, you may need to either adjust the second mirror position and then realign the second mirror again, or adjust the laser head vertical position.
 
-### Third mirror
+## Third mirror
 
 The aim of this step is to make the laser pass through the center of the lens. Place some card on the bed and fix it so it can't move about. Set the [focal depth](https://github.com/CCHS-Melbourne/Laser-Cutters/wiki/Laser-Operation#auto-focus) and pulse the laser to see where it strikes a piece of card. The lens directs the beam _toward_ the center, but not completely. 
 
@@ -32,6 +32,6 @@ Lower the bed and remove the barrel. You can leave the bed low - the increased d
 
 Replace the barrel, autofocus, then repeat the process. The second time the difference should be very small if there is any at all.
 
-### Congratulations
+## Congratulations
 
 After completing this process you will now become obsessive about preventing all users of the laser cutters from touching the mirrors. This is why you were told not to touch the mirrors.
