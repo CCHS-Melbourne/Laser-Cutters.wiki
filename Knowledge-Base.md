@@ -14,15 +14,15 @@ While LightBurn can import vector file formats, it will not honour layers set by
 
 if your design uses fonts that we don't have, Lightburn will default to Arial. Convert your text to curves before exporting to avoid this. (Use **explode text** (TXTEXP) in AutoCAD).
 
+### Overlapping lines
+
+Although there is a setting to remove overlapping lines (duplicate lines), this isn't always applied correctly. It is best practice to keep your drawings neat and without overlapping lines. This will prevent the laser cutter from cutting the same line twice, also it will prevent potential issues with inside and outside shape determination.
+
 ### Closed polygons
 
 In order to get [very accurate results](https://github.com/CCHS-Melbourne/Laser-Cutters/wiki/Knowledge-Base#tolerances), the material library settings include kerf offsets for most materials. However, the software can only apply them correctly if your shapes are properly closed (no gaps between segments). Otherwise, the program can't determine which side of the line is the part and which is the waste.
 
 Closed polygons also affect the cut order of parts. Normally the settings are configured so that inside shapes are cut before outside shapes. This is especially important when cutting materials spaced off the bed. If your shapes aren't closed, this setting cannot be applied correctly because if a line is not closed, it can be considered neither an inside nor outside shape.
-
-### Overlapping lines
-
-Although there is a setting to remove overlapping lines (duplicate lines), this isn't always applied correctly. It is best practice to keep your drawings neat and without overlapping lines. This will prevent the laser cutter from cutting the same line twice, also it will prevent potential issues with inside and outside shape determination.
 
 ### Scaling errors
 
