@@ -32,7 +32,7 @@ This issue can be caused by a DPI setting problem in SVGs, or if your software h
 
 ### SVG
 
-Somewhat common with SVG files is an issue where the output dimensions of a design are not correct. This issue is related to the DPI settings of the drawing package used. Try using 96DPI in your document settings, but if all else fails, use the rectangle trick explained in the Scaling errors section.
+SVGs are somewhat prone to scaling errors. This issue is related to the DPI settings of the drawing package used. Try using 96DPI in your document settings before saving/exporting, but if all else fails, use the rectangle trick explained in the Scaling errors section.
 
 ### Illustrator (AI)
 
