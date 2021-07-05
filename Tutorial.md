@@ -10,15 +10,13 @@
 
 Import your **DXF, AI, SVG, or PDF** vector file using either the **'Import'** button toward the left of the top toolbar or from the file menu. All the lines and shapes in your file will be grouped into a single object. If you need to move things around or to place them on different layers you will first need to ungroup everything by right-clicking the selected object and choosing 'ungroup' or by using the menu option to do the same.
 
-
-
-### 2. Layers
+## 2. Layers
 
 LightBurn does not recognise the layers used by the software used to create the file. Instead, layers are created according to the colours used in your file. If everything in your file needs to be cut with the same setting, then everything can be on the same layer. If not, select the objects which need to be on their own layer and create a new layer for them by clicking on one of the colours in the lower left of the interface.
 
 ![Layer Bar](https://github.com/CCHS-Melbourne/LaserCutter/blob/master/WikiImages/LightBurn%20-%20Layers%2001.png?raw=true)
 
-### 3. Select settings from the material library.
+## 3. Select settings from the material library.
 
 ![Library](https://github.com/CCHS-Melbourne/LaserCutter/blob/master/WikiImages/LightBurn%20-%20Library.png?raw=true)
 
@@ -29,7 +27,7 @@ The library is accessible by clicking on the **Library** tab at the bottom of th
 Navigate through the tree to find the material and setting you wish to use and then - with the appropriate layer selected - click the **Assign to layer** button.
 
 
-### 4. Do you have a layer you'd like engraved?
+## 4. Do you have a layer you'd like engraved?
 
 Etch settings are also included in the material library. They can be found under the **No Thickness** section of the appropriate material.
 
@@ -37,7 +35,7 @@ For Vector etching, the function is the same as a cut setting but with lower pow
 
 For Fill etching, the laser head will pass back and forth over the material many times, line by line to create the image. This is very slow and typically we try to avoid using it.
 
-### 5. Optimize settings
+## 5. Optimize settings
 
 ![Optimize](https://github.com/CCHS-Melbourne/LaserCutter/blob/master/WikiImages/LightBurn%20-%20Laser%20-%20Optimize.png?raw=true)
 
@@ -47,13 +45,13 @@ Open the **Optimization Settings** menu and make sure that the **Remove overlapp
 
 Look through the cut order and priority setting and make sure that everything makes sense. You may need to re-order your layers by clicking on the layer, then pressing the up and down arrows to the right of the layers to re-order them.
 
-### 6. Preview
+## 6. Preview
 
 ![Preview](https://github.com/CCHS-Melbourne/LaserCutter/blob/master/WikiImages/LightBurn%20-%20Tool%20Bar%20-%20Preview.png?raw=true)
 
 Click the Preview button to open the preview window. In here you can check to see that everything cuts as expected and in a logical order.
 
-### 7. Place the material on the bed
+## 7. Place the material on the bed
 
 Materials such plywood and cardboard can be placed directly on the cut bed.
 
@@ -61,7 +59,7 @@ Acrylic can be marked on the underside when the laser reflects off the cut bed, 
 
 If you are cutting acrylic, remove the protective paper from both sides of the material to prevent potential fires. The plastic protective film can be left on, but it is advisable to remove it from the top surface if you have etch layers.
 
-### 8. Set the focal depth
+## 8. Set the focal depth
 
 Use the arrow buttons on [the machine's console](https://github.com/CCHS-Melbourne/LaserCutter/blob/master/WikiImages/Console.jpg?raw=true) to guide the head over your material.
 
@@ -71,33 +69,33 @@ Press the **Z/U** button, then navigate to the **Auto Focus** option. Make sure 
 
 ![Auto Focus](https://github.com/CCHS-Melbourne/LaserCutter/blob/master/WikiImages/Auto%20Focus.jpg?raw=true)
 
-### 9. Set the origin
+## 9. Set the origin
 
 The origin is the position from which the laser cutter will start its operation. This position can be set anywhere on the cut bed. 
 
 Use the arrow buttons on [the machine's console](https://github.com/CCHS-Melbourne/LaserCutter/blob/master/WikiImages/Console.jpg?raw=true) to guide the head around the bed. In LightBurn, the Origin is wherever the centre of the Green square is, typically this is in the top right corner of your part, though it can be changed easily by changing the Job Origin location in the **Laser** tab. Align the laser head appropriately over your material then press **Origin** on the machine console to set the origin where the head is.
 
-### 10. Send your job to the laser cutter
+## 10. Send your job to the laser cutter
 
 ![Send](https://github.com/CCHS-Melbourne/LaserCutter/blob/master/WikiImages/LightBurn%20-%20Laser%20-%20Send.png?raw=true)
 
 Send your job to the laser cutter by clicking the **Send** button on the right of the **Laser** tab. Make sure the laser cutter has first been turned on following the [On procedure](https://github.com/CCHS-Melbourne/LaserCutter/wiki/Laser-Operation#on-procedure). When prompted, save your file as the default option and overwrite the existing job.
 
-### 11. Check the frame
+## 11. Check the frame
 
 When the Frame button on the machine console is pressed, the head will trace a rectangle of the outer bounds of where the cut will take place. Use this to help determine that your material is correctly located and the cut will occur where you intend it to. This is especially useful for maximizing use of materials and scraps, or for determining that you pressed Origin correctly in step 9.
 
-### 12. Turn on the camera
+## 12. Turn on the camera
 
 ![Camera](https://github.com/CCHS-Melbourne/LaserCutter/blob/master/WikiImages/LightBurn%20-%20Camera.png?raw=true)
 
 From the **Camera Control** tab, select the USB camera from the drop-down menu. It takes a few seconds for the camera to initialize. Having the camera on screen while cutting will allow other people in the space more familiar with the machine to identify when [things are going wrong](https://github.com/CCHS-Melbourne/LaserCutter/blob/master/WikiImages/Fire.jpg?raw=true).
 
-### 13. Turn on the fan
+## 13. Turn on the fan
 
 **!!!** Not turning on the fan is the fastest way to destroy the optics in the laser cutter. Not only does the exhaust keep smoke and gasses away from the mirrors, but a compressor that keeps positive pressure and thus all gasses and smoke out of the laser head and away from the lens is also triggered by the fan switch. This airflow additionally serves to cool the lens. Never start an operation without the fan running.
 
-### 14. Press Start
+## 14. Press Start
 
 **! Before pressing start**, note that there's a known issue where sometimes the head will move to the first cut position, then the bed will raise (or lower) unexpectedly and will not stop. **Hit the E-STOP immediately** if this happens.
 
@@ -108,22 +106,22 @@ Press the **Start/Pause** button on the laser cutter to begin your cut. While it
 
 Keep an eye on your job to make sure that everything happens as expected. In case of fire, hit the emergency stop button immediately. There is a fire extinguisher on the wall a meter to the right of the machine if necessary.
 
-### 15. Wait 45 seconds
+## 15. Wait 45 seconds
 
 The lid may be opened as soon as the smoke clears for materials like cardboard and ply.
 
 If you've been cutting plastic of any kind, however, leave the exhaust fan on and the lid closed for 45 seconds after the cut has completed allowing for smoke and gasses to fully clear the chamber and prevent them from entering the space or your lungs. There should be a handy timer located nearby.
 
-### 17. Clean up after yourself
+## 16. Clean up after yourself
 
 Remove your parts and all debris and material from the cut bed. Keep the surface on top of the laser cutter clear. Delete all files left on the desktop of the computer. Anything left on the computer may be deleted without warning.
 
-### 18. Home the machine and set the origin there
+## 17. Home the machine and set the origin there
 
 ![Home](https://github.com/CCHS-Melbourne/LaserCutter/blob/master/WikiImages/LightBurn%20-%20Laser%20-%20Home.png?raw=true)
 
 Return the head to the back right of the cut bed **and set the origin there**. Background: Immediately after being turned on, the laser head will return to machine home (back right) then move very quickly to the last origin position. If the origin is not located at the back of the machine there is potential for the head to rapidly and unexpectedly move into the cut area. This could potentially harm the machine or the operator if the on-procedure is not followed correctly.
 
-### 19. Label and date your material
+## 18. Label and date your material
 
 If you've purchased a sheet of plywood or acrylic and wish to leave the remainder at the space, please label it with your name and the date (Month and year is enough).
