@@ -8,7 +8,7 @@
 
 ![Import](https://github.com/CCHS-Melbourne/LaserCutter/blob/master/WikiImages/LightBurn%20-%20Tool%20Bar%20-%20Import.png?raw=true)
 
-Import your **DXF, AI, SVG, or PDF** vector file using either the 'Import' button toward the left of the top toolbar or from the file menu. All the lines and shapes in your file will be grouped into a single object. If you need to move things around or to place them on different layers you will first need to ungroup everything by right-clicking the selected object and choosing 'ungroup' or by using the menu option to do the same.
+Import your **DXF, AI, SVG, or PDF** vector file using either the **'Import'** button toward the left of the top toolbar or from the file menu. All the lines and shapes in your file will be grouped into a single object. If you need to move things around or to place them on different layers you will first need to ungroup everything by right-clicking the selected object and choosing 'ungroup' or by using the menu option to do the same.
 
 
 
