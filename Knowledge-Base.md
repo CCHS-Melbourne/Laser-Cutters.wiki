@@ -26,9 +26,9 @@ Closed polygons also affect the cut order of parts. Normally the settings are co
 
 ### Scaling errors
 
-Sometimes imported designs may be the wrong size. It is helpful to draw a rectangle of known dimensions that fully encloses your design (eg. 300mm x 300mm) with your design software which you can use to check that dimensions - after import into LightBurn - are correct. If the imported size is not correct, your design can be grouped with that rectangle and resized back to the correct size.
+Sometimes imported designs may be the wrong size. It is helpful to draw a rectangle of known dimensions that fully encloses your design (eg. 300mm x 300mm) with your design software which you can use to check that dimensions are correct after import. If the imported size is not correct, your design can be grouped with that rectangle and resized back to the correct size.
 
-This issue can be caused by a DPI setting problem in SVGs, or if your software has inadvertently used imperial units (or any non-metric unit).
+This issue can be caused by a DPI setting problem in SVGs, or if your software has used non-metric unit).
 
 ### SVG
 
