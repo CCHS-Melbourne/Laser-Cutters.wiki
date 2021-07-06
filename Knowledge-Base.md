@@ -4,7 +4,7 @@
 
 LightBurn supports **DXF, SVG, AI** and **PDF** vector file formats. For universal compatibility, **DXF** is the preferred format.
 
-For etching functions, all laser cutting toolchain software at the space supports the importing of **BMP, PNG,** and **JPG** raster image formats. While more formats are supported, it is recommended to choose one of these.
+For etching functions, use **BMP, PNG,** and **JPG** raster image formats. While more formats are supported, these formats are known to work and are very common.
 
 ### Layers
 
