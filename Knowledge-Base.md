@@ -166,7 +166,7 @@ Dry moly lube is reportedly also very effective for laser engraving metal at onl
 
 # Etching
 
-Etch settings are included in the material library for many materials. They can be found under the **No Thickness** section of the appropriate material. If your material doesn't have etch settings it may just not have been tested. The etch setting for cardboard tends to work well on many material and has obviated the need to make settings for many materials. We will work to make the library more complete as the need arises and good settings are found.
+Etch settings are included in the material library for many materials. They can be found under the **No Thickness** section of the appropriate material. If your material doesn't have etch settings it may just not have been tested. If this is the case, the etch setting for cardboard tends to work well on many materials. We will work to make the library more complete as the need arises and good settings are found.
 
 The Vector etch settings are for tracing vector lines that will compromise your design. The function is identical to a cut setting but with lower power and/or faster speed, and with kerf offsets removed so the laser path is exactly on the line.
 
