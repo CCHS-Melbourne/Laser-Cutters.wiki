@@ -184,7 +184,7 @@ Lowering the bed to defocus the laser is an effective way to make vector lines t
 
 # Air assist
 
-There is a vacuum tube running into the head of the laser between the lens and the nozzle. This is an air line that is connected at the other end to a small compressor. This is commonly called the 'air assist', it provides positive pressure which serves a few functions.
+There is an air-line running into the head of the laser between the lens and the tip of the nozzle. It is connected at the other end to a small compressor. This is commonly called the 'air assist', it provides positive pressure which serves a few functions.
 
 * Keep particulate matter out of the nozzle 
 * Keep debris away from the cut 
