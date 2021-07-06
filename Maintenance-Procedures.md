@@ -49,7 +49,7 @@ Place a flat hard surface between the bed and the Z-height sensor switch.
 
 [Run the Auto Focus procedure.](https://github.com/CCHS-Melbourne/LaserCutter/wiki/Laser-Operation#auto-focus)
 
-Place the focal depth calibration block beneath the laser nozzle.
+Place the [focal depth calibration block](https://github.com/CCHS-Melbourne/Laser-Cutters/blob/master/WikiImages/Focal%20Depth%20Calibration%20Block.jpg?raw=true) beneath the laser nozzle.
 
 While holding the barrel, unscrew the barrel holding screws and lower the barrel untill the nozzle is resting on the calibration block. 
 
