@@ -65,6 +65,13 @@ The process can be found in this document: https://www.bosslaser.com/Download_pd
 
 When starting a cut with the laser head set to an origin of Y=0.0, or X=0.0, the laser cutter controller throws a 'frame slop' warning despite no apparent reason for the error to be given. This can typically be ignored (enter to continue, or move the head off Y=0.0), double check to make sure your cut will not actually exceed the limits of the cut area.
 
+# Controller firmware settings
+
+There are deep settings in the controller firmware for machine setup and default behaviours. In order to access/change them, you will need to load RD Works and *Read* the settings from the controller before editing, and then *Write* them back to the controller.
+
+**There is no reason to ever edit these settings.** Everything is set up and working. If however we need to replace the controller at any stage, these settings will need to be checked.
+
+
 # Lens and Mirror Maintenance 
 
 Lenses and mirrors should be [cleaned periodically](https://github.com/CCHS-Melbourne/LaserCutter/wiki/Maintenance-Procedures#lens-cleaning-procedure) depending on how much the laser is being used and what is being cut. Plywood and fibrous materials leave particulate matter and oils on the lens that can damage it over time. Clean the lens once every 4-6 weeks if being regularly used, less often for mirrors.
