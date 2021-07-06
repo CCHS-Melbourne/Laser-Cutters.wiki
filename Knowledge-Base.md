@@ -182,6 +182,19 @@ Using a combination of both fill and vector etching can produce clean results. T
 
 Lowering the bed to defocus the laser is an effective way to make vector lines thicker, and to increase the charring to make a more visible line. A 4mm offset is good. At that distance it is effective, but also, it negates the slight wobble in the lead-screws which makes the bed oscillate slightly as it raises and lowers. If you want high accuracy, each 4mm the oscillation realigns. There is a 4mm thick spacer that can be placed under the Z-height sensor during an [Auto-Focus procedure](https://github.com/CCHS-Melbourne/Laser-Cutters/wiki/Laser-Operation#auto-focus) to achieve this offset. 
 
+# Air assist
+
+There is a vacuum tube running into the head of the laser between the lens and the nozzle. This is an air line that is connected at the other end to a small compressor. This is commonly called the 'air assist', it provides positive pressure which serves a few functions.
+
+* Keep particulate matter out of the nozzle 
+* Keep debris away from the cut 
+* Keep the lens cool
+* Increase cutting depth
+* Turn etch lines on acrylic frosty white
+
+Airflow can be adjusted using the valve at the nozzle, however, it is set to a [known good position](https://github.com/CCHS-Melbourne/Laser-Cutters/blob/master/WikiImages/Positive%20Pressure%20Setting.jpg?raw=true). Please do not change this setting, it is set to a position that works well for all applications.
+
+The compressor for the air assist is on the same circuit as the exhaust fan. This is yet another reason to make sure the fan is turned on when cutting.
 
 ***
 
