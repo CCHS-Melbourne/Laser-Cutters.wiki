@@ -67,7 +67,7 @@ When starting a cut with the laser head set to an origin of Y=0.0, or X=0.0, the
 
 # Controller firmware settings
 
-There are deep settings in the controller firmware for machine setup and default behaviours. In order to access/change them, you will need to load RD Works and *Read* the settings from the controller before editing, and then *Write* them back to the controller.
+There are deep settings in the controller firmware for machine setup and default behaviours. In order to access/change them, you will need to load RD Works and **Read** the settings from the controller before editing, and then **Write** them back to the controller.
 
 **There is no reason to ever edit these settings.** Everything is set up and working. If however we need to replace the controller at any stage, these settings will need to be checked.
 
