@@ -109,6 +109,14 @@ Please familiarise yourself with the location of the fire extinguishers at CCHS.
 
 ### Situations most likely to cause a fire:
 
+| Cause | Recommendation | 
+| -- | -- | 
+| Leaving paper backing on acrylic during cuts. | Always remove the paper backing from acrylic. Polypropylene backing film is fine. | 
+|  |  | 
+|  |  | 
+|  |  | 
+
+
 Cause: Leaving paper backing on acrylic during cuts.
 
 Recommendation: Always remove the paper backing from acrylic. Polypropylene backing film is fine.
