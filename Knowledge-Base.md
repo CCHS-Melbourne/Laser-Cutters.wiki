@@ -192,7 +192,7 @@ There is a vacuum tube running into the head of the laser between the lens and t
 * Increase cutting depth
 * Turn etch lines on acrylic frosty white
 
-Airflow can be adjusted using the valve at the nozzle, however, it is set to a [known good position](https://github.com/CCHS-Melbourne/Laser-Cutters/blob/master/WikiImages/Positive%20Pressure%20Setting.jpg?raw=true). Please do not change this setting, it is set to a position that works well for all applications.
+Airflow can be adjusted using the valve at the nozzle, however, it is set to a [known good position](https://github.com/CCHS-Melbourne/Laser-Cutters/blob/master/WikiImages/Positive%20Pressure%20Setting.jpg?raw=true). Please do not change this setting, it works well for all applications as set.
 
 The compressor for the air assist is on the same circuit as the exhaust fan. This is yet another reason to make sure the fan is turned on when cutting.
 
