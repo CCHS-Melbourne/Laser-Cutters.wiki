@@ -112,7 +112,7 @@ Please familiarise yourself with the location of the fire extinguishers at CCHS.
 | Cause | Recommendation | 
 | -- | -- | 
 | Leaving paper backing on acrylic during cuts. | Always remove the paper backing from acrylic. Polypropylene backing film is fine. | 
-|  |  | 
+| Cutting at incorrect focal depth. | Always remember to [set the focal depth](https://github.com/CCHS-Melbourne/Laser-Cutters/wiki/Laser-Operation#auto-focus) correctly. | 
 |  |  | 
 |  |  | 
 
