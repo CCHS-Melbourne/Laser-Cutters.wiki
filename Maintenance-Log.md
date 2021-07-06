@@ -1,3 +1,5 @@
+2021-07-05 - Lens, mirrors, rails cleaned. Coolant level 85%
+
 2021-04-24 - Bed cleaned
 
 2021-04-10 - Lens, mirrors, rails cleaned.
@@ -8,7 +10,7 @@
 
 2020-12-05 - Coolant topped up
 
-2020-11-24 - Coolant water level checked - ~75% full
+2020-11-24 - Coolant level 75%
 
 2020-04-07 - Lens and mirrors cleaned
 
