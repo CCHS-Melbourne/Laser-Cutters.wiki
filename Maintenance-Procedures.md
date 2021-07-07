@@ -76,17 +76,21 @@ Log your work in the [Maintenance Log](https://github.com/CCHS-Melbourne/LaserCu
 
 # Cleaning the rails
 
+Wipe the rails down with a rag.
+
 With a cotton bud, remove the grime that collects in front of the linear bearings for boths sides on all 3 bearings.
+
+![Cleaning the bearings](https://raw.githubusercontent.com/CCHS-Melbourne/Laser-Cutters/master/WikiImages/Rails%20-%20Cleaning%20the%20bearing.jpg)
 
 Move the laser head to the machine home position.
 
-Wipe the rails down with a rag.
-
 Run a thin bead of [3in1 Oil](https://github.com/CCHS-Melbourne/LaserCutter/blob/master/WikiImages/3in1%20Oil.jpg?raw=true) along all 3 rails.
+
+![Oiling the rail](https://raw.githubusercontent.com/CCHS-Melbourne/Laser-Cutters/master/WikiImages/Rails%20-%20Oiling.jpg)
 
 Move the laser head to the opposite corner.
 
-Clean of any residue with a cloth rag.
+Clean off any residue with a cloth rag.
 
 Return the laser head to the machine home position and set the origin there.
 
