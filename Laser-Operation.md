@@ -17,7 +17,13 @@
 * **Do NOT** turn off the chiller power switch. It will turn off automatically and resume next time the cutter is turned on.
 * Remove all materials from the top of the laser cutter.
 * Exit LightBurn/RD Works and shut down the computer.
+***
 
+# Laser head parts
+
+![Laser head parts](https://raw.githubusercontent.com/CCHS-Melbourne/Laser-Cutters/master/WikiImages/Laser%20Head%20Parts.jpg)
+
+***
 # Moving the Laser Head
 
 While not in the menu, the head can be controlled using the arrow buttons. Press **Esc** on the control panel to exit the menu.
