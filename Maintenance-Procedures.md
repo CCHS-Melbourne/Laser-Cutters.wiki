@@ -42,15 +42,15 @@ Set the focal depth.
 
 # Setting the focal depth
 
-Make sure the end of the nozzle is set higher than the trigger point of the Z-height sensor switch.
+Make sure the end of the nozzle is set higher than the trigger point of the Z-height probe switch.
 
-Place a flat hard surface between the bed and the Z-height sensor switch.
+Place a flat hard surface between the bed and the Z-height probe switch.
 
 [Run the Auto Focus procedure.](https://github.com/CCHS-Melbourne/LaserCutter/wiki/Laser-Operation#auto-focus)
 
 Place the [focal depth calibration block](https://github.com/CCHS-Melbourne/Laser-Cutters/blob/master/WikiImages/Focal%20Depth%20Calibration%20Block.jpg?raw=true) beneath the laser nozzle.
 
-While holding the barrel, unscrew the barrel holding screws and lower the barrel untill the nozzle is resting on the calibration block. 
+While holding the barrel, unscrew the barrel holding screws and lower the barrel until the nozzle is resting on the calibration block. 
 
 Re-tighten the barrel holding screws while the compressed air tube is at a 45° angle on the x/y plane.
 
