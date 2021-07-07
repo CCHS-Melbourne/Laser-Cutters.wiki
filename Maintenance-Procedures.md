@@ -54,7 +54,7 @@ While holding the barrel, unscrew the barrel holding screws and lower the barrel
 
 Re-tighten the barrel holding screws while the compressed air tube is at a 45° angle on the x/y plane.
 
-Remove the calibration block.
+Remove the calibration block and place it back in its storage location inside the right hand side of the door.
 
 Return the laser head to the machine home position and set the origin there.
 
