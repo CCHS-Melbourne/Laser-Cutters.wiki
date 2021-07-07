@@ -80,7 +80,10 @@ There are deep settings in the controller firmware for machine setup and default
 
 # Lens and Mirror Maintenance 
 
-Lenses and mirrors should be [cleaned periodically](https://github.com/CCHS-Melbourne/LaserCutter/wiki/Maintenance-Procedures#lens-cleaning-procedure) depending on how much the laser is being used and what is being cut. Plywood and fibrous materials leave particulate matter and oils on the lens that can damage it over time. Clean the lens once every 4-6 weeks if being regularly used, less often for mirrors.
+Lenses and mirrors require semi-regular cleaning to keep the optics performing at optimal levels. Over time, oils and residue will build up on the lens. The more residue there is on the lens, the less light will be transmitted, converting that energy to heat instead. This in turn destroys the coating on the lens and bakes the foreign material onto the glass, permanently damaging it. To prevent all that, here at CCHS we clean the lens once a month.
+
+![Particulate matter on focusing lens](https://github.com/CCHS-Melbourne/LaserCutter/blob/master/WikiImages/Big%20Laser%20Lens.jpg?raw=true)
+This image shows the buildup of particulate matter on the lens and [in the barrel](https://github.com/CCHS-Melbourne/LaserCutter/blob/master/WikiImages/Barrel%20Particulate.jpg) after only 8 weeks of use. This period included some, but not a significant amount of plywood cutting. Clean the lens at regular intervals, especially if a lot of fibrous materials are being cut.
 
 # Cleaning the Cut Bed
 
