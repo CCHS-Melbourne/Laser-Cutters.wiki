@@ -8,7 +8,7 @@ Move the laser head to an easy to reach position somewhere in the middle of the 
 
 Lower the bed 50mm to make space for the removal of the barrel.
 
-While holding the barrel, unscrew the screws holding the barrel in place.
+While holding the barrel, unscrew the thumb screws holding the barrel in place.
 
 Remove the barrel by sliding it down.
 
