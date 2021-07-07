@@ -110,7 +110,7 @@ Only return the bed to the laser cutter after the bed has completely dried. Take
 
 Log your work in the [Maintenance Log](https://github.com/CCHS-Melbourne/LaserCutter/wiki/Maintenance-Log).
 
-# Topping up the Coolant
+# Topping up the coolant
 
 Unscrew the cap
 
