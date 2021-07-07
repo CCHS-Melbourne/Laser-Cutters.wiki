@@ -66,9 +66,11 @@ Log your work in the [Maintenance Log](https://github.com/CCHS-Melbourne/LaserCu
 
 **Warning:** Mirrors are finely calibrated elements. Be very careful when cleaning the mirrors. **DO NOT** adjust the mirrors unless you are committed to a complete re-calibration of the entire optic path.
 
-Spray 100% isopropyl alcohol onto the tip of a cotton bud.
+Spray 100% isopropyl alcohol onto the tip of a cotton bud until saturated.
 
-Wipe the surface of the mirrors **very gently** with the cotton bud.
+**Very gently** wipe back and forth across the entire surface of the mirrors with the cotton bud.
+
+![Mirror Cleaning](https://raw.githubusercontent.com/CCHS-Melbourne/Laser-Cutters/master/WikiImages/Mirror%20Cleaning.jpg)
 
 Log your work in the [Maintenance Log](https://github.com/CCHS-Melbourne/LaserCutter/wiki/Maintenance-Log).
 
