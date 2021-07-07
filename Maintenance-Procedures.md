@@ -50,11 +50,13 @@ Place a flat hard surface between the bed and the Z-height probe switch.
 
 Place the [focal depth calibration block](https://github.com/CCHS-Melbourne/Laser-Cutters/blob/master/WikiImages/Focal%20Depth%20Calibration%20Block.jpg?raw=true) beneath the laser nozzle.
 
-While holding the barrel, unscrew the barrel holding screws and lower the barrel until the nozzle is resting on the calibration block. 
+While holding the barrel, unscrew the barrel holding screws and lower the barrel until the nozzle is resting on the calibration block.
+
+![Calibration Block](https://raw.githubusercontent.com/CCHS-Melbourne/Laser-Cutters/master/WikiImages/Focal%20Depth%20Calibration%20Block.jpg) 
 
 Re-tighten the barrel holding screws while the compressed air tube is at a 45° angle on the x/y plane.
 
-Remove the calibration block and place it back in its storage location inside the right hand side of the door.
+Remove the calibration block and place it back in its [storage location](https://raw.githubusercontent.com/CCHS-Melbourne/Laser-Cutters/master/WikiImages/Focal%20Depth%20Calibration%20Block%20-%20Storage.jpg) inside the right hand side of the door.
 
 Return the laser head to the machine home position and set the origin there.
 
