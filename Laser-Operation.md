@@ -24,7 +24,7 @@
 ![Laser head parts](https://raw.githubusercontent.com/CCHS-Melbourne/Laser-Cutters/master/WikiImages/Laser%20Head%20Parts.jpg)
 
 ***
-# Moving the Laser Head
+# Moving the laser head
 
 While not in the menu, the head can be controlled using the arrow buttons. Press **Esc** on the control panel to exit the menu.
 
@@ -42,7 +42,7 @@ Press **Esc** when done to exit the menu.
 
 
 
-# Auto Focus
+# Auto focus
 
 Press the **Z/U** button located in the middle of the arrow buttons on [the machine console](https://github.com/CCHS-Melbourne/LaserCutter/blob/master/WikiImages/Console.jpg?raw=true) to enter the menu.
 
@@ -53,7 +53,7 @@ Press **Enter** on the console. The machine will raise the cut bed until it trig
 
 Press **Esc** when done to exit the menu.
 
-# Setting the Auto Focus Focal Depth Height
+# Setting the auto focus focal depth offset
 
 Note: This section discusses changing the distance that the bed recedes from the Z-height trigger during the auto-focus process, and not the changing of the focal depth which is constant for the lens used.
 
@@ -67,7 +67,7 @@ Note that changing the values will not change the final position after an auto-f
 
 The process can be found in this document: https://www.bosslaser.com/Download_pdf/focus_depth.pdf
 
-# Frame Slop Warning
+# Frame slop warning
 
 When starting a cut with the laser head set to an origin of Y=0.0, or X=0.0, the laser cutter controller throws a 'frame slop' warning despite no apparent reason for the error to be given. This can typically be ignored (enter to continue, or move the head off Y=0.0), double check to make sure your cut will not actually exceed the limits of the cut area.
 
@@ -78,7 +78,9 @@ There are deep settings in the controller firmware for machine setup and default
 **There is no reason to ever edit these settings.** Everything is set up and working. If however we need to replace the controller at any stage, these settings will need to be checked.
 
 
-# Lens and Mirror Maintenance 
+# Lens and mirror maintenance 
+
+Maintenance procedures are detailed on the [maintenance procedures page](https://github.com/CCHS-Melbourne/Laser-Cutters/wiki/Maintenance-Procedures).
 
 Lenses and mirrors require semi-regular cleaning to keep the optics performing at optimal levels. Over time, oils and residue will build up on the lens. The more residue there is on the lens, the less light will be transmitted, converting that energy to heat instead. This in turn destroys the coating on the lens and bakes the foreign material onto the glass, permanently damaging it. To prevent all that, here at CCHS we clean the lens once a month.
 
