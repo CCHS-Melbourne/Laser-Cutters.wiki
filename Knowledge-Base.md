@@ -160,7 +160,7 @@ Without a surface treatment applied, the laser will have essentially no effect o
 
 We have successfully experimented with engraving metal with the help of CerMark or TherMark spray. It is very effective and results in very clear, sharp marking of metal surfaces. Please purchase your own can if you want to experiment with this, it is expensive.
 
-Dry moly lube is reportedly also effective for laser engraving metal at ~$35-40 a can.
+Dry moly lube is [reportedly also effective](https://www.evilmadscientist.com/2013/laser-moly/) for laser engraving metal at ~$35-40 a can.
 
 ***
 
