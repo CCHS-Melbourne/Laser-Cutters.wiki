@@ -146,7 +146,7 @@ Sometimes a middle layer of plywood may contain knots that require multiple pass
 
 ## Leather
 
-We've found that ~3mm cuts well. There are settings in the material library. It does smell a bit so please be courteous. The top surface of the leather tends to mark in what can actually be a pleasing way. If however, you require very fine etch detail to be visible, then covering the surface with regular masking tape is a very effective way to prevent marking. You don't need to change the cut settings to account for the masking tape - relative to the leather, it requires an insignificant amount of energy to cut through.
+We've found that ~3mm cuts well. There are settings in the material library. It does smell a bit so please be courteous. The top surface of the leather tends to mark in what can actually be a pleasing way. If however, you require very fine etch detail to be visible, then covering the surface with regular masking tape is a very effective way to prevent marking. You don't need to change the cut or etch settings to account for the masking tape - relative to the leather, it requires an insignificant amount of energy to cut through.
 
 ## Metal
 
