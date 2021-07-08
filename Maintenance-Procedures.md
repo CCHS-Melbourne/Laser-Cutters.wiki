@@ -90,7 +90,7 @@ Run a thin bead of [3in1 Oil](https://github.com/CCHS-Melbourne/LaserCutter/blob
 
 Move the laser head to the opposite corner.
 
-Clean off any residue with a cloth rag.
+Clean off any excess with a cloth rag.
 
 Return the laser head to the machine home position and set the origin there.
 
