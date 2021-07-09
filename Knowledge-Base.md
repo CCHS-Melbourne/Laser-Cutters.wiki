@@ -44,7 +44,7 @@ While we mentioned that DXF is preferred and Illustrator is capable of exporting
 
 LightBurn is the software we use to control the laser cutter. In all respects, it is significantly better than the software provided with the laser cutter - RDWorks.
 
-While the [tutorial](https://github.com/CCHS-Melbourne/Laser-Cutters/wiki/Tutorial) does provide some guidance to using LightBurn, [LightBurn's own documentation](https://lightburnsoftware.github.io/NewDocs/BeginnerWalkthrough.html) is the obvious place to get more in-depth knowledge of how to work with the software.
+While [our tutorial](https://github.com/CCHS-Melbourne/Laser-Cutters/wiki/Tutorial) does provide some guidance to using LightBurn, [LightBurn's own documentation](https://lightburnsoftware.github.io/NewDocs/BeginnerWalkthrough.html) is the obvious place to get more in-depth knowledge of how to work with the software.
 
 ***
 
