@@ -100,6 +100,9 @@ A cut made on our previous laser cutter clearly demonstrates that there is a swe
 
 As is typical with CO2 lasers, our laser is driven by a PWM signal. % power is a measure of duty-cycle, that is, the amount of time that the beam is on vs. off. With the beam very quickly turning on and off as it moves, it results in visible artifacts on the edge of your cut, particularly noticeable when cutting acrylic 3mm or thinner due to the faster speeds at which they are cut. We call these pulse lines. They can be minimised by slowing down your cut, thus effectively merging the pulses close enough together that they are less visible. At the speeds that thicker acrylic (+6mm) is cut, the pulse lines are no longer visible, but a new type of artifact occurs - drag Lines.
 
+![Pulse lines](https://raw.githubusercontent.com/CCHS-Melbourne/Laser-Cutters/master/WikiImages/Pulse%20Lines.jpg)
+Pulse lines
+
 Drag lines are a different phenomena occurring at the bottom edge of thicker cuts of acrylic. They are caused by melting at the surface and sweep backward from the direction of the path of the laser. Where typically the kerf of the cut is almost entirely converted to gas, the extended time that the material is exposed to the beam due to its thickness results in more heating and subsequent melting at the surface of the cut.  
 Both pulse lines and drag lines are contributors to the variability of the kerf width.
 
