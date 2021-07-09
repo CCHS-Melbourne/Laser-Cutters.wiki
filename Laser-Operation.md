@@ -89,7 +89,7 @@ This image shows the buildup of particulate matter on the lens and [in the barre
 
 # Cleaning the Cut Bed
 
-Cutting plywood results in the buildup of soot and [residue on the cut bed](https://github.com/CCHS-Melbourne/LaserCutter/blob/master/WikiImages/Charred%20Bed%2002%20-%20Residue.jpg?raw=true). When the laser passes over affected areas it results in flareups which can ignite the material being cut. The bed must be regularly cleaned to minimize fire risk.
+Cutting plywood results in the buildup of soot and [residue on the cut bed](https://github.com/CCHS-Melbourne/LaserCutter/blob/master/WikiImages/Charred%20Bed%2002%20-%20Residue.jpg?raw=true). When the laser passes over affected areas it results in flareups which can ignite the material being cut. The bed needs to be periodically cleaned to minimize fire risk.
 
 ![Charred cut bed in need of cleaning](https://github.com/CCHS-Melbourne/LaserCutter/blob/master/WikiImages/Charred%20Bed.jpg?raw=true)
 
