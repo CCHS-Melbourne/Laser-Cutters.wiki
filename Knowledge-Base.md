@@ -77,6 +77,7 @@ If someone wants to cut a new material (or a new thickness of a known material),
 Test grids were set up in RD Works*, and are located in the Laser Diagnostics folder on the desktop. Each test contains only 18 variations of speed and power due to the limitations of RD Works. First, a broad estimate of the expected power and speed for the material is made, and an appropriate test grid selected. Multiple test grids may need to be run to find the optimal setting. 
 
 ![Test Grids](https://github.com/CCHS-Melbourne/LaserCutter/blob/master/WikiImages/Test%20Grid.jpg)
+<sup>Test grids</sup>
 
 We observe the cut process carefully and then assess the resulting grid to determine what settings are likely to result in a safe, consistent and high-quality cut. The material is entered into the material library with the appropriate settings, and from here on we can expect consistent cut performance with that material.
 
