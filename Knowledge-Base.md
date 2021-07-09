@@ -78,8 +78,6 @@ Test grids were set up in RD Works*, and are located in the Laser Diagnostics fo
 
 ![Test Grids](https://github.com/CCHS-Melbourne/LaserCutter/blob/master/WikiImages/Test%20Grid.jpg)
 
-<sup>Test grids</sup>
-
 We observe the cut process carefully and then assess the resulting grid to determine what settings are likely to result in a safe, consistent and high-quality cut. The material is entered into the material library with the appropriate settings, and from here on we can expect consistent cut performance with that material.
 
 We do this work so you don't have to. It helps to keep the laser cutting in good working order, to keep cutting safe, and to prevent laser cutting from being an obstacle from completing your project.
