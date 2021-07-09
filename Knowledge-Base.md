@@ -90,6 +90,10 @@ It's a common misconception to think that if a cut isn't making it all the way t
 
 The primary consideration here is fire. Optimally, the laser will completely ablate the material as it passes, but as your material gets hotter, it will produce more flame and particulate (smoke) that blocks the path of the laser. Not only will the cut be less clean, it will also cut less deep AND significantly increase the chance of ignition. Trust in the material library settings, and if you're still having a problem, ask someone.
 
+![Test Grid - Charred](https://raw.githubusercontent.com/CCHS-Melbourne/Laser-Cutters/master/WikiImages/Test%20Grid%20-%20Charred.jpg)
+
+A cut made on our previous laser cutter clearly demonstrates that there is a sweet spot for power. At the right power level, the cut is faster and cleaner.
+
 *** 
 
 # Pulse Lines and Drag Lines
