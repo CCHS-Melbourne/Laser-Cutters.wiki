@@ -108,9 +108,9 @@ Take the bed outside.
 
 Spray oven cleaner over the entire surface of the bed and leave for a period as recommended (20 mins).
 
-Use the hose to wash off the spray
+Use the hose with a jet spray to wash off the oven cleaner
 
-It is likely you will need to repeat the oven cleaner treatment, 2-3 times is typical.
+It is likely you will need to repeat the oven cleaner treatment - 2-3 times is typical.
 
 Leave the bed outside in the sun to dry
 
