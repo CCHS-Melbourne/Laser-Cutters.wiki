@@ -40,6 +40,14 @@ While we mentioned that DXF is preferred and Illustrator is capable of exporting
 
 ***
 
+# LightBurn
+
+LightBurn is the software we use to control the laser cutter. In all respects, it is significantly better than the software provided with the laser cutter - RDWorks.
+
+While the [tutorial](https://github.com/CCHS-Melbourne/Laser-Cutters/wiki/Tutorial) does provide some guidance to using LightBurn, [LightBurn's own documentation](https://lightburnsoftware.github.io/NewDocs/BeginnerWalkthrough.html) is the obvious place to get more in-depth knowledge of how to work with the software.
+
+***
+
 # Tolerances
 
 The consistency and repeatability of the laser cutter is around 0.01 mm, however, achieving dimensional precision is dependant on a number of variables that affect the kerf. 
