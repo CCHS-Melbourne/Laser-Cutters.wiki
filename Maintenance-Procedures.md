@@ -24,6 +24,8 @@ Spray 100% isopropyl alcohol onto the tip of a cotton bud.
 
 Wipe outward from the centre of the lens with the cotton bud. Flip the lens and repeat.
 
+![Cotton Bud](https://raw.githubusercontent.com/CCHS-Melbourne/Laser-Cutters/master/WikiImages/Lens%20Cleaning%20-%20Cotton%20Bud.jpg)
+
 With a cotton cloth over your finger, place the lens onto your finger. 
 
 Make sure that the lens is oriented with the rounded side of the lens facing upwards. 
