@@ -18,6 +18,8 @@ Place the barrel on a clean cotton cloth.
 
 With a pointed tool unscrew the locking ring taking care not to scratch the lens.
 
+![Locking Ring](https://raw.githubusercontent.com/CCHS-Melbourne/Laser-Cutters/master/WikiImages/Lens%20Cleaning%20-%20Locking%20Ring.jpg)
+
 With the cotton cloth over your finger, insert your finger into the barrel. Turn the barrel over to allow the lens to fall onto your finger.
 
 Spray 100% isopropyl alcohol onto the tip of a cotton bud. 
