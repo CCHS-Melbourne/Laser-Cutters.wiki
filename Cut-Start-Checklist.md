@@ -1,4 +1,4 @@
-## LightBurn
+### LightBurn
 
 * **Material library** settings have been applied correctly to layers
 
@@ -6,7 +6,7 @@
 
 * File has been correctly sent to laser cutter 
 
-## Laser cutter
+### Laser cutter
 
 * Material is set appropriately
 
@@ -20,7 +20,7 @@
 
 * Fan has been turned on
 
-## Start cut
+### Start cut
 
 * Press the E-Stop if anything unexpected occurs
 
