@@ -8,6 +8,8 @@ If you want to expand your laser cutting knowledge, check out the Knowledge Base
 
 # [Pre Start Checklist](https://github.com/CCHS-Melbourne/Laser-Cutters/wiki/Pre-Start-Checklist)
 
+If you're somewhat familiar with the machine, but just want to check that you've got the main points right before starting a cut.
+
 
 
 
