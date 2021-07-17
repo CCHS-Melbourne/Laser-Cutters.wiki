@@ -18,12 +18,14 @@
 
 * Cooler is turned on
 
-* Fan has been turned on
+* Fan is turned on
 
 ### Start cut
 
 * Press the E-Stop if anything unexpected occurs
 
     * There is a fire extinguisher to the right of the machine
+
+* Wait 45 seconds after cut if cutting plastics
 
 
