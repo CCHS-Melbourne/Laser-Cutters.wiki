@@ -4,7 +4,7 @@
 
 * **Preview** shows that layers will be cut in an appropriate order
 
-* File has been correctly sent to laser cutter 
+* File has been sent to laser cutter 
 
 ### Laser cutter
 
