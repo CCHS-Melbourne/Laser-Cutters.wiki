@@ -27,6 +27,6 @@
     * The fire extinguisher to the right of the machine
     * The fire blanket is to the left of the machine 
 
-* Wait 45 seconds after cut if cutting plastics
+* Wait 45 seconds after cut before opening lid if cutting plastics
 
 
