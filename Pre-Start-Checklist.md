@@ -8,7 +8,7 @@
 
 ### Laser cutter
 
-* Material is set appropriately
+* Material is set appropriately - paper backing removed from acrylic
 
 * Focal depth has been set
 
