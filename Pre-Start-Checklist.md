@@ -24,7 +24,8 @@
 
 * Press the E-Stop if anything unexpected occurs
 
-    * There is a fire extinguisher to the right of the machine
+    * The fire extinguisher to the right of the machine
+    * The fire blanket is to the left of the machine 
 
 * Wait 45 seconds after cut if cutting plastics
 
