@@ -14,7 +14,7 @@
 
 * Origin has been set
 
-* Frame operation shows expected area to be cut
+* **Frame** operation shows expected area to be cut
 
 * Cooler is turned on
 
