@@ -34,7 +34,7 @@ Make sure that the lens is oriented with the rounded side of the lens facing upw
 
 Insert the lens up and into the barrel and then carefully invert. 
 
-Lightly tap the barrel to make the lens seat centrally.
+Lightly tap the barrel to make the lens is seated centrally.
 
 Replace the locking ring and tighten with the pointed tool.
 
