@@ -1,3 +1,5 @@
+Please note that the laser cutter is not for commercial production use. If you're unsure, we're happy to discuss your situation.
+
 ### If anything is going wrong, hit the big red emergency stop button.
 
 * Do not attempt to operate the laser cutter with any of the panels open
