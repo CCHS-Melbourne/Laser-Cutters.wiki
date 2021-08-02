@@ -1,4 +1,4 @@
-Please note that the laser cutter is not for commercial production use. If you're unsure, we're happy to discuss your situation.
+Please note that our laser cutter is not for commercial production use. If you're unsure, we're happy to discuss your situation.
 
 ### If anything is going wrong, hit the big red emergency stop button.
 
