@@ -2,7 +2,7 @@ Please note that our laser cutter is not for commercial production use. We are a
 
 If you are in need of small scale commercial laser cutting, [LittleLaserCo.](https://littlelaserco.com/) come recommended. There are also commercial hackerspaces in Melbourne which cater to entrepenerus in a manner that may be more suited to your needs.
 
-### If anything is going wrong, hit the big red emergency stop button.
+## If anything is going wrong, hit the big red emergency stop button.
 
 * Do not attempt to operate the laser cutter with any of the panels open
 * Do not attempt to defeat the safety interlocks
