@@ -1,4 +1,5 @@
 Please note that our laser cutter is not for commercial production use. If you're unsure, we're happy to discuss your situation.
+If you are in need of small scale commercial laser cutting, [LittleLaserCo.](https://littlelaserco.com/) come recommended.
 
 ### If anything is going wrong, hit the big red emergency stop button.
 
