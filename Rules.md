@@ -1,6 +1,6 @@
-Please note that our laser cutter is not for commercial production use. We are a not-for-profit organisation with equipment maintained by and made available for our members. If you're unsure, we're happy to discuss your situation.
+Please note that our laser cutter is not for commercial production use. We are a not-for-profit organisation with equipment maintained by and made available for the benefit of our members. If you're unsure, we're happy to discuss your situation.
 
-If you are in need of small scale commercial laser cutting, [LittleLaserCo.](https://littlelaserco.com/) come recommended. There are also commercial hackerspaces in Melbourne which cater to entrepenerus in a manner that is more likely suited to your needs.
+If you are in need of small scale commercial laser cutting, [LittleLaserCo.](https://littlelaserco.com/) come recommended. There are also commercial hackerspaces in Melbourne which cater to entrepenerus in a manner that may be more suited to your needs.
 
 ### If anything is going wrong, hit the big red emergency stop button.
 
