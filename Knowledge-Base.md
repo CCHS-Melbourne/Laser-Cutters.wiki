@@ -28,7 +28,7 @@ Closed polygons also affect the cut order of parts. Normally the settings are co
 
 Sometimes imported designs may be the wrong size. It is helpful to draw a rectangle of known dimensions that fully encloses your design (eg. 300mm x 300mm) with your design software which you can use to check that dimensions are correct after import. If the imported size is not correct, your design can be grouped with that rectangle and resized back to the correct size.
 
-This issue can be caused by a DPI setting problem in SVGs, or if your software has used non-metric unit).
+This issue appears to be related to document settings, including if your software has used non-metric units, or if the DPI settings in SVGs have not been set to 96 DPI (despite the document using metric units).
 
 ### SVG
 
