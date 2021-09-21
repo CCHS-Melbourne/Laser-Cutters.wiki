@@ -85,6 +85,8 @@ LDPE - Messy, poor cut quality
 
 **Plywood which is not LaserPly from Plyco***
 
+Silicone Sealant and Sheets (formadahyde) [(MSDS)](http://gcelectronics.com/order/msds/149.pdf)
+
 MDF* (formaldahyde) [(MSDS)](https://www.borgmanufacturing.com.au/documents/borg-customwood-mdf-sds.pdf)
 
 Delrin (formaldahyde) [(MSDS)](https://www.pennfibre.com/downloads/msds/Delrin%20500CL_MSDS.pdf)
