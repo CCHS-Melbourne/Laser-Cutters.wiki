@@ -153,7 +153,7 @@ Multiple layers of acrylic can be bonded together at the edges if stacked when c
 
 ## Plywood
 
-Plywood is a highly versatile material. It is very strong when engineered appropriately, even at thinner thicknesses. It cuts readily, quickly and cleanly - even without blackening edges at 3mm thicknesses. Although different species of wood are used for ply (and we have settings for several), birch ply is the dominant type we cut.
+Plywood is a highly versatile material. It is very strong when engineered appropriately, even at thinner thicknesses. It cuts readily, quickly and cleanly, and without blackening edges at 3mm thicknesses. Although different species of wood are used for ply (and we have settings for several), birch ply is the dominant type we cut.
 
 At CCHS we cut only LaserPly sourced from PlyCo. The difference between LaserPly and ordinary plywood is that typically, plywood will be glued together using an adhesive containing formaldehyde. Not only is it dangerous for people to breathe while in the space (it's a Group 1 Carcinogen), but it also coats the bed with a resin containing formaldehyde which gets released again each time it is heated. LaserPly does not contain formaldehyde. DO NOT CUT NON-LASERPLY PLYWOOD. MDF also uses formaldehyde and we don't cut it with the laser cutter for the same reason.
 
