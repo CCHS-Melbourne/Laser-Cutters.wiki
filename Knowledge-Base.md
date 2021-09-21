@@ -70,7 +70,7 @@ The laser-cut edge of 3mm birch LaserPly tends to become sticky with resin/glue 
 
 ### Box creation tools
 
-There are software tools that create boxes with interleaving tabs that connect the sides. However, these tools often nest parts in a way that doesn't allow for the correct application of kerf offsets. This will result in sloppy tolerances between your parts. These tools can still be useful, but if you use them, change the kerf offset in your layer settings to 0. This will cut on the line, which while not ideal, will be better than having the software attempt to apply offsets incorrectly.
+There are software tools that create boxes with interleaving tabs that connect the sides. These tools often nest parts in a way that doesn't allow for the correct application of kerf offsets. This will result in sloppy tolerances between your parts. These tools can still be useful, but if you use them, change the kerf offset in your layer settings to 0. This will cut on the line, which while not ideal, will be better than having the software attempt to apply offsets incorrectly.
 
 ***
 
