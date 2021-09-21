@@ -69,7 +69,7 @@ Laser Rubber (for stamps) [(MSDS)](https://s3.amazonaws.com/jpmagento-public/doc
 
 # Forbidden materials:
 
-Any material with chlorine as a decomposition product
+Any material with chlorine or formaldehyde as a decomposition product
 
 PVC (chlorine)
 
@@ -85,7 +85,7 @@ LDPE - Messy, poor cut quality
 
 **Plywood which is not LaserPly from Plyco***
 
-Silicone Sealant and Sheets (formadahyde) [(MSDS)](http://gcelectronics.com/order/msds/149.pdf)
+Silicone Sealant and Sheets (formaldehyde) [(MSDS)](http://gcelectronics.com/order/msds/149.pdf)
 
 MDF* (formaldahyde) [(MSDS)](https://www.borgmanufacturing.com.au/documents/borg-customwood-mdf-sds.pdf)
 
