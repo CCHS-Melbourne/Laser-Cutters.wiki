@@ -1,9 +1,9 @@
 # On procedure
 
 * Turn on the computer and monitor.
-* Open the door and check that the cutting bed is clear of obstructions. The laser head will automatically return to machine origin when the machine is turned on - obstructions could potentially damage the machine.
-* Turn on the laser cutter by twisting to disengage the emergency stop button.
-* Wait for the head to return to home (far right corner), then to its last set origin position.
+* Open the door and check that the cutting bed is clear of obstructions. The laser head will automatically return to machine origin when the machine is turned on - obstructions could potentially damage the machine. 
+* With the lid closed, turn on the laser cutter by twisting to disengage the emergency stop button.
+* Wait for the head to return to home (far right corner), then to return to its last set origin position.
 * Check that the chiller has automatically turned on, if not power it on. It is currently located on the ground to the left of the cutter, underneath Black Laser. 
 * Only turn on the exhaust fan just prior to cutting (and off 45 seconds after cutting).
 
