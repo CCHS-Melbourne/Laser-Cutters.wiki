@@ -117,7 +117,7 @@ The lid may be opened as soon as the smoke clears for cardboard and ply and othe
 
 ![Critical](https://github.com/CCHS-Melbourne/Laser-Cutters/blob/master/WikiImages/Critical.png?raw=true)
 
-If you've been cutting plastic of any kind, however, leave the exhaust fan on and the lid closed for 45 seconds after the cut has completed allowing for smoke and gasses to fully clear the chamber and prevent them from entering the space or your lungs. There should be a handy timer located nearby. While all materials cleared to be cut are considered "safe", that doesn't mean that they pose no risk if fumes are inhaled.
+If you've been cutting plastic of any kind, however, leave the exhaust fan on and the lid closed for 45 seconds after the cut has completed allowing for smoke and gasses to fully clear the chamber and prevent them from entering the space or your lungs. There should be a timer located nearby. While all materials cleared to be cut are considered "safe", that doesn't mean that they pose no risk if fumes are inhaled.
 
 ## 16. Clean up after yourself
 
