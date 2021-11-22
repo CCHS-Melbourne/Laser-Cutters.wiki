@@ -51,7 +51,13 @@ Look through the cut order and priority setting and make sure that everything ma
 
 Click the Preview button to open the preview window. In here you can check to see that everything cuts as expected and in a logical order.
 
-## 7. Place the material on the bed
+## 7. Send your job to the laser cutter
+
+![Send](https://github.com/CCHS-Melbourne/LaserCutter/blob/master/WikiImages/LightBurn%20-%20Laser%20-%20Send.png?raw=true)
+
+Send your job to the laser cutter by clicking the **Send** button on the right of the **Laser** tab. Make sure the laser cutter has first been turned on following the [On procedure](https://github.com/CCHS-Melbourne/LaserCutter/wiki/Laser-Operation#on-procedure). When prompted, save your file as the default option and overwrite the existing job.
+
+## 8. Place the material on the bed
 
 Materials such plywood and cardboard can be placed directly on the cut bed.
 
@@ -59,7 +65,7 @@ Acrylic can be marked on the underside when the laser reflects off the cut bed, 
 
 If you are cutting acrylic, remove the protective paper from both sides of the material to prevent potential fires. The plastic protective film can be left on, but it is advisable to remove it from the top surface if you have etch layers.
 
-## 8. Set the focal depth
+## 9. Set the focal depth
 
 Use the arrow buttons on [the machine's console](https://github.com/CCHS-Melbourne/LaserCutter/blob/master/WikiImages/Console.jpg?raw=true) to guide the head over your material.
 
@@ -69,17 +75,11 @@ Press the **Z/U** button, then navigate to the **Auto Focus** option. Make sure 
 
 ![Auto Focus](https://github.com/CCHS-Melbourne/LaserCutter/blob/master/WikiImages/Auto%20Focus.jpg?raw=true)
 
-## 9. Set the origin
+## 10. Set the origin
 
 The origin is the position from which the laser cutter will start its operation. This position can be set anywhere on the cut bed. 
 
 Use the arrow buttons on [the machine's console](https://github.com/CCHS-Melbourne/LaserCutter/blob/master/WikiImages/Console.jpg?raw=true) to guide the head around the bed. In LightBurn, the Origin is wherever the centre of the Green square is, typically this is in the top right corner of your part, though it can be changed easily by changing the Job Origin location in the **Laser** tab. Align the laser head appropriately over your material then press **Origin** on the machine console to set the origin where the head is.
-
-## 10. Send your job to the laser cutter
-
-![Send](https://github.com/CCHS-Melbourne/LaserCutter/blob/master/WikiImages/LightBurn%20-%20Laser%20-%20Send.png?raw=true)
-
-Send your job to the laser cutter by clicking the **Send** button on the right of the **Laser** tab. Make sure the laser cutter has first been turned on following the [On procedure](https://github.com/CCHS-Melbourne/LaserCutter/wiki/Laser-Operation#on-procedure). When prompted, save your file as the default option and overwrite the existing job.
 
 ## 11. Check the frame
 
