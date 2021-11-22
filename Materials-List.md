@@ -65,7 +65,9 @@ Plyco* LaserPly varieties up to 12mm
 
 Leather - Watch carefully
 
-Laser Rubber (for stamps) [(MSDS)](https://s3.amazonaws.com/jpmagento-public/documents/msds/laserbits_msds_rubbersheet_nooder.pdf) 
+Laser Rubber (for stamps) [(MSDS)](https://s3.amazonaws.com/jpmagento-public/documents/msds/laserbits_msds_rubbersheet_nooder.pdf)
+
+Teflon (PTFE) [(MSDS)](https://www.gptindustries.com/sites/default/files/documents/en/Teflon%20Material%20data%20Sheet_0.pdf) - Leaves a dusty white residue on the bed, please clean after use.
 
 # Forbidden materials:
 
