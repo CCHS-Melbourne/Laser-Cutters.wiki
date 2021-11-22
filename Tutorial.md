@@ -3,7 +3,7 @@
 
 ![Critical](https://github.com/CCHS-Melbourne/Laser-Cutters/blob/master/WikiImages/Critical.png?raw=true)
 
-The laser cutter can be potentially dangerous, or easily damaged if not treated with respect. Please read each step carefully, pay particular attention to the steps containing this warning symbol. Please familiarise yourself with the [Rules](https://github.com/CCHS-Melbourne/Laser-Cutters/wiki/Rules) for use, they are almost entirely focused on the safe operation of the machine.
+The laser cutter can be potentially dangerous or easily damaged if not treated with respect. Please read each step carefully, pay particular attention to the steps containing this warning symbol. Familiarise yourself with the [Rules](https://github.com/CCHS-Melbourne/Laser-Cutters/wiki/Rules) for use, they are almost entirely focused on the safe operation of the machine.
 
 ## Load LightBurn:
 
