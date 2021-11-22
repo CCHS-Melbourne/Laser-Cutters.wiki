@@ -1,5 +1,9 @@
 # Basic Laser Cutting Tutorial
 
+
+![Critical](https://github.com/CCHS-Melbourne/Laser-Cutters/blob/master/WikiImages/Critical.png?raw=true)
+
+
 ## Load LightBurn:
 
 ![LightBurn Icon](https://github.com/CCHS-Melbourne/LaserCutter/blob/master/WikiImages/LightBurn%20-%20Icon.jpg?raw=true)
