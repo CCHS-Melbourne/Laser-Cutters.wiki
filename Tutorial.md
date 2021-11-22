@@ -93,7 +93,7 @@ From the **Camera Control** tab, select the USB camera from the drop-down menu. 
 
 ## 13. Turn on the fan
 
-**!!!** Not turning on the fan is the fastest way to destroy the optics in the laser cutter. Not only does the exhaust keep smoke and gasses away from the mirrors, but a compressor that keeps positive pressure and thus all gasses and smoke out of the laser head and away from the lens is also triggered by the fan switch. This airflow additionally serves to cool the lens. Never start an operation without the fan running.
+**!!!** Not turning on the fan is bad for a bunch of reasons. Not only does the exhaust keep smoke and gasses away from the mirrors, but a compressor that keeps positive pressure and thus all gasses and smoke out of the laser head and away from the lens is also triggered by the fan switch. This airflow additionally serves to cool the lens. Never start an operation without the fan running.
 
 ## 14. Press Start
 
