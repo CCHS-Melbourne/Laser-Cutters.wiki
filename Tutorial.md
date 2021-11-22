@@ -113,7 +113,7 @@ Keep an eye on your job to make sure that everything happens as expected. In cas
 
 ## 15. Wait 45 seconds
 
-The lid may be opened as soon as the smoke clears for materials like cardboard and ply.
+The lid may be opened as soon as the smoke clears for cardboard and ply and other non-plastic material.
 
 ![Critical](https://github.com/CCHS-Melbourne/Laser-Cutters/blob/master/WikiImages/Critical.png?raw=true)
 
