@@ -17,3 +17,4 @@ running
 * Always use common sense around the laser cutter
 * Remember the laser cutter contains components which are highly dangerous if improperly used –
 show the machine the required level of respect at all times!
+* If you're not sure about anything, ask.
