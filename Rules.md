@@ -9,7 +9,7 @@ If you are in need of small scale commercial laser cutting, [LittleLaserCo.](htt
 * Do not attempt to operate the machine if it has been tagged “DO NOT USE”
 * Do not attempt to continue operating the machine if a fault occurs during use
 * Only laser cut [approved materials](https://github.com/CCHS-Melbourne/LaserCutter/wiki/Materials-List)
-* Do not operate the laser cutter without water pump, chiller, exhaust fan, and air compressor
+* Do not operate the laser cutter without the water pump, chiller, exhaust fan, and air compressor
 running
 * Never leave the laser cutter unattended while cutting
 * Always use common sense around the laser cutter
