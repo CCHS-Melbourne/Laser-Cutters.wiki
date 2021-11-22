@@ -125,6 +125,8 @@ Remove your parts and all debris and material from the cut bed. Keep the surface
 
 ## 17. Home the machine and set the origin there
 
+![Critical](https://github.com/CCHS-Melbourne/Laser-Cutters/blob/master/WikiImages/Critical.png?raw=true)
+
 ![Home](https://github.com/CCHS-Melbourne/LaserCutter/blob/master/WikiImages/LightBurn%20-%20Laser%20-%20Home.png?raw=true)
 
 Return the head to the back right of the cut bed **and set the origin there**. Background: Immediately after being turned on, the laser head will return to machine home (back right) then move very quickly to the last origin position. If the origin is not located at the back of the machine there is potential for the head to rapidly and unexpectedly move into the cut area. This could potentially harm the machine or the operator if the on-procedure is not followed correctly.
