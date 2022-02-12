@@ -1,3 +1,5 @@
+2022-02-12 - Bed, lens, mirrors, rails cleaned.
+
 2021-10-25 - Lens, mirrors, rails cleaned. Coolant level 85%
 
 2021-07-05 - Lens, mirrors, rails cleaned. Coolant level 85%
