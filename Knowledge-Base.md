@@ -114,7 +114,7 @@ As is typical with CO2 lasers, our laser is driven by a PWM signal. % power is a
 Drag lines are a different phenomena occurring at the bottom edge of thicker cuts of acrylic. They are caused by melting at the surface and sweep backward from the direction of the path of the laser. Where typically the kerf of the cut is almost entirely converted to gas, the extended time that the material is exposed to the beam due to its thickness results in more heating and subsequent melting at the surface of the cut.  
 Both pulse lines and drag lines are contributors to the variability of the kerf width.
 
-#[Drag Lines](https://github.com/CCHS-Melbourne/Laser-Cutters/blob/master/WikiImages/Drag%20Lines.jpg?raw=true)
+![Drag Lines](https://github.com/CCHS-Melbourne/Laser-Cutters/blob/master/WikiImages/Drag%20Lines.jpg?raw=true)
 <sup>Drag lines</sup>
 
 There is a setting in the controller firmware to change the frequency of the laser. This is likely to impact the appearance of pulse lines, though would also impact other material library variables which have been carefully set. The internet suggests that higher pulse frequencies can affect the life of the laser. With all this considered, we err on the side of reliability.
