@@ -18,11 +18,11 @@
 
 ## Spares:
 
-80W laser tube
+80W laser tube (Located in back room on top of built-in shelf)
 
 Controller panel
 
-"Professional" lens
+"Professional" lens (Located in space under cut bed)
 
 
 # Coolant System
