@@ -102,14 +102,14 @@ From the **Camera Control** tab, select the USB camera from the drop-down menu. 
 
 ## 14. Press Start
 
-**! Before pressing start**, note that there's a known issue where sometimes the head will move to the first cut position, then the bed will raise (or lower) unexpectedly and will not stop. **Hit the E-STOP immediately** if this happens.
+**! Before pressing start**, note that there's a known issue where sometimes the head will move to the first cut position, then the bed will raise (or lower) unexpectedly and will not stop. **Hit the E-STOP immediately** if this happens. (This behaviour has not occurred since updating Lightburn.)
 
 Ask for assistance. You may need to clear your material from the bed before turning the machine back on. Keep in mind that as soon as you do turn it on, the head will move quickly to the machine home, then back to wherever the origin is set.
 To fix this issue, reset the focal depth and try re-sending your job to the laser cutter.
 
 Press the **Start/Pause** button on the laser cutter to begin your cut. While it is possible to start the job from the **Laser** tab, using this method cut can result in errors.
 
-Keep an eye on your job to make sure that everything happens as expected. In case of fire, hit the emergency stop button immediately. There is a fire extinguisher on the wall a meter to the right of the machine if necessary.
+Keep an eye on your job to make sure that everything happens as expected. In case of fire, hit the emergency stop button immediately. There is a fire blanket on the left leg of the rack mounted above the laser cutter, and an extinguisher on the wall a meter to the right of the machine if necessary.
 
 ## 15. Wait 45 seconds
 
