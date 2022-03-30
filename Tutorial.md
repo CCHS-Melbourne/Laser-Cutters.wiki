@@ -66,9 +66,9 @@ Send your job to the laser cutter by clicking the **Send** button on the right o
 
 Materials such plywood and cardboard can be placed directly on the cut bed.
 
-Acrylic can be marked on the underside when the laser reflects off the cut bed, this is most apparent on very slow cuts. To minimize this, make use of the blocks or spacer bolts to space your material off the bed. Make sure to consider where the cut will occur and place your spacers accordingly.
+Acrylic can be marked on the underside when the laser reflects off the cut bed, this is most apparent on very slow cuts. To minimize this, make use of the blocks or spacer bolts to space your material off the bed. Make sure to consider where the cut will occur and place your spacers accordingly. Try to avoid having the laser head pass over a block during your cut.
 
-If you are cutting acrylic, remove the protective paper from both sides of the material to prevent potential fires. The plastic protective film can be left on, but it is advisable to remove it from the top surface if you have etch layers.
+If you are cutting acrylic, remove the protective paper from both sides of the material to prevent potential fires. The plastic protective film can be left on, but it is advisable to remove it from the top surface if you have etch layers. 
 
 ## 9. Set the focal depth
 
