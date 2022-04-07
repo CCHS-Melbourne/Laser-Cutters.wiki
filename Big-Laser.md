@@ -12,7 +12,11 @@
 
 ***
 
-## [Laser Tutorial](https://github.com/CCHS-Melbourne/LaserCutter/wiki/Laser-Tutorial-LightBurn)
+## [Laser Tutorial](https://github.com/CCHS-Melbourne/Laser-Cutters/wiki/Tutorial)
+
+***
+
+## [Knowledge Base](https://github.com/CCHS-Melbourne/Laser-Cutters/wiki/Knowledge-Base)
 
 ***
 
