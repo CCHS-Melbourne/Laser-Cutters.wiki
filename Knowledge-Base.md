@@ -12,7 +12,7 @@ While LightBurn can import vector file formats, it will not honour layers set by
 
 ### Fonts
 
-If your design uses fonts that we don't have, Lightburn will default to Arial. Convert your text to curves before exporting to avoid potential issues. (Use **explode text** (TXTEXP) in AutoCAD).
+If your design uses fonts that we don't have, Lightburn will default to Arial. Convert your text to curves before exporting to avoid potential issues. (Use **explode text** (TXTEXP) in AutoCAD, though this only produces useful results when using single-line fonts).
 
 ### Overlapping lines
 
