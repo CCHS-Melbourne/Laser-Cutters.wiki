@@ -1,4 +1,4 @@
-2022-05-02 - Lens, mirrors, rails cleaned. Cooler level 85%
+2022-05-02 - Lens, mirrors, rails cleaned. Coolant level 85%
 
 2022-02-12 - Bed, lens, mirrors, rails cleaned.
 
