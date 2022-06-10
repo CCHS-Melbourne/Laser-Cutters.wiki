@@ -26,7 +26,7 @@
 
 DSP Controller panel
 
-"Professional" lens (Located in space under cut bed)
+Lenses (Located in space under cut bed)
 
 
 # Coolant System
