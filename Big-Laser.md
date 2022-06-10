@@ -24,7 +24,7 @@
 
 80W laser tube (Located in back room on top of built-in shelf)
 
-Controller panel
+DSP Controller panel
 
 "Professional" lens (Located in space under cut bed)
 
