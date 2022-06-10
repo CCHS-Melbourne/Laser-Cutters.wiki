@@ -90,7 +90,7 @@ Use the arrow buttons on [the machine's console](https://github.com/CCHS-Melbour
 
 When the Frame button on the machine console is pressed, the head will trace a rectangle of the outer bounds of where the cut will take place. Use this to help determine that your material is correctly located and the cut will occur where you intend it to. This is especially useful for maximizing use of materials and scraps, or for determining that you pressed Origin correctly in step 9.
 
-## 12. Turn on the camera
+## 12. Turn on the camera (Optional)
 
 ![Camera](https://github.com/CCHS-Melbourne/LaserCutter/blob/master/WikiImages/LightBurn%20-%20Camera.png?raw=true)
 
