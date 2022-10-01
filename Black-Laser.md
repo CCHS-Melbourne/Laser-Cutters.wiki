@@ -1,3 +1,5 @@
+This laser cutter was "loaned" to Melbourne Technical College in August 2022
+
 # Specs
 
 * Acquired: August 2015 (kindly donated to the CCHS by James Muraca)
