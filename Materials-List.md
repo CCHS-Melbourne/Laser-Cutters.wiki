@@ -10,6 +10,13 @@ While we want to be permissive about the material we can cut, we prioritise the 
 
 # Materials we stock:
 
+
+Click link  for up to date info **[Materials available at the space](https://docs.google.com/spreadsheets/d/1fOjj2n_zO7uWaDoQFfu9VdDKL8K6OMl74Je5lY64qq0/edit?usp=sharing)**
+
+
+--> Added 10/10/22 by Kerrin - Below is a list of materials that is out of date and is being worked on. Please use the link above to get an accurate picture of stock available
+
+
 **Ply:**
 
 3mm Plyco Birch LaserPly - 750 x 500mm - $20
