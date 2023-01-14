@@ -10,37 +10,8 @@ While we want to be permissive about the material we can cut, we prioritise the 
 
 # Materials we stock:
 
-
+A variety of LaserPly and Acrylic is available.
 Click link  for up to date info **[Materials available at the space](https://docs.google.com/spreadsheets/d/1_MFTsqTuzFMXBrZWXKPiNinDHnBuQ-K8J3NT8jdbL60/edit?usp=sharing)**
-
-
-**Ply:**
-
-3mm Plyco Birch LaserPly 
-
-6mm Plyco Birch LaserPly 
-
-3mm Plyco Poplar LaserPly 
-
-**Acrylic Large Sheets:**
-
-2mm Clear Acrylic 
-
-3mm Clear Acrylic 
-
-**Acrylic Small Sheets:**
-
-1.5mm Clear Acrylic 
-
-2mm Black Acrylic 
-
-3mm Transparent Blue 
-
-3mm Mirror Backed 
-
-
-
-
 
 
 # Approved Materials:
