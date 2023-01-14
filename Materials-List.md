@@ -11,35 +11,32 @@ While we want to be permissive about the material we can cut, we prioritise the 
 # Materials we stock:
 
 
-Click link  for up to date info **[Materials available at the space](https://docs.google.com/spreadsheets/d/1fOjj2n_zO7uWaDoQFfu9VdDKL8K6OMl74Je5lY64qq0/edit?usp=sharing)**
-
-
---> Added 10/10/22 by Kerrin - Below is a list of materials that is out of date and is being worked on. Please use the link above to get an accurate picture of stock available
+Click link  for up to date info **[Materials available at the space](https://docs.google.com/spreadsheets/d/1_MFTsqTuzFMXBrZWXKPiNinDHnBuQ-K8J3NT8jdbL60/edit?usp=sharing)**
 
 
 **Ply:**
 
-3mm Plyco Birch LaserPly - 750 x 500mm - $20
+3mm Plyco Birch LaserPly 
 
-6mm Plyco Birch LaserPly - 1200 x 600mm - $40
+6mm Plyco Birch LaserPly 
 
-3mm Plyco Poplar LaserPly - 900 x 600mm - $20
+3mm Plyco Poplar LaserPly 
 
 **Acrylic Large Sheets:**
 
-2mm Clear Acrylic - 600 x 400mm - $15
+2mm Clear Acrylic 
 
-3mm Clear Acrylic - 600 x 400mm - $20
+3mm Clear Acrylic 
 
 **Acrylic Small Sheets:**
 
-1.5mm Clear Acrylic - 360 x 240mm - $5
+1.5mm Clear Acrylic 
 
-2mm Black Acrylic - 360 x 240mm - $7.50
+2mm Black Acrylic 
 
-3mm Transparent Blue - 360 x 240mm - $10
+3mm Transparent Blue 
 
-3mm Mirror Backed - 360 x 240mm - $10
+3mm Mirror Backed 
 
 
 
