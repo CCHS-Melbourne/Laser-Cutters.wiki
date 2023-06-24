@@ -1,3 +1,5 @@
+2023-06-24 - Lens, mirrors, rails cleaned. Coolant topped up 90%. Bed levelled.
+
 2022-06-25 - Lens, mirrors, rails cleaned. Coolant level 85% - Z-probe finally secured
 
 2022-05-02 - Lens, mirrors, rails cleaned. Coolant level 85%
