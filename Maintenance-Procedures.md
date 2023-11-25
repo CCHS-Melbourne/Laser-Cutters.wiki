@@ -4,6 +4,16 @@
 
 # Cleaning the Lens
 
+
+
+![Cloudy Lens](https://raw.githubusercontent.com/CCHS-Melbourne/Laser-Cutters/master/WikiImages/Lens%20Cleaning%20-%20Cloudy%20Residue.jpg)
+Without periodic cleaning, residue can build up on the lens. If light isn't passing through the lens, then it will dump it's energy into the lens. A buildup of residue can quickly lead to the residue getting baked onto the lens, and so destroying it.
+
+The deminished efficiency of the system may result in people bumping up power to overcome a perceived drop in power. This is a recipe for destroying your amazing tools very quickly if not for regular maintenance.
+
+
+Steps:
+
 Move the laser head to an easy to reach position somewhere in the middle of the bed.
 
 Lower the bed 50mm to make space for the removal of the barrel.
