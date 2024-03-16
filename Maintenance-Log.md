@@ -1,3 +1,5 @@
+2024-03-16 - Lens, mirrors, rails claened. Coolant 90%.
+
 2023-11-25 - Lens, mirrors, rails cleaned. Coolant topped up 80% -> 90%. Bed levelled.
 
 2023-06-24 - Lens, mirrors, rails cleaned. Coolant topped up 90%. Bed levelled.
