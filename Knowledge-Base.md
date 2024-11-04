@@ -220,9 +220,7 @@ The compressor for the air assist is on the same circuit as the exhaust fan. Thi
 
 It is essential to exhaust gasses from the laser cutter enclosures to minimize smell and exposure to harmful gasses produced by the cutting process.
 
-As of Sept 2018, the Black laser has been disconnected from the exhaust system and remains non-operational. 
-
-The Big laser's exhaust should only be run while a cutting procedure is being performed and for 45 seconds after finishing a cut. Also, the big laser's exhaust is loud, be considerate of other users by turning the fan off after giving time for gasses to clear the enclosure.
+The laser cutter's exhaust should only be run while a cutting procedure is being performed and for 45 seconds after finishing a cut. Also, the exhaust is loud, be considerate of other users by turning the fan off after giving time for gasses to clear the enclosure.
   
 # Coolant System
 
