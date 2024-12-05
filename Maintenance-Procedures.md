@@ -141,3 +141,14 @@ Shine a torch into the opening to check the water level
 If the water level is below 70%, add distilled water using a clean funnel
 
 Log your work in the [Maintenance Log](https://github.com/CCHS-Melbourne/LaserCutter/wiki/Maintenance-Log).
+
+# Clearing the memory
+
+The controller of the laser cutter can only store 99 files and will prompt with errors when full. To avoid this, periodically delete all cut files stored on the controller from the Lightburn interface. As a general practice, please follow the tutorial guidance and just overwrite the default file when cutting. Keep in mind that any files left on the desktop or on the machine may be deleted at any time. If you need to keep it, save it on your own storage device.
+
+[Video explanation](https://youtu.be/enbmnjcp498?t=64)
+
+[Delete All](https://github.com/CCHS-Melbourne/Laser-Cutters/blob/master/WikiImages/Clearing%20Memory%20-%20Delete%20All%20Files.png)
+If the File List tab does not exist, you may need to add it via Windows > File List from the menu bar.
+
+Please do not attempt to format the memory from the controller as explained in the video.
