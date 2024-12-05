@@ -154,4 +154,4 @@ If the File List tab does not exist, you may need to add it via Windows > File L
 
 Please do not attempt to Format Memory from the controller as explained in the video.
 
-As a general practice, please follow the tutorial guidance and overwrite the default file when cutting. Keep in mind that any files left on the desktop or on the machine may be deleted at any time. If you need to keep it, save it on your personal storage device.
+As a general practice, please follow the tutorial guidance and overwrite the default file when sending files to the laser cutter. Keep in mind that any files left on the desktop or on the machine may be deleted at any time. If you need to keep it, save it on your personal storage device.
