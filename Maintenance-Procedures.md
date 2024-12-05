@@ -146,12 +146,12 @@ Log your work in the [Maintenance Log](https://github.com/CCHS-Melbourne/LaserCu
 
 The controller of the laser cutter can only store 99 files and will prompt with errors when full. To avoid this, periodically delete all cut files stored on the controller via the Lightburn interface.
 
-[Video explanation](https://youtu.be/enbmnjcp498?t=64)
+[Timstamped video explanation](https://youtu.be/enbmnjcp498?t=64)
 
 ![Delete All](https://github.com/CCHS-Melbourne/Laser-Cutters/blob/master/WikiImages/Clearing%20Memory%20-%20Delete%20All%20Files.png)
 
 If the File List tab does not exist, you may need to add it via Windows > File List from the menu bar.
 
-Please do not attempt to Format Memory from the controller as explained in the video.
+Please do not attempt to Format Memory from the controller as explained in earlier section of the video.
 
 As a general practice, please follow the tutorial guidance and overwrite the default file when sending files to the laser cutter. Keep in mind that any files left on the desktop or on the machine may be deleted at any time. If you need to keep it, save it on your personal storage device.
