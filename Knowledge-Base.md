@@ -32,7 +32,7 @@ This issue appears to be related to document settings, including if your softwar
 
 ### SVG
 
-SVGs are somewhat prone to scaling errors. This issue is related to the DPI settings of the drawing package used. Try using 96DPI in your document settings before saving/exporting, but if all else fails, use the rectangle trick explained in the Scaling errors section.
+SVGs are somewhat prone to scaling errors. This issue is related to the DPI settings of the drawing package used. Try using 96DPI in your document settings before saving/exporting, but if all else fails, use the rectangle trick explained in the [Scaling errors](https://github.com/CCHS-Melbourne/Laser-Cutters/wiki/Knowledge-Base#scaling-errors) section.
 
 ### Illustrator (AI)
 
